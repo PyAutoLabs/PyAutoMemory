@@ -47,17 +47,7 @@ Format:
   race a nightly run; prefer the Dashboard buttons.
 
 ---
-last digest: 2026-11-27
-2026-11-23 — [SMBHs] Hotter than Little Red Dots: Two Quasars with $T\sim10^4\,\mathrm{K}$ blackbody-like continua at $z\sim4$ — 2611.27856
-2026-11-23 — [SMBHs] Little Red Dots at Cosmic Noon: Spectroscopic Identification and Broad-Line Properties — 2611.26710
-2026-11-23 — [SMBHs] The role of gas on the collisional runaway path to supermassive black hole seeds — 2611.26885
-2026-11-23 — [Stats] Diffusing the assumptions: towards realistic LISA stochastic component separation with physics-aware simulation-based inference — 2611.27848
-2026-11-23 — [Galaxy Formation / Evolution] Nearly pristine gas and hard ionizing radiation one billion years after the Big Bang — 2611.27979
-2026-11-23 — [SMBHs] Disrupted stars and captured compact objects: Combining observations from multiple messengers to infer the population of massive black holes — 2611.27742
-2026-11-23 — [SMBHs] Little Red Dots at Cosmic Noon: Spectroscopy Reveals Declining Abundance but a Non-Evolving Luminosity Function Shape — 2611.26685
-2026-11-23 — [Stats] Features investigated: A detailed study of axion monodromy inflation using CLiENT — 2611.27265
-2026-11-23 — [SMBHs] Lost in the Signal Model: Confusion Between Deterministic and Stochastic Gravitational Wave Signals in Pulsar Timing Array Data — 2611.26681
-2026-11-23 — [SMBHs] A TESS Search for Optical Variability in Intermediate-mass Black Hole Candidates — 2611.27890
+last digest: 2026-11-30
 2026-11-24 — [SMBHs] Velocity-Window Dependence of the Broad H$α$ Width-Luminosity Relation in Little Red Dots — 2611.29615
 2026-11-24 — [SMBHs] Quasi-hostless LRDs with intrinsically red, faint UV continua — 2611.28209
 2026-11-24 — [SMBHs] Modeling extraordinary relativistic jets on the scale of the cosmic web — 2611.28376
@@ -88,3 +78,13 @@ last digest: 2026-11-27
 2026-11-26 — [SMBHs] AT2024dky as an Off-nuclear Tidal Disruption Event Candidate — 2611.33768
 2026-11-26 — [Galaxy Formation / Evolution] The THESAN-ZOOM project: interpreting candidate Population III-enriched absorption line systems during reionization — 2611.34789
 2026-11-26 — [Galaxy Formation / Evolution] Tipping the scales in Blue Jay: Dust energy balance overpredicts IR luminosity in galaxies at $z\sim2$ — 2611.34802
+2026-11-30 — [SMBHs] DAJE-JWST Spectroscopy of the Lensed Little Red Dot A2744-QSO1: A Massive Black Hole Enshrouded in Dense Gas — 2611.37914
+2026-11-30 — [SMBHs] Learning to Jet: A Surrogate Subgrid Model for AGN Feedback in Cosmological Simulations — 2611.37940
+2026-11-30 — [Dark Matter] The shapes and dynamical states of dark matter halos across the full mass spectrum in $Λ$CDM — 2611.36703
+2026-11-30 — [Galaxy Formation / Evolution] Blue dwarf galaxies reveal the mass and environmental dependence of galaxy quenching — 2611.37226
+2026-11-30 — [SMBHs] JWST/MIRI analysis of star formation and supermassive black hole growth from cosmic dawn to cosmic noon — 2611.37786
+2026-11-30 — [SMBHs] The imprint of synchronized-pair seeding of LRDs with direct collapse black holes — 2611.36572
+2026-11-30 — [SMBHs] Searching for Continuous Gravitational Waves with Gaia Astrometric Accelerations — 2611.36795
+2026-11-30 — [Dark Matter] Cosmological Bounds on Free-Streaming Axion-like Particles from Cosmic Strings — 2611.37611
+2026-11-30 — [Stats] Fisher and Bayes: accelerated gravitational-wave inference with model-informed seeding — 2611.37229
+2026-11-30 — [Galaxy Formation / Evolution] Super-Resolved Merger Trees for Cosmic Dawn: Recovering Halo Assembly and Early Galaxy Populations with Machine Learning — 2611.36907
