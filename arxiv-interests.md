@@ -47,17 +47,7 @@ Format:
   race a nightly run; prefer the Dashboard buttons.
 
 ---
-last digest: 2026-11-30
-2026-11-24 — [SMBHs] Velocity-Window Dependence of the Broad H$α$ Width-Luminosity Relation in Little Red Dots — 2611.29615
-2026-11-24 — [SMBHs] Quasi-hostless LRDs with intrinsically red, faint UV continua — 2611.28209
-2026-11-24 — [SMBHs] Modeling extraordinary relativistic jets on the scale of the cosmic web — 2611.28376
-2026-11-24 — [Stats] Joint Flow-Matching Posteriors for Overlapping LISA Galactic Binaries — 2611.30872
-2026-11-24 — [Galaxy Formation / Evolution] On the effect of a redshift- and metallicity-dependent top-heavy IMF on high-redshift UV luminosity functions — 2611.31148
-2026-11-24 — [SMBHs] Dual Horizon-MAD: A New Mode of Binary Black Hole Magnetically Arrested Accretion with Saturated Horizon Magnetic Fluxes and Intermittent Minidisks — 2611.28237
-2026-11-24 — [Galaxy Formation / Evolution] Discovery of Two Hyperluminous Infrared Galaxies at $z\sim6$ — 2611.29560
-2026-11-24 — [Dark Matter] The Sensitivity of Gamma-Ray Searches for Dark Matter Annihilation in Milky Way Dwarf Galaxies: the LSST Era and Beyond — 2611.31130
-2026-11-24 — [Stats] A Cross-Domain Simulator and Benchmark for Uncertainty Quantification in Global 21-cm Inference — 2611.30444
-2026-11-24 — [Stats] Interpretable morphology-based marked statistics — 2611.31167
+last digest: 2026-12-01
 2026-11-25 — [SMBHs] Euclid: Discovery of a quasar at z = 8.13 hosting a 360-million-solar-mass black hole — 2611.31385
 2026-11-25 — [Stats] Machine learning enables full Bayesian inference for spinning extreme-mass-ratio inspirals — 2611.31916
 2026-11-25 — [Dark Matter] Enhanced spatial resolution and performance for N-body simulation of self-interacting dark matter — 2611.31364
@@ -88,3 +78,13 @@ last digest: 2026-11-30
 2026-11-30 — [Dark Matter] Cosmological Bounds on Free-Streaming Axion-like Particles from Cosmic Strings — 2611.37611
 2026-11-30 — [Stats] Fisher and Bayes: accelerated gravitational-wave inference with model-informed seeding — 2611.37229
 2026-11-30 — [Galaxy Formation / Evolution] Super-Resolved Merger Trees for Cosmic Dawn: Recovering Halo Assembly and Early Galaxy Populations with Machine Learning — 2611.36907
+2026-12-01 — [Galaxy Formation / Evolution] Extreme, but not impossible: Self-consistent stellar population models alleviate the implausibly efficient formation of a massive quiescent galaxy at $z=4.9$ — 2611.38147
+2026-12-01 — [SMBHs] Observing the First Supermassive Black Holes with JWST — 2611.39430
+2026-12-01 — [Stats] Simulation-based inference for neutron star pulse profile modeling — 2611.40777
+2026-12-01 — [Galaxy Formation / Evolution] A Unified View of Stellar and AGN Feedback across Galactic Mass Scales — 2611.41567
+2026-12-01 — [SMBHs] Zooming Out From Magnetically-Dominated Quasar Disks: Radiation and Outflows From ISCO to Parsec Scales — 2611.38339
+2026-12-01 — [Dark Matter] Extreme Ultraviolet Microlensing of Primordial Black Hole Dark Matter in the Asteroid-Mass Window — 2611.38983
+2026-12-01 — [Stats] Beyond Nested Sampling: Amortized Bayesian Model Comparison for Exoplanet Atmospheres — 2611.38159
+2026-12-01 — [Dark Matter] Emergence of a Steep Dark Matter Cusp at the Onset of Population III.1 Star Formation: Implications for Supermassive Black Hole Seeding — 2611.38436
+2026-12-01 — [SMBHs] Starclashes: X-Ray Bursts from Relativistic Stellar Collisions near Massive Black Holes — 2611.40309
+2026-12-01 — [Galaxy Formation / Evolution] A Knuckle in the Finger of God: Possible Signature of Cool Circumgalactic Outflows around DESI LRGs — 2611.38296
