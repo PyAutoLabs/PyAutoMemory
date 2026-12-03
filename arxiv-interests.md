@@ -47,27 +47,7 @@ Format:
   race a nightly run; prefer the Dashboard buttons.
 
 ---
-last digest: 2026-12-01
-2026-11-25 — [SMBHs] Euclid: Discovery of a quasar at z = 8.13 hosting a 360-million-solar-mass black hole — 2611.31385
-2026-11-25 — [Stats] Machine learning enables full Bayesian inference for spinning extreme-mass-ratio inspirals — 2611.31916
-2026-11-25 — [Dark Matter] Enhanced spatial resolution and performance for N-body simulation of self-interacting dark matter — 2611.31364
-2026-11-25 — [SMBHs] AGN feedback in the multiphase inner intracluster medium of a cosmological super-resolved galaxy cluster — 2611.31367
-2026-11-25 — [SMBHs] The SDSS-V Black Hole Mapper Reverberation Mapping Project: Time-delayed Variability of a Quasar's C IV Broad Absorption Troughs — 2611.31415
-2026-11-25 — [Galaxy Formation / Evolution] Resolving the Hubble Tension at $0.1σ$ with Early Dark Energy: Key Role of the Highest-redshift Galaxies from JWST Observations — 2611.32552
-2026-11-25 — [Stats] Hesperos & Eosphoros: A Coupled Differentiable Forced-Photometry Operator and Forward Model for SPHEREx Spectrophotometry — 2611.33092
-2026-11-25 — [Stats] Parallel and perpendicular: a two-population test with POSSUM radio galaxies confirms hint of CMB birefringence — 2611.31411
-2026-11-25 — [Galaxy Formation / Evolution] The dust attenuation scaling relation in the TNG50 simulation — 2611.32592
-2026-11-25 — [Stats] Symbolic Regression Diagnostics of 1D Lyman Alpha Forest Emulator — 2611.31450
-2026-11-26 — [SMBHs] Black holes in little red and blue dots drive no superwinds in the first 1.5 billion years — 2611.34743
-2026-11-26 — [SMBHs] Less massive black holes in faint hosts: SED fitting of Little Red Dots within the Black Hole Star scenario — 2611.33798
-2026-11-26 — [Dark Matter] Black hole accretion flows as dark matter bolometers — 2611.34172
-2026-11-26 — [Stats] When precision exceeds fidelity: systematic error quantification for inference with misspecified simulators — 2611.33282
-2026-11-26 — [SMBHs] Radio Emission From Low-redshift Little Red Dots — 2611.34144
-2026-11-26 — [Dark Matter] Towards three-dimensional dark matter mapping in the extended solar neighbourhood with Gaia Data Release 3 and deep learning — 2611.33660
-2026-11-26 — [Dark Matter] State of the UNIONS: Four Milky Way companions discovered in a systematic search for northern Local Group satellites — 2611.34775
-2026-11-26 — [SMBHs] AT2024dky as an Off-nuclear Tidal Disruption Event Candidate — 2611.33768
-2026-11-26 — [Galaxy Formation / Evolution] The THESAN-ZOOM project: interpreting candidate Population III-enriched absorption line systems during reionization — 2611.34789
-2026-11-26 — [Galaxy Formation / Evolution] Tipping the scales in Blue Jay: Dust energy balance overpredicts IR luminosity in galaxies at $z\sim2$ — 2611.34802
+last digest: 2026-12-03
 2026-11-30 — [SMBHs] DAJE-JWST Spectroscopy of the Lensed Little Red Dot A2744-QSO1: A Massive Black Hole Enshrouded in Dense Gas — 2611.37914
 2026-11-30 — [SMBHs] Learning to Jet: A Surrogate Subgrid Model for AGN Feedback in Cosmological Simulations — 2611.37940
 2026-11-30 — [Dark Matter] The shapes and dynamical states of dark matter halos across the full mass spectrum in $Λ$CDM — 2611.36703
@@ -88,3 +68,13 @@ last digest: 2026-12-01
 2026-12-01 — [Dark Matter] Emergence of a Steep Dark Matter Cusp at the Onset of Population III.1 Star Formation: Implications for Supermassive Black Hole Seeding — 2611.38436
 2026-12-01 — [SMBHs] Starclashes: X-Ray Bursts from Relativistic Stellar Collisions near Massive Black Holes — 2611.40309
 2026-12-01 — [Galaxy Formation / Evolution] A Knuckle in the Finger of God: Possible Signature of Cool Circumgalactic Outflows around DESI LRGs — 2611.38296
+2026-12-03 — [Dark Matter] A deep learning measurement of self-interacting dark matter in the massive galaxy cluster A2744 — 2612.00145
+2026-12-03 — [Galaxy Formation / Evolution] The Grand-Design Barred-Spiral Galaxy GWS-CC50 Hosting a Broad-Line AGN at $z=2.9088$: Implications for Giant Spiral Formation at Cosmic Noon — 2612.00144
+2026-12-03 — [Dark Matter] Searching for Dark Matter Lines in the Public XRISM Archive and Prospects — 2612.00367
+2026-12-03 — [SMBHs] A bound on the nanohertz gravitational-wave background from \textit{Gaia} DR3 quasar proper motions, and a forecast for DR4 — 2612.00258
+2026-12-03 — [Stats] Differentiable forward modelling for field-level inference in Stage IV weak lensing surveys — 2612.00177
+2026-12-03 — [SMBHs] Formation of supermassive black holes in galactic nuclei. III. Merging intermediate-mass black holes and intermediate-mass ratio inspirals as LISA probes of seed growth — 2612.00175
+2026-12-03 — [SMBHs] Ultra Deep MIRI/MRS observations of GHZ2 at $z=12.34$: Insights into its starburst-dominated nature with limited AGN contribution — 2612.00237
+2026-12-03 — [Dark Matter] 21 cm Signatures of Mass-varying Dark Matter — 2612.02330
+2026-12-03 — [Stats] Coherent Amortized Evidence Synthesis for Hierarchical Bayesian Models — 2612.02128
+2026-12-03 — [Galaxy Formation / Evolution] Brightest Cluster Galaxies in the COLIBRE Simulation: A Three-Stage Assembly History — 2612.01994
