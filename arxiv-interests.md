@@ -47,7 +47,7 @@ Format:
   race a nightly run; prefer the Dashboard buttons.
 
 ---
-last digest: 2026-12-03
+last digest: 2026-12-04
 2026-11-30 — [SMBHs] DAJE-JWST Spectroscopy of the Lensed Little Red Dot A2744-QSO1: A Massive Black Hole Enshrouded in Dense Gas — 2611.37914
 2026-11-30 — [SMBHs] Learning to Jet: A Surrogate Subgrid Model for AGN Feedback in Cosmological Simulations — 2611.37940
 2026-11-30 — [Dark Matter] The shapes and dynamical states of dark matter halos across the full mass spectrum in $Λ$CDM — 2611.36703
@@ -78,3 +78,13 @@ last digest: 2026-12-03
 2026-12-03 — [Dark Matter] 21 cm Signatures of Mass-varying Dark Matter — 2612.02330
 2026-12-03 — [Stats] Coherent Amortized Evidence Synthesis for Hierarchical Bayesian Models — 2612.02128
 2026-12-03 — [Galaxy Formation / Evolution] Brightest Cluster Galaxies in the COLIBRE Simulation: A Three-Stage Assembly History — 2612.01994
+2026-12-04 — [SMBHs] Ultralight Vector Boson Constraints from Supermassive Black Hole Binary OJ 287 — 2612.04512
+2026-12-04 — [SMBHs] Realistic Lightcurves and Observability of Quasars and Supermassive Black Hole Binaries in LSST — 2612.04495
+2026-12-04 — [SMBHs] The red-noise model sets the significance of gamma-ray quasi-periodic oscillations in blazars — 2612.05053
+2026-12-04 — [Dark Matter] Cosmological Implications of the LUX-ZEPLIN Event for Boosted Dark Matter — 2612.04498
+2026-12-04 — [Stats] Conditional latent factorisation for equation discovery: Discovering interpretable stellar mass equations from representations of galaxy spectra — 2612.04541
+2026-12-04 — [Stats] Finite-Sample Valid and Asymptotically Efficient Simulation-Based Inference — 2612.04938
+2026-12-04 — [SMBHs] Toward an Efficient Separation of Individual Signals and Stochastic Backgrounds in Future Pulsar Timing Arrays — 2612.05433
+2026-12-04 — [Galaxy Formation / Evolution] JWST Predictions for $z > 10$ Galaxies from the Renaissance Simulations -- II: Emission Lines — 2612.04529
+2026-12-04 — [Galaxy Formation / Evolution] The DECam MAGIC Survey: The Spatial Distribution of Low-metallicity Stars in Dwarf Spheroidal Galaxies — 2612.04899
+2026-12-04 — [SMBHs] Millimeter Synchrotron Emission from Radially Structured AGN Coronae: a Magnetic-Field Profile for IC 4329A — 2612.05249
