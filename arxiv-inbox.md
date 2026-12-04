@@ -27,7 +27,7 @@ Format:
   a nightly run; prefer the Dashboard buttons.
 
 ---
-last digest: 2026-12-03
+last digest: 2026-12-04
 2026-12-01 — Searching for lensed quasars in Euclid DR1-Foundation I. 26 new candidates from a catalogue-based search — 2611.39459
 2026-12-01 — Precision by Assumption: The Role of Positional Uncertainty in Strong Lens Modeling Posteriors — 2611.38464
 2026-12-01 — Identifying Strongly Lensed Fast Radio Bursts with Optical Galaxy Catalogs — 2611.39700
