@@ -47,17 +47,7 @@ Format:
   race a nightly run; prefer the Dashboard buttons.
 
 ---
-last digest: 2026-12-04
-2026-11-30 — [SMBHs] DAJE-JWST Spectroscopy of the Lensed Little Red Dot A2744-QSO1: A Massive Black Hole Enshrouded in Dense Gas — 2611.37914
-2026-11-30 — [SMBHs] Learning to Jet: A Surrogate Subgrid Model for AGN Feedback in Cosmological Simulations — 2611.37940
-2026-11-30 — [Dark Matter] The shapes and dynamical states of dark matter halos across the full mass spectrum in $Λ$CDM — 2611.36703
-2026-11-30 — [Galaxy Formation / Evolution] Blue dwarf galaxies reveal the mass and environmental dependence of galaxy quenching — 2611.37226
-2026-11-30 — [SMBHs] JWST/MIRI analysis of star formation and supermassive black hole growth from cosmic dawn to cosmic noon — 2611.37786
-2026-11-30 — [SMBHs] The imprint of synchronized-pair seeding of LRDs with direct collapse black holes — 2611.36572
-2026-11-30 — [SMBHs] Searching for Continuous Gravitational Waves with Gaia Astrometric Accelerations — 2611.36795
-2026-11-30 — [Dark Matter] Cosmological Bounds on Free-Streaming Axion-like Particles from Cosmic Strings — 2611.37611
-2026-11-30 — [Stats] Fisher and Bayes: accelerated gravitational-wave inference with model-informed seeding — 2611.37229
-2026-11-30 — [Galaxy Formation / Evolution] Super-Resolved Merger Trees for Cosmic Dawn: Recovering Halo Assembly and Early Galaxy Populations with Machine Learning — 2611.36907
+last digest: 2026-12-07
 2026-12-01 — [Galaxy Formation / Evolution] Extreme, but not impossible: Self-consistent stellar population models alleviate the implausibly efficient formation of a massive quiescent galaxy at $z=4.9$ — 2611.38147
 2026-12-01 — [SMBHs] Observing the First Supermassive Black Holes with JWST — 2611.39430
 2026-12-01 — [Stats] Simulation-based inference for neutron star pulse profile modeling — 2611.40777
@@ -88,3 +78,13 @@ last digest: 2026-12-04
 2026-12-04 — [Galaxy Formation / Evolution] JWST Predictions for $z > 10$ Galaxies from the Renaissance Simulations -- II: Emission Lines — 2612.04529
 2026-12-04 — [Galaxy Formation / Evolution] The DECam MAGIC Survey: The Spatial Distribution of Low-metallicity Stars in Dwarf Spheroidal Galaxies — 2612.04899
 2026-12-04 — [SMBHs] Millimeter Synchrotron Emission from Radially Structured AGN Coronae: a Magnetic-Field Profile for IC 4329A — 2612.05249
+2026-12-07 — [Galaxy Formation / Evolution] VESTRAL: resolved ISM, sub-parsec, star-by-star cosmological simulations of high-redshift galaxy formation — 2612.06398
+2026-12-07 — [SMBHs] Extended shocks and jet$-$gas interaction in a $z\approx3.5$ radio AGN revealed by JWST/NIRSpec IFU — 2612.06448
+2026-12-07 — [SMBHs] Does the Jet of M87* Precess or Wobble? — 2612.06406
+2026-12-07 — [Stats] Kalman Posterior Sampling with Diffusion Priors and Simulation-Based Likelihoods — 2612.07328
+2026-12-07 — [Dark Matter] Euclid Data Release (DR1). The flattening of dark matter haloes from galaxy-galaxy weak lensing — 2612.06413
+2026-12-07 — [SMBHs] Ansky: Quasi-periodic eruptions in a supermassive black hole binary — 2612.07076
+2026-12-07 — [SMBHs] Disentangling jet-environment connections with 400,000 radio galaxies from the LOFAR Two-Metre Sky Survey — 2612.06624
+2026-12-07 — [Dark Matter] Large-scale distribution of mass versus light in DESI DR1: a luminosity-weighted clustering search for the relative distribution of baryons and dark matter — 2612.07674
+2026-12-07 — [Galaxy Formation / Evolution] Starburst in Pieces at High Redshift: A Sub-kpc View of Stars, Dust, Ionized, and Molecular Gas in GN20 — 2612.06410
+2026-12-07 — [Galaxy Formation / Evolution] The Magpie project: simulating the faintest satellite galaxies around the Milky Way with hydrodynamical and semi-analytical methods — 2612.06626
