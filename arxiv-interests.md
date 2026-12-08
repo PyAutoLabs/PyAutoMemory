@@ -47,17 +47,7 @@ Format:
   race a nightly run; prefer the Dashboard buttons.
 
 ---
-last digest: 2026-12-07
-2026-12-01 — [Galaxy Formation / Evolution] Extreme, but not impossible: Self-consistent stellar population models alleviate the implausibly efficient formation of a massive quiescent galaxy at $z=4.9$ — 2611.38147
-2026-12-01 — [SMBHs] Observing the First Supermassive Black Holes with JWST — 2611.39430
-2026-12-01 — [Stats] Simulation-based inference for neutron star pulse profile modeling — 2611.40777
-2026-12-01 — [Galaxy Formation / Evolution] A Unified View of Stellar and AGN Feedback across Galactic Mass Scales — 2611.41567
-2026-12-01 — [SMBHs] Zooming Out From Magnetically-Dominated Quasar Disks: Radiation and Outflows From ISCO to Parsec Scales — 2611.38339
-2026-12-01 — [Dark Matter] Extreme Ultraviolet Microlensing of Primordial Black Hole Dark Matter in the Asteroid-Mass Window — 2611.38983
-2026-12-01 — [Stats] Beyond Nested Sampling: Amortized Bayesian Model Comparison for Exoplanet Atmospheres — 2611.38159
-2026-12-01 — [Dark Matter] Emergence of a Steep Dark Matter Cusp at the Onset of Population III.1 Star Formation: Implications for Supermassive Black Hole Seeding — 2611.38436
-2026-12-01 — [SMBHs] Starclashes: X-Ray Bursts from Relativistic Stellar Collisions near Massive Black Holes — 2611.40309
-2026-12-01 — [Galaxy Formation / Evolution] A Knuckle in the Finger of God: Possible Signature of Cool Circumgalactic Outflows around DESI LRGs — 2611.38296
+last digest: 2026-12-08
 2026-12-03 — [Dark Matter] A deep learning measurement of self-interacting dark matter in the massive galaxy cluster A2744 — 2612.00145
 2026-12-03 — [Galaxy Formation / Evolution] The Grand-Design Barred-Spiral Galaxy GWS-CC50 Hosting a Broad-Line AGN at $z=2.9088$: Implications for Giant Spiral Formation at Cosmic Noon — 2612.00144
 2026-12-03 — [Dark Matter] Searching for Dark Matter Lines in the Public XRISM Archive and Prospects — 2612.00367
@@ -88,3 +78,13 @@ last digest: 2026-12-07
 2026-12-07 — [Dark Matter] Large-scale distribution of mass versus light in DESI DR1: a luminosity-weighted clustering search for the relative distribution of baryons and dark matter — 2612.07674
 2026-12-07 — [Galaxy Formation / Evolution] Starburst in Pieces at High Redshift: A Sub-kpc View of Stars, Dust, Ionized, and Molecular Gas in GN20 — 2612.06410
 2026-12-07 — [Galaxy Formation / Evolution] The Magpie project: simulating the faintest satellite galaxies around the Milky Way with hydrodynamical and semi-analytical methods — 2612.06626
+2026-12-08 — [SMBHs] Balmer Degeneracies and Paschen Diagnostics in Little Red Dots — 2612.08796
+2026-12-08 — [SMBHs] Enhanced N/O Ratios in Little Red Dots are from Supermassive Stars — 2612.08195
+2026-12-08 — [Stats] Introducing Diffsky: A Differentiable Model of the Galaxy-Halo Connection — 2612.09353
+2026-12-08 — [Galaxy Formation / Evolution] CMB Secondary Measurements Rule Out Modified Cosmology for High-Redshift JWST Observations — 2612.11182
+2026-12-08 — [SMBHs] Lepton Loading and Radio Loudness of Active Galactic Nucleus Jets — 2612.09452
+2026-12-08 — [Stats] Subgrid Invariant Simulation Inference of Lyman Continuum Escape Utilizing Nebular Diagnostics — 2612.09128
+2026-12-08 — [SMBHs] Constraining the Geometry of Little Red Dots from their Scattering-Broadened Emission Lines — 2612.09829
+2026-12-08 — [Galaxy Formation / Evolution] SAGE26 Paper II: Modelling JWST observations with highly-efficient star-forming galaxies — 2612.10074
+2026-12-08 — [Dark Matter] Quasinormal modes of rotating black holes in astrophysical dark-matter halos — 2612.10179
+2026-12-08 — [Stats] Evidence for a relativistic dipole in galaxy clustering on linear scales — 2612.09545
