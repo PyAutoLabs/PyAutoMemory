@@ -27,13 +27,8 @@ Format:
   a nightly run; prefer the Dashboard buttons.
 
 ---
-last digest: 2026-12-07
-2026-12-01 — Searching for lensed quasars in Euclid DR1-Foundation I. 26 new candidates from a catalogue-based search — 2611.39459
-2026-12-01 — Precision by Assumption: The Role of Positional Uncertainty in Strong Lens Modeling Posteriors — 2611.38464
-2026-12-01 — Identifying Strongly Lensed Fast Radio Bursts with Optical Galaxy Catalogs — 2611.39700
-2026-12-01 — Roulettes: A weak lensing formalism for strong lensing -- III. Nonlinear propagation and extended images — 2611.40789
-2026-12-01 — Hunting arcsecond-scale dual and lensed quasars in wide-field surveys — 2611.38152
-2026-12-01 — Analytical treatment of strong gravitational lensing by rotating black-bounce spacetimes with and without horizons — 2611.38613
+last digest: 2026-12-08
 2026-12-03 — Lenses in the Lines: Eight Strongly Lensed Ly$α$ Emitter Candidates from Spectroscopic Searches and Euclid Imaging — 2612.01542
 2026-12-07 — Robust Bayesian Time-Delay Inference through Posterior Repartitioning — 2612.07861
 2026-12-07 — Astrophysical rates of gravitational wave lensing by dark matter subhalos — 2612.07753
+2026-12-08 — TEMPLATES: A Highly Magnified Point-Like Source with Significant Flux Asymmetry at z=1.6 — 2612.11361
