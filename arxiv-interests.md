@@ -47,7 +47,7 @@ Format:
   race a nightly run; prefer the Dashboard buttons.
 
 ---
-last digest: 2026-12-08
+last digest: 2026-12-09
 2026-12-03 — [Dark Matter] A deep learning measurement of self-interacting dark matter in the massive galaxy cluster A2744 — 2612.00145
 2026-12-03 — [Galaxy Formation / Evolution] The Grand-Design Barred-Spiral Galaxy GWS-CC50 Hosting a Broad-Line AGN at $z=2.9088$: Implications for Giant Spiral Formation at Cosmic Noon — 2612.00144
 2026-12-03 — [Dark Matter] Searching for Dark Matter Lines in the Public XRISM Archive and Prospects — 2612.00367
@@ -88,3 +88,13 @@ last digest: 2026-12-08
 2026-12-08 — [Galaxy Formation / Evolution] SAGE26 Paper II: Modelling JWST observations with highly-efficient star-forming galaxies — 2612.10074
 2026-12-08 — [Dark Matter] Quasinormal modes of rotating black holes in astrophysical dark-matter halos — 2612.10179
 2026-12-08 — [Stats] Evidence for a relativistic dipole in galaxy clustering on linear scales — 2612.09545
+2026-12-09 — [SMBHs] Excluding not-quite-primordial black holes as seeds of Little Red Dots — 2612.13562
+2026-12-09 — [SMBHs] Little red dots and N/O rich AGN: the concomitant evolution of a surrounding Nuclear Star Cluster and its AGB stellar winds and dust — 2612.11943
+2026-12-09 — [SMBHs] Discovery of the most distant odd radio circle known to-date reveals its nature as fossil AGN lobes — 2612.12905
+2026-12-09 — [Galaxy Formation / Evolution] MINERVA Medium Band JWST Photometry Reveals Two Newly Discovered Massive Quiescent Galaxies at $z\sim6$ — 2612.12028
+2026-12-09 — [Stats] Simulation-Based Expectation-Maximization with Diffusion Models for Inferring Structured Backgrounds in Astronomical Images — 2612.12707
+2026-12-09 — [SMBHs] Formation of a Corona-Dominated Thin Disk in a Two-temperature General Relativistic Radiation Magnetohydrodynamics Simulation — 2612.11886
+2026-12-09 — [Stats] A model-independent likelihood for the DES 3x2pt analysis — 2612.13654
+2026-12-09 — [Galaxy Formation / Evolution] Decrypting The Physics of Strong-Line Metallicity Calibrations with MEGATRON: The Importance of ISM Conditions Driven by Cycles of Bursty Star Formation — 2612.11966
+2026-12-09 — [Dark Matter] Euclid: Data Release 1 (DR1) -- Discovery of new stellar streams in the Milky Way halo — 2612.13301
+2026-12-09 — [Galaxy Formation / Evolution] A Cross-Sample Consistency Test of Baryonic Feedback with Fast Radio Burst Dispersion Measures and the Kinematic Sunyaev-Zel'dovich Effect — 2612.12200
