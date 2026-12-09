@@ -27,8 +27,12 @@ Format:
   a nightly run; prefer the Dashboard buttons.
 
 ---
-last digest: 2026-12-08
+last digest: 2026-12-09
 2026-12-03 — Lenses in the Lines: Eight Strongly Lensed Ly$α$ Emitter Candidates from Spectroscopic Searches and Euclid Imaging — 2612.01542
 2026-12-07 — Robust Bayesian Time-Delay Inference through Posterior Repartitioning — 2612.07861
 2026-12-07 — Astrophysical rates of gravitational wave lensing by dark matter subhalos — 2612.07753
 2026-12-08 — TEMPLATES: A Highly Magnified Point-Like Source with Significant Flux Asymmetry at z=1.6 — 2612.11361
+2026-12-09 — Axion Strings from Strong-Lens Polarimetry — 2612.11894
+2026-12-09 — Prospects of Detection of Strongly Lensed Gravitational Wave Sources with International Gravitational Wave Observatory Network of Five Detectors — 2612.12498
+2026-12-09 — Spectroscopic redshifts of selected flat-spectrum radio sources II — 2612.12746
+2026-12-09 — RIOJA. A clumpy, dust-rich merger at $z=7.13$: JWST and ALMA characterization of A1689-zD1 — 2612.11936
