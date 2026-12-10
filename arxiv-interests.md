@@ -47,17 +47,7 @@ Format:
   race a nightly run; prefer the Dashboard buttons.
 
 ---
-last digest: 2026-12-09
-2026-12-03 — [Dark Matter] A deep learning measurement of self-interacting dark matter in the massive galaxy cluster A2744 — 2612.00145
-2026-12-03 — [Galaxy Formation / Evolution] The Grand-Design Barred-Spiral Galaxy GWS-CC50 Hosting a Broad-Line AGN at $z=2.9088$: Implications for Giant Spiral Formation at Cosmic Noon — 2612.00144
-2026-12-03 — [Dark Matter] Searching for Dark Matter Lines in the Public XRISM Archive and Prospects — 2612.00367
-2026-12-03 — [SMBHs] A bound on the nanohertz gravitational-wave background from \textit{Gaia} DR3 quasar proper motions, and a forecast for DR4 — 2612.00258
-2026-12-03 — [Stats] Differentiable forward modelling for field-level inference in Stage IV weak lensing surveys — 2612.00177
-2026-12-03 — [SMBHs] Formation of supermassive black holes in galactic nuclei. III. Merging intermediate-mass black holes and intermediate-mass ratio inspirals as LISA probes of seed growth — 2612.00175
-2026-12-03 — [SMBHs] Ultra Deep MIRI/MRS observations of GHZ2 at $z=12.34$: Insights into its starburst-dominated nature with limited AGN contribution — 2612.00237
-2026-12-03 — [Dark Matter] 21 cm Signatures of Mass-varying Dark Matter — 2612.02330
-2026-12-03 — [Stats] Coherent Amortized Evidence Synthesis for Hierarchical Bayesian Models — 2612.02128
-2026-12-03 — [Galaxy Formation / Evolution] Brightest Cluster Galaxies in the COLIBRE Simulation: A Three-Stage Assembly History — 2612.01994
+last digest: 2026-12-10
 2026-12-04 — [SMBHs] Ultralight Vector Boson Constraints from Supermassive Black Hole Binary OJ 287 — 2612.04512
 2026-12-04 — [SMBHs] Realistic Lightcurves and Observability of Quasars and Supermassive Black Hole Binaries in LSST — 2612.04495
 2026-12-04 — [SMBHs] The red-noise model sets the significance of gamma-ray quasi-periodic oscillations in blazars — 2612.05053
@@ -98,3 +88,13 @@ last digest: 2026-12-09
 2026-12-09 — [Galaxy Formation / Evolution] Decrypting The Physics of Strong-Line Metallicity Calibrations with MEGATRON: The Importance of ISM Conditions Driven by Cycles of Bursty Star Formation — 2612.11966
 2026-12-09 — [Dark Matter] Euclid: Data Release 1 (DR1) -- Discovery of new stellar streams in the Milky Way halo — 2612.13301
 2026-12-09 — [Galaxy Formation / Evolution] A Cross-Sample Consistency Test of Baryonic Feedback with Fast Radio Burst Dispersion Measures and the Kinematic Sunyaev-Zel'dovich Effect — 2612.12200
+2026-12-10 — [SMBHs] On growing massive black holes in VESTRAL: insights from high-$z$ galaxy formation simulations with a resolved interstellar medium — 2612.14071
+2026-12-10 — [Dark Matter] First evidence for a light axion-like particle in the CMB — 2612.14868
+2026-12-10 — [SMBHs] Nuclear X-ray--Balmer coupling and parsec-scale radio decoupling in local little red dot analogs — 2612.15003
+2026-12-10 — [Dark Matter] Probing the Diffuse Gamma-Ray Background with Neural Posterior Estimation and AEGIS — 2612.14067
+2026-12-10 — [SMBHs] The 1.4 μm Absorption Feature in X-ray-selected AGN and LRDs: Establishing a Stellar-population Baseline — 2612.15183
+2026-12-10 — [SMBHs] Most radio galaxies never become extended — 2612.13850
+2026-12-10 — [Galaxy Formation / Evolution] Bulge assembly and central star formation in massive star-forming galaxies at $z\sim1.5$ with JWST and ALMA — 2612.15386
+2026-12-10 — [Galaxy Formation / Evolution] GLIMPSE-D: Both internal and environmental processes form the "Bazaar" Proto-BCG at $z=3.74$ — 2612.13863
+2026-12-10 — [SMBHs] Extracting Host Dark Matter Halos of Quasars at Intermediate Redshifts: A Combined Clustering and Luminosity Function Based Approach — 2612.15322
+2026-12-10 — [Stats] Fast and differentiable integrals over products of Bessel functions for cosmological inference with pylevin — 2612.15473
