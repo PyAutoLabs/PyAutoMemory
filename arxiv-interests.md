@@ -47,17 +47,7 @@ Format:
   race a nightly run; prefer the Dashboard buttons.
 
 ---
-last digest: 2026-12-10
-2026-12-04 — [SMBHs] Ultralight Vector Boson Constraints from Supermassive Black Hole Binary OJ 287 — 2612.04512
-2026-12-04 — [SMBHs] Realistic Lightcurves and Observability of Quasars and Supermassive Black Hole Binaries in LSST — 2612.04495
-2026-12-04 — [SMBHs] The red-noise model sets the significance of gamma-ray quasi-periodic oscillations in blazars — 2612.05053
-2026-12-04 — [Dark Matter] Cosmological Implications of the LUX-ZEPLIN Event for Boosted Dark Matter — 2612.04498
-2026-12-04 — [Stats] Conditional latent factorisation for equation discovery: Discovering interpretable stellar mass equations from representations of galaxy spectra — 2612.04541
-2026-12-04 — [Stats] Finite-Sample Valid and Asymptotically Efficient Simulation-Based Inference — 2612.04938
-2026-12-04 — [SMBHs] Toward an Efficient Separation of Individual Signals and Stochastic Backgrounds in Future Pulsar Timing Arrays — 2612.05433
-2026-12-04 — [Galaxy Formation / Evolution] JWST Predictions for $z > 10$ Galaxies from the Renaissance Simulations -- II: Emission Lines — 2612.04529
-2026-12-04 — [Galaxy Formation / Evolution] The DECam MAGIC Survey: The Spatial Distribution of Low-metallicity Stars in Dwarf Spheroidal Galaxies — 2612.04899
-2026-12-04 — [SMBHs] Millimeter Synchrotron Emission from Radially Structured AGN Coronae: a Magnetic-Field Profile for IC 4329A — 2612.05249
+last digest: 2026-12-11
 2026-12-07 — [Galaxy Formation / Evolution] VESTRAL: resolved ISM, sub-parsec, star-by-star cosmological simulations of high-redshift galaxy formation — 2612.06398
 2026-12-07 — [SMBHs] Extended shocks and jet$-$gas interaction in a $z\approx3.5$ radio AGN revealed by JWST/NIRSpec IFU — 2612.06448
 2026-12-07 — [SMBHs] Does the Jet of M87* Precess or Wobble? — 2612.06406
@@ -98,3 +88,13 @@ last digest: 2026-12-10
 2026-12-10 — [Galaxy Formation / Evolution] GLIMPSE-D: Both internal and environmental processes form the "Bazaar" Proto-BCG at $z=3.74$ — 2612.13863
 2026-12-10 — [SMBHs] Extracting Host Dark Matter Halos of Quasars at Intermediate Redshifts: A Combined Clustering and Luminosity Function Based Approach — 2612.15322
 2026-12-10 — [Stats] Fast and differentiable integrals over products of Bessel functions for cosmological inference with pylevin — 2612.15473
+2026-12-11 — [Dark Matter] The Fermi 20 GeV Excess Does Not Trace Dark Matter Annihilation — 2612.15648
+2026-12-11 — [Galaxy Formation / Evolution] Chaos at cosmic dawn: Constraining mass- and redshift-dependent stochasticity with high-redshift UV luminosity functions — 2612.15678
+2026-12-11 — [SMBHs] Resolving the Ansky anomaly: a binary black hole model for its quasi-periodic eruptions — 2612.16799
+2026-12-11 — [Stats] GlycINN: Stellar Population Inference from Optical Spectra with Conditional Invertible Neural Networks — 2612.17117
+2026-12-11 — [SMBHs] Gentle feedback in M58: Jet-driven shocks couple efficiently to molecular gas — 2612.15689
+2026-12-11 — [Dark Matter] The Cooling Curve is All You Need: An Effective Framework for Weakly Dissipative Self-Interacting Dark Matter and Dissipation-Accelerated Core Collapse — 2612.15647
+2026-12-11 — [Stats] platypus: Cosmological Field Level Inference and Rapid Mock Generation for the Ly$α$ Forest — 2612.16179
+2026-12-11 — [SMBHs] Will the real Black Hole please stand up? An Intermediate-Mass Black Hole in the Globular Cluster RZ2109 — 2612.15652
+2026-12-11 — [SMBHs] Embers of Active Galactic Nuclei: Ubiquitous Luminous Infrared Echoes from Tidal Disruption Events with Quasiperiodic Eruptions — 2612.16922
+2026-12-11 — [Stats] Testing Dynamical Dark Energy with the PRIYA-eBOSS Lyman-$α$ Forest Likelihood — 2612.15935
