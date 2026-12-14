@@ -27,9 +27,7 @@ Format:
   a nightly run; prefer the Dashboard buttons.
 
 ---
-last digest: 2026-12-11
-2026-12-07 — Robust Bayesian Time-Delay Inference through Posterior Repartitioning — 2612.07861
-2026-12-07 — Astrophysical rates of gravitational wave lensing by dark matter subhalos — 2612.07753
+last digest: 2026-12-14
 2026-12-08 — TEMPLATES: A Highly Magnified Point-Like Source with Significant Flux Asymmetry at z=1.6 — 2612.11361
 2026-12-09 — Axion Strings from Strong-Lens Polarimetry — 2612.11894
 2026-12-09 — Prospects of Detection of Strongly Lensed Gravitational Wave Sources with International Gravitational Wave Observatory Network of Five Detectors — 2612.12498
@@ -38,3 +36,4 @@ last digest: 2026-12-11
 2026-12-10 — Cosmological-Model-Independent $H_0$ from GWTC-5.0 Standard Sirens, Unanchored Type Ia Supernovae, and TDCOSMO Time-Delay Lenses — 2612.15168
 2026-12-11 — Explaining dense perturbers in strong lensing with a small-scale-enhanced primordial power spectrum — 2612.16183
 2026-12-11 — Lensing Anomalies from Wave Dark Matter in Galaxy Clusters — 2612.15665
+2026-12-14 — The QUBRICS Collection of the most luminous quasars at $2.5<z\leq5$ — 2612.18884
