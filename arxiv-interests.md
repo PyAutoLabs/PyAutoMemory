@@ -47,17 +47,7 @@ Format:
   race a nightly run; prefer the Dashboard buttons.
 
 ---
-last digest: 2026-12-11
-2026-12-07 — [Galaxy Formation / Evolution] VESTRAL: resolved ISM, sub-parsec, star-by-star cosmological simulations of high-redshift galaxy formation — 2612.06398
-2026-12-07 — [SMBHs] Extended shocks and jet$-$gas interaction in a $z\approx3.5$ radio AGN revealed by JWST/NIRSpec IFU — 2612.06448
-2026-12-07 — [SMBHs] Does the Jet of M87* Precess or Wobble? — 2612.06406
-2026-12-07 — [Stats] Kalman Posterior Sampling with Diffusion Priors and Simulation-Based Likelihoods — 2612.07328
-2026-12-07 — [Dark Matter] Euclid Data Release (DR1). The flattening of dark matter haloes from galaxy-galaxy weak lensing — 2612.06413
-2026-12-07 — [SMBHs] Ansky: Quasi-periodic eruptions in a supermassive black hole binary — 2612.07076
-2026-12-07 — [SMBHs] Disentangling jet-environment connections with 400,000 radio galaxies from the LOFAR Two-Metre Sky Survey — 2612.06624
-2026-12-07 — [Dark Matter] Large-scale distribution of mass versus light in DESI DR1: a luminosity-weighted clustering search for the relative distribution of baryons and dark matter — 2612.07674
-2026-12-07 — [Galaxy Formation / Evolution] Starburst in Pieces at High Redshift: A Sub-kpc View of Stars, Dust, Ionized, and Molecular Gas in GN20 — 2612.06410
-2026-12-07 — [Galaxy Formation / Evolution] The Magpie project: simulating the faintest satellite galaxies around the Milky Way with hydrodynamical and semi-analytical methods — 2612.06626
+last digest: 2026-12-14
 2026-12-08 — [SMBHs] Balmer Degeneracies and Paschen Diagnostics in Little Red Dots — 2612.08796
 2026-12-08 — [SMBHs] Enhanced N/O Ratios in Little Red Dots are from Supermassive Stars — 2612.08195
 2026-12-08 — [Stats] Introducing Diffsky: A Differentiable Model of the Galaxy-Halo Connection — 2612.09353
@@ -98,3 +88,13 @@ last digest: 2026-12-11
 2026-12-11 — [SMBHs] Will the real Black Hole please stand up? An Intermediate-Mass Black Hole in the Globular Cluster RZ2109 — 2612.15652
 2026-12-11 — [SMBHs] Embers of Active Galactic Nuclei: Ubiquitous Luminous Infrared Echoes from Tidal Disruption Events with Quasiperiodic Eruptions — 2612.16922
 2026-12-11 — [Stats] Testing Dynamical Dark Energy with the PRIYA-eBOSS Lyman-$α$ Forest Likelihood — 2612.15935
+2026-12-14 — [SMBHs] MIDIS: Probing Little Red Dots at the Highest Redshifts — 2612.17552
+2026-12-14 — [SMBHs] Improved Constraints on the Central Intermediate-Mass Black Hole in Omega Centauri via an Expanded High-Velocity Stellar Sample — 2612.17784
+2026-12-14 — [SMBHs] Radio Properties of BBQSORS: an Object in Advanced Transition from Little Red Dot to Quasar — 2612.18864
+2026-12-14 — [Dark Matter] Dark Matter Polytonality: Signatures of Fractional Self-Interacting Dark Matter on Halo Structure — 2612.17819
+2026-12-14 — [Dark Matter] It's only a paper MOND: Flat megaparsec-scale rotation curves as an artifact of photometric isolation — 2612.18036
+2026-12-14 — [SMBHs] The shape of broad Balmer lines in quasars: accretion, inclination, and everything in between — 2612.17577
+2026-12-14 — [Stats] A posterior-predictive perspective on CMB and DESI consistency — 2612.18978
+2026-12-14 — [Dark Matter] No Stream in Gaia DR4: Evidence that Ursa Major III/UNIONS 1 Is a Galaxy — 2612.18714
+2026-12-14 — [Stats] Edelweiss: reversible-jump sampling of LISA Galactic binaries with learned residual-conditioned proposals — 2612.17535
+2026-12-14 — [Dark Matter] SIG4: A Public SIDM Simulation Package Based on GADGET-4 — 2612.17603
