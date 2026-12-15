@@ -47,17 +47,7 @@ Format:
   race a nightly run; prefer the Dashboard buttons.
 
 ---
-last digest: 2026-12-14
-2026-12-08 — [SMBHs] Balmer Degeneracies and Paschen Diagnostics in Little Red Dots — 2612.08796
-2026-12-08 — [SMBHs] Enhanced N/O Ratios in Little Red Dots are from Supermassive Stars — 2612.08195
-2026-12-08 — [Stats] Introducing Diffsky: A Differentiable Model of the Galaxy-Halo Connection — 2612.09353
-2026-12-08 — [Galaxy Formation / Evolution] CMB Secondary Measurements Rule Out Modified Cosmology for High-Redshift JWST Observations — 2612.11182
-2026-12-08 — [SMBHs] Lepton Loading and Radio Loudness of Active Galactic Nucleus Jets — 2612.09452
-2026-12-08 — [Stats] Subgrid Invariant Simulation Inference of Lyman Continuum Escape Utilizing Nebular Diagnostics — 2612.09128
-2026-12-08 — [SMBHs] Constraining the Geometry of Little Red Dots from their Scattering-Broadened Emission Lines — 2612.09829
-2026-12-08 — [Galaxy Formation / Evolution] SAGE26 Paper II: Modelling JWST observations with highly-efficient star-forming galaxies — 2612.10074
-2026-12-08 — [Dark Matter] Quasinormal modes of rotating black holes in astrophysical dark-matter halos — 2612.10179
-2026-12-08 — [Stats] Evidence for a relativistic dipole in galaxy clustering on linear scales — 2612.09545
+last digest: 2026-12-15
 2026-12-09 — [SMBHs] Excluding not-quite-primordial black holes as seeds of Little Red Dots — 2612.13562
 2026-12-09 — [SMBHs] Little red dots and N/O rich AGN: the concomitant evolution of a surrounding Nuclear Star Cluster and its AGB stellar winds and dust — 2612.11943
 2026-12-09 — [SMBHs] Discovery of the most distant odd radio circle known to-date reveals its nature as fossil AGN lobes — 2612.12905
@@ -98,3 +88,13 @@ last digest: 2026-12-14
 2026-12-14 — [Dark Matter] No Stream in Gaia DR4: Evidence that Ursa Major III/UNIONS 1 Is a Galaxy — 2612.18714
 2026-12-14 — [Stats] Edelweiss: reversible-jump sampling of LISA Galactic binaries with learned residual-conditioned proposals — 2612.17535
 2026-12-14 — [Dark Matter] SIG4: A Public SIDM Simulation Package Based on GADGET-4 — 2612.17603
+2026-12-15 — [SMBHs] The fraction of AGN at $z \geq 5$: constraints from the DAWN JWST Archive — 2612.20217
+2026-12-15 — [Galaxy Formation / Evolution] A hot-dust clock reveals host-galaxy evolution driven by quasar feedback — 2612.22524
+2026-12-15 — [Dark Matter] Strong Constraints on Evaporating Primordial Black Holes and Sub-GeV Dark Matter with Interstellar H$α$ Emission — 2612.19331
+2026-12-15 — [Dark Matter] How heavy can thermal self-interacting dark matter be? — 2612.19291
+2026-12-15 — [SMBHs] Are "Changing-look" Active Galactic Nuclei Special in the Coevolution of Supermassive Black Holes and their Hosts? III. Statistics of a Large Sample — 2612.21884
+2026-12-15 — [Stats] Inferring Halo Mass from Member Galaxies Using Conditional Luminosity Functions and Application to the Milky Way — 2612.22269
+2026-12-15 — [Dark Matter] (Non-)Convergence of the Small-Scale Ly$α$ Forest Flux Power Spectrum at $z = 4-5$ in Blue Tilt Cosmologies — 2612.19251
+2026-12-15 — [SMBHs] Deceleration of a fast quasar outflow on kiloparsec scales — 2612.21954
+2026-12-15 — [SMBHs] DIVER: Nitrogen Enrichment and High-density Ionized Gas across Galaxies, AGNs and LRDs — 2612.19264
+2026-12-15 — [Galaxy Formation / Evolution] Quiescent Maximus: A first look at the most massive quiescent galaxies with Roman — 2612.22850
