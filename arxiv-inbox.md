@@ -27,8 +27,7 @@ Format:
   a nightly run; prefer the Dashboard buttons.
 
 ---
-last digest: 2026-12-14
-2026-12-08 — TEMPLATES: A Highly Magnified Point-Like Source with Significant Flux Asymmetry at z=1.6 — 2612.11361
+last digest: 2026-12-15
 2026-12-09 — Axion Strings from Strong-Lens Polarimetry — 2612.11894
 2026-12-09 — Prospects of Detection of Strongly Lensed Gravitational Wave Sources with International Gravitational Wave Observatory Network of Five Detectors — 2612.12498
 2026-12-09 — Spectroscopic redshifts of selected flat-spectrum radio sources II — 2612.12746
@@ -37,3 +36,5 @@ last digest: 2026-12-14
 2026-12-11 — Explaining dense perturbers in strong lensing with a small-scale-enhanced primordial power spectrum — 2612.16183
 2026-12-11 — Lensing Anomalies from Wave Dark Matter in Galaxy Clusters — 2612.15665
 2026-12-14 — The QUBRICS Collection of the most luminous quasars at $2.5<z\leq5$ — 2612.18884
+2026-12-15 — Probing Dark Matter Substructure with Time-Delay Anomalies in Lensed FRBs — 2612.20072
+2026-12-15 — A JWST-updated strong-lensing model of MACS J1206.2-0847: extended surface-brightness constraints from the Snake arc — 2612.19835
