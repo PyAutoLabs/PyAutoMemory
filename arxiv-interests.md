@@ -47,17 +47,7 @@ Format:
   race a nightly run; prefer the Dashboard buttons.
 
 ---
-last digest: 2026-12-15
-2026-12-09 — [SMBHs] Excluding not-quite-primordial black holes as seeds of Little Red Dots — 2612.13562
-2026-12-09 — [SMBHs] Little red dots and N/O rich AGN: the concomitant evolution of a surrounding Nuclear Star Cluster and its AGB stellar winds and dust — 2612.11943
-2026-12-09 — [SMBHs] Discovery of the most distant odd radio circle known to-date reveals its nature as fossil AGN lobes — 2612.12905
-2026-12-09 — [Galaxy Formation / Evolution] MINERVA Medium Band JWST Photometry Reveals Two Newly Discovered Massive Quiescent Galaxies at $z\sim6$ — 2612.12028
-2026-12-09 — [Stats] Simulation-Based Expectation-Maximization with Diffusion Models for Inferring Structured Backgrounds in Astronomical Images — 2612.12707
-2026-12-09 — [SMBHs] Formation of a Corona-Dominated Thin Disk in a Two-temperature General Relativistic Radiation Magnetohydrodynamics Simulation — 2612.11886
-2026-12-09 — [Stats] A model-independent likelihood for the DES 3x2pt analysis — 2612.13654
-2026-12-09 — [Galaxy Formation / Evolution] Decrypting The Physics of Strong-Line Metallicity Calibrations with MEGATRON: The Importance of ISM Conditions Driven by Cycles of Bursty Star Formation — 2612.11966
-2026-12-09 — [Dark Matter] Euclid: Data Release 1 (DR1) -- Discovery of new stellar streams in the Milky Way halo — 2612.13301
-2026-12-09 — [Galaxy Formation / Evolution] A Cross-Sample Consistency Test of Baryonic Feedback with Fast Radio Burst Dispersion Measures and the Kinematic Sunyaev-Zel'dovich Effect — 2612.12200
+last digest: 2026-12-16
 2026-12-10 — [SMBHs] On growing massive black holes in VESTRAL: insights from high-$z$ galaxy formation simulations with a resolved interstellar medium — 2612.14071
 2026-12-10 — [Dark Matter] First evidence for a light axion-like particle in the CMB — 2612.14868
 2026-12-10 — [SMBHs] Nuclear X-ray--Balmer coupling and parsec-scale radio decoupling in local little red dot analogs — 2612.15003
@@ -98,3 +88,13 @@ last digest: 2026-12-15
 2026-12-15 — [SMBHs] Deceleration of a fast quasar outflow on kiloparsec scales — 2612.21954
 2026-12-15 — [SMBHs] DIVER: Nitrogen Enrichment and High-density Ionized Gas across Galaxies, AGNs and LRDs — 2612.19264
 2026-12-15 — [Galaxy Formation / Evolution] Quiescent Maximus: A first look at the most massive quiescent galaxies with Roman — 2612.22850
+2026-12-16 — [SMBHs] Little Red Dots and Other Overmassive Black Holes from Primordial Black Hole Seeds: A Two-Stage Model for Structure Formation — 2612.23169
+2026-12-16 — [Stats] CMB cosmology with simulation-based inference — 2612.25086
+2026-12-16 — [Stats] A necessary and sufficient criterion for live-point independence in MCMC-based nested sampling — 2612.23250
+2026-12-16 — [Dark Matter] Evolution of galactic halos with collisionless and self-interacting dark matter — 2612.23149
+2026-12-16 — [Stats] pop-cosmos: Bayesian spectral energy distribution modeling for all KiDS weak-lensing sources — 2612.23151
+2026-12-16 — [Galaxy Formation / Evolution] Searching for Population III stars: first constraints from a JWST/NIRSpec IFU survey around massive galaxies at reionization — 2612.24664
+2026-12-16 — [SMBHs] Expedited growth of intermediate-mass black holes fed by repeated tidal disruption of stars — 2612.23485
+2026-12-16 — [SMBHs] Little Red Dots in the Mid-Infrared: Diversity and Clues to Their Physical Origins — 2612.23124
+2026-12-16 — [SMBHs] The exceptional properties of the changing-look AGN SDSS J160339.42+142047.7: runaway supermassive black hole, binary, or warped-disk instability? — 2612.24506
+2026-12-16 — [SMBHs] Learning AGN Properties from Redshift to Black Hole Mass with Low-Resolution Gaia XP Spectra — 2612.25090
