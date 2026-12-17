@@ -47,17 +47,7 @@ Format:
   race a nightly run; prefer the Dashboard buttons.
 
 ---
-last digest: 2026-12-16
-2026-12-10 — [SMBHs] On growing massive black holes in VESTRAL: insights from high-$z$ galaxy formation simulations with a resolved interstellar medium — 2612.14071
-2026-12-10 — [Dark Matter] First evidence for a light axion-like particle in the CMB — 2612.14868
-2026-12-10 — [SMBHs] Nuclear X-ray--Balmer coupling and parsec-scale radio decoupling in local little red dot analogs — 2612.15003
-2026-12-10 — [Dark Matter] Probing the Diffuse Gamma-Ray Background with Neural Posterior Estimation and AEGIS — 2612.14067
-2026-12-10 — [SMBHs] The 1.4 μm Absorption Feature in X-ray-selected AGN and LRDs: Establishing a Stellar-population Baseline — 2612.15183
-2026-12-10 — [SMBHs] Most radio galaxies never become extended — 2612.13850
-2026-12-10 — [Galaxy Formation / Evolution] Bulge assembly and central star formation in massive star-forming galaxies at $z\sim1.5$ with JWST and ALMA — 2612.15386
-2026-12-10 — [Galaxy Formation / Evolution] GLIMPSE-D: Both internal and environmental processes form the "Bazaar" Proto-BCG at $z=3.74$ — 2612.13863
-2026-12-10 — [SMBHs] Extracting Host Dark Matter Halos of Quasars at Intermediate Redshifts: A Combined Clustering and Luminosity Function Based Approach — 2612.15322
-2026-12-10 — [Stats] Fast and differentiable integrals over products of Bessel functions for cosmological inference with pylevin — 2612.15473
+last digest: 2026-12-17
 2026-12-11 — [Dark Matter] The Fermi 20 GeV Excess Does Not Trace Dark Matter Annihilation — 2612.15648
 2026-12-11 — [Galaxy Formation / Evolution] Chaos at cosmic dawn: Constraining mass- and redshift-dependent stochasticity with high-redshift UV luminosity functions — 2612.15678
 2026-12-11 — [SMBHs] Resolving the Ansky anomaly: a binary black hole model for its quasi-periodic eruptions — 2612.16799
@@ -98,3 +88,13 @@ last digest: 2026-12-16
 2026-12-16 — [SMBHs] Little Red Dots in the Mid-Infrared: Diversity and Clues to Their Physical Origins — 2612.23124
 2026-12-16 — [SMBHs] The exceptional properties of the changing-look AGN SDSS J160339.42+142047.7: runaway supermassive black hole, binary, or warped-disk instability? — 2612.24506
 2026-12-16 — [SMBHs] Learning AGN Properties from Redshift to Black Hole Mass with Low-Resolution Gaia XP Spectra — 2612.25090
+2026-12-17 — [SMBHs] From seeds to supermassive black holes: observational diagnostics of black hole seeding at high redshift — 2612.27207
+2026-12-17 — [SMBHs] Multi-band Extended Emission in CEERS Little Red Dots — 2612.25810
+2026-12-17 — [SMBHs] Undermassive Host Galaxies in Three $z\sim7.5$ Quasars from Information-Preserving Resampled JWST Imaging — 2612.25384
+2026-12-17 — [Stats] Bayesian Agentic Equation Discovery for Marginalizing over Uncertain Subgrid Physics — 2612.25370
+2026-12-17 — [SMBHs] The MandelZoom project III: intermediate-mass black hole growth regulated by stellar feedback and AGN jets from accretion disc to circumgalactic scales — 2612.26735
+2026-12-17 — [Dark Matter] A dark matter halo in NGC 6397? The role of tides and stellar distances — 2612.27219
+2026-12-17 — [Stats] Uncovering the intergalactic medium temperature in quasar proximity zones during reionisation with machine learning — 2612.27122
+2026-12-17 — [Dark Matter] Ultracompact minihalo abundances and their implications for primordial black hole formation — 2612.25296
+2026-12-17 — [SMBHs] From Quenching to Fueling: How Supernova Feedback Shapes Black Hole Accretion in Galactic Nuclei — 2612.25353
+2026-12-17 — [SMBHs] BAQARO II: Reproducing Quasar Proximity Zones at $z\approx6$ with Stochastic Lightcurves — 2612.25312
