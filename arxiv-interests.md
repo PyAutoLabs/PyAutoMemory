@@ -47,17 +47,7 @@ Format:
   race a nightly run; prefer the Dashboard buttons.
 
 ---
-last digest: 2026-12-17
-2026-12-11 — [Dark Matter] The Fermi 20 GeV Excess Does Not Trace Dark Matter Annihilation — 2612.15648
-2026-12-11 — [Galaxy Formation / Evolution] Chaos at cosmic dawn: Constraining mass- and redshift-dependent stochasticity with high-redshift UV luminosity functions — 2612.15678
-2026-12-11 — [SMBHs] Resolving the Ansky anomaly: a binary black hole model for its quasi-periodic eruptions — 2612.16799
-2026-12-11 — [Stats] GlycINN: Stellar Population Inference from Optical Spectra with Conditional Invertible Neural Networks — 2612.17117
-2026-12-11 — [SMBHs] Gentle feedback in M58: Jet-driven shocks couple efficiently to molecular gas — 2612.15689
-2026-12-11 — [Dark Matter] The Cooling Curve is All You Need: An Effective Framework for Weakly Dissipative Self-Interacting Dark Matter and Dissipation-Accelerated Core Collapse — 2612.15647
-2026-12-11 — [Stats] platypus: Cosmological Field Level Inference and Rapid Mock Generation for the Ly$α$ Forest — 2612.16179
-2026-12-11 — [SMBHs] Will the real Black Hole please stand up? An Intermediate-Mass Black Hole in the Globular Cluster RZ2109 — 2612.15652
-2026-12-11 — [SMBHs] Embers of Active Galactic Nuclei: Ubiquitous Luminous Infrared Echoes from Tidal Disruption Events with Quasiperiodic Eruptions — 2612.16922
-2026-12-11 — [Stats] Testing Dynamical Dark Energy with the PRIYA-eBOSS Lyman-$α$ Forest Likelihood — 2612.15935
+last digest: 2026-12-18
 2026-12-14 — [SMBHs] MIDIS: Probing Little Red Dots at the Highest Redshifts — 2612.17552
 2026-12-14 — [SMBHs] Improved Constraints on the Central Intermediate-Mass Black Hole in Omega Centauri via an Expanded High-Velocity Stellar Sample — 2612.17784
 2026-12-14 — [SMBHs] Radio Properties of BBQSORS: an Object in Advanced Transition from Little Red Dot to Quasar — 2612.18864
@@ -98,3 +88,13 @@ last digest: 2026-12-17
 2026-12-17 — [Dark Matter] Ultracompact minihalo abundances and their implications for primordial black hole formation — 2612.25296
 2026-12-17 — [SMBHs] From Quenching to Fueling: How Supernova Feedback Shapes Black Hole Accretion in Galactic Nuclei — 2612.25353
 2026-12-17 — [SMBHs] BAQARO II: Reproducing Quasar Proximity Zones at $z\approx6$ with Stochastic Lightcurves — 2612.25312
+2026-12-18 — [SMBHs] Beyond Little Red Dots: a RUBIES Census of Broad-line AGN at $3<z<9$ — 2612.29432
+2026-12-18 — [SMBHs] Quasars probing Little Red Dots: no strong MgII absorption 56 kpc from a broad-line AGN at z=4.7 — 2612.29135
+2026-12-18 — [Stats] Normalizing Flow Reionization Likelihood for Cosmological and Astrophysical Constraints — 2612.29400
+2026-12-18 — [Stats] Batched nested sampling with adaptive differential-evolution moves — 2612.27379
+2026-12-18 — [Stats] Simulation-based inference of the galaxy-halo connection with kNN statistics in deep photometric surveys — 2612.29401
+2026-12-18 — [Dark Matter] Simulation Based Inference Constraints on the Milky Way - LMC System using Gaia DR4 — 2612.27403
+2026-12-18 — [SMBHs] Seeding the First Galaxies through Primordial Black Hole Clustering — 2612.29289
+2026-12-18 — [Dark Matter] Following the Tracks: A Priority Sample of Via Machinae Stellar Stream Candidates — 2612.27468
+2026-12-18 — [SMBHs] The Role of the Bulge Potential in SMBH Growth during Galaxy Mergers — 2612.29174
+2026-12-18 — [SMBHs] Stirring the Heart of the Fountain: JWST's View of Black Hole-Driven Jets, Shocks, and Star Formation in Abell 2597 — 2612.29438
