@@ -27,11 +27,11 @@ Format:
   a nightly run; prefer the Dashboard buttons.
 
 ---
-last digest: 2026-12-18
-2026-12-14 — The QUBRICS Collection of the most luminous quasars at $2.5<z\leq5$ — 2612.18884
+last digest: 2026-12-21
 2026-12-15 — Probing Dark Matter Substructure with Time-Delay Anomalies in Lensed FRBs — 2612.20072
 2026-12-15 — A JWST-updated strong-lensing model of MACS J1206.2-0847: extended surface-brightness constraints from the Snake arc — 2612.19835
 2026-12-16 — A new era in strong gravitational lensing -- The first cluster lens model from Roman imaging and spectroscopy — 2612.25143
 2026-12-16 — What a point lens cannot mimic: dark-matter environments of black holes in wave-optics lensing — 2612.24846
 2026-12-18 — A first look at galaxy-scale strong lenses with Roman — 2612.29317
 2026-12-18 — Dual AGN Candidate in the Host of the Wide-Separation Lensed Quasar SDSS J1326+4806 — 2612.28514
+2026-12-21 — A practical approach to power-law elliptical multipole perturbations in strong gravitational lensing — 2612.31250
