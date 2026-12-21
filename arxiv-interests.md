@@ -47,17 +47,7 @@ Format:
   race a nightly run; prefer the Dashboard buttons.
 
 ---
-last digest: 2026-12-18
-2026-12-14 — [SMBHs] MIDIS: Probing Little Red Dots at the Highest Redshifts — 2612.17552
-2026-12-14 — [SMBHs] Improved Constraints on the Central Intermediate-Mass Black Hole in Omega Centauri via an Expanded High-Velocity Stellar Sample — 2612.17784
-2026-12-14 — [SMBHs] Radio Properties of BBQSORS: an Object in Advanced Transition from Little Red Dot to Quasar — 2612.18864
-2026-12-14 — [Dark Matter] Dark Matter Polytonality: Signatures of Fractional Self-Interacting Dark Matter on Halo Structure — 2612.17819
-2026-12-14 — [Dark Matter] It's only a paper MOND: Flat megaparsec-scale rotation curves as an artifact of photometric isolation — 2612.18036
-2026-12-14 — [SMBHs] The shape of broad Balmer lines in quasars: accretion, inclination, and everything in between — 2612.17577
-2026-12-14 — [Stats] A posterior-predictive perspective on CMB and DESI consistency — 2612.18978
-2026-12-14 — [Dark Matter] No Stream in Gaia DR4: Evidence that Ursa Major III/UNIONS 1 Is a Galaxy — 2612.18714
-2026-12-14 — [Stats] Edelweiss: reversible-jump sampling of LISA Galactic binaries with learned residual-conditioned proposals — 2612.17535
-2026-12-14 — [Dark Matter] SIG4: A Public SIDM Simulation Package Based on GADGET-4 — 2612.17603
+last digest: 2026-12-21
 2026-12-15 — [SMBHs] The fraction of AGN at $z \geq 5$: constraints from the DAWN JWST Archive — 2612.20217
 2026-12-15 — [Galaxy Formation / Evolution] A hot-dust clock reveals host-galaxy evolution driven by quasar feedback — 2612.22524
 2026-12-15 — [Dark Matter] Strong Constraints on Evaporating Primordial Black Holes and Sub-GeV Dark Matter with Interstellar H$α$ Emission — 2612.19331
@@ -98,3 +88,13 @@ last digest: 2026-12-18
 2026-12-18 — [Dark Matter] Following the Tracks: A Priority Sample of Via Machinae Stellar Stream Candidates — 2612.27468
 2026-12-18 — [SMBHs] The Role of the Bulge Potential in SMBH Growth during Galaxy Mergers — 2612.29174
 2026-12-18 — [SMBHs] Stirring the Heart of the Fountain: JWST's View of Black Hole-Driven Jets, Shocks, and Star Formation in Abell 2597 — 2612.29438
+2026-12-21 — [SMBHs] ASPIRE z>6.5 Quasar Host Galaxy Sample: Diverse Host Galaxies, the Black Hole-Host Relation, and Multiwavelength Multiscale Analysis — 2612.31041
+2026-12-21 — [SMBHs] OpenOrbit: Four million binaries and 45 black hole candidates from Gaia DR4 astrometry — 2612.30798
+2026-12-21 — [Stats] Robust neural inference for gravitational waves through test-time adaptation — 2612.31042
+2026-12-21 — [Stats] Probabilistic Reconstruction of Cosmic Fields from Galaxy Point-Cloud Data — 2612.30936
+2026-12-21 — [SMBHs] The transition from supernova- to AGN-feedback dominated phase in CROCODILE simulation — 2612.30099
+2026-12-21 — [SMBHs] Photospheric inverse-Compton cooling sets a parsec-scale radio escape threshold in little red dots — 2612.29858
+2026-12-21 — [Dark Matter] Searching for Ultralight Dark Matter with Pulsar Timing Correlations as a Smoking Gun — 2612.31329
+2026-12-21 — [SMBHs] Tidal disruption events as probes of supermassive black-hole binarity: the case of AT2018fyk — 2612.31160
+2026-12-21 — [Galaxy Formation / Evolution] A unified galaxy model for UV and H$α$ emission at z > 4 from JWST to Roman and SPHEREx — 2612.29528
+2026-12-21 — [SMBHs] The Protocluster Environments of Little Red Dots — 2612.29499
