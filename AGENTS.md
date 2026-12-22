@@ -9,14 +9,14 @@ bibliographies. (The organs and boundaries are defined once in
 
 Memory is **pull-only, on demand** — no agent queries it automatically. Consult
 it when the work is scientific or a plan names a domain (lensing, SMBH,
-CTI/Euclid, inference methods, galaxy evolution); skip it entirely for
+CTI/Euclid, inference methods, galaxy evolution, data reduction); skip it entirely for
 packaging, tooling, and workflow tasks.
 
 When you do read:
 
 1. **Index first.** Start at [`index.md`](index.md), then the relevant
    sub-wiki's own `index.md` (`wiki/lensing/`, `wiki/smbh/`, `wiki/cti/`,
-   `wiki/methods/`, `wiki/galaxies/`).
+   `wiki/methods/`, `wiki/galaxies/`, `wiki/reduction/`).
 2. **Then at most 2–3 pages.** Read only the concept/entity/source pages the
    index points you to. **Never bulk-load a sub-wiki.**
 3. **Do not couple to the internal layout** — reach pages through the indexes,

@@ -25,6 +25,9 @@ the schema in [`wiki/AGENTS.md`](wiki/AGENTS.md).
   evolution.** Massive ellipticals (MASSIVE survey), bulge/disk
   decomposition, IFU spectroscopy, stellar halos, COSMOS,
   high-redshift, halo-galaxy connection, galaxy-scale DM geometry.
+- [`wiki/reduction/`](wiki/reduction/index.md) — **data reduction.**
+  Drizzling and undersampling, correlated noise, PSFs from stars, cosmic
+  rays, and how published lens samples were reduced (HST, Keck).
 
 ## Reading queue
 
