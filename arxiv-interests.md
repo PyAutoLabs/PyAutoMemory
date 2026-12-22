@@ -47,17 +47,7 @@ Format:
   race a nightly run; prefer the Dashboard buttons.
 
 ---
-last digest: 2026-12-21
-2026-12-15 — [SMBHs] The fraction of AGN at $z \geq 5$: constraints from the DAWN JWST Archive — 2612.20217
-2026-12-15 — [Galaxy Formation / Evolution] A hot-dust clock reveals host-galaxy evolution driven by quasar feedback — 2612.22524
-2026-12-15 — [Dark Matter] Strong Constraints on Evaporating Primordial Black Holes and Sub-GeV Dark Matter with Interstellar H$α$ Emission — 2612.19331
-2026-12-15 — [Dark Matter] How heavy can thermal self-interacting dark matter be? — 2612.19291
-2026-12-15 — [SMBHs] Are "Changing-look" Active Galactic Nuclei Special in the Coevolution of Supermassive Black Holes and their Hosts? III. Statistics of a Large Sample — 2612.21884
-2026-12-15 — [Stats] Inferring Halo Mass from Member Galaxies Using Conditional Luminosity Functions and Application to the Milky Way — 2612.22269
-2026-12-15 — [Dark Matter] (Non-)Convergence of the Small-Scale Ly$α$ Forest Flux Power Spectrum at $z = 4-5$ in Blue Tilt Cosmologies — 2612.19251
-2026-12-15 — [SMBHs] Deceleration of a fast quasar outflow on kiloparsec scales — 2612.21954
-2026-12-15 — [SMBHs] DIVER: Nitrogen Enrichment and High-density Ionized Gas across Galaxies, AGNs and LRDs — 2612.19264
-2026-12-15 — [Galaxy Formation / Evolution] Quiescent Maximus: A first look at the most massive quiescent galaxies with Roman — 2612.22850
+last digest: 2026-12-22
 2026-12-16 — [SMBHs] Little Red Dots and Other Overmassive Black Holes from Primordial Black Hole Seeds: A Two-Stage Model for Structure Formation — 2612.23169
 2026-12-16 — [Stats] CMB cosmology with simulation-based inference — 2612.25086
 2026-12-16 — [Stats] A necessary and sufficient criterion for live-point independence in MCMC-based nested sampling — 2612.23250
@@ -98,3 +88,13 @@ last digest: 2026-12-21
 2026-12-21 — [SMBHs] Tidal disruption events as probes of supermassive black-hole binarity: the case of AT2018fyk — 2612.31160
 2026-12-21 — [Galaxy Formation / Evolution] A unified galaxy model for UV and H$α$ emission at z > 4 from JWST to Roman and SPHEREx — 2612.29528
 2026-12-21 — [SMBHs] The Protocluster Environments of Little Red Dots — 2612.29499
+2026-12-22 — [SMBHs] A Truncated Disk is Revealed by Light Echoes from an Active Supermassive Black Hole — 2612.33410
+2026-12-22 — [SMBHs] From Light Seeds to Quasars via Little Red Dots — 2612.35148
+2026-12-22 — [Dark Matter] Self-Interacting Dark Matter in the First Billion Years — 2612.33782
+2026-12-22 — [Dark Matter] Evidence for a Hierarchy of Gravitational Deficits in Milky Way Dwarf Spheroidals — 2612.35316
+2026-12-22 — [SMBHs] First observational appearance of the continuum spectrum of the accretion disc in a sub-Eddington super massive black hole — 2612.32493
+2026-12-22 — [Stats] Schwarzschild Orbit-library Modeling with an Order of Magnitude Fewer Models: Adaptive Gaussian-process Sampling — 2612.33590
+2026-12-22 — [Stats] Accelerated cosmological model comparison with DISCO — 2612.34949
+2026-12-22 — [Dark Matter] Persistence of Warm Dark Matter Signatures in $z=6$ Quasar Proximity Zones in a Photoheated Intergalactic Medium — 2612.31493
+2026-12-22 — [Dark Matter] Dark Matter Constraints from Cosmological Matter Power Reconstruction — 2612.32967
+2026-12-22 — [Dark Matter] Carpe Diem! 28 Hours of Roman Observations of the Large Magellanic Cloud: Eight Microlensing Candidates and Dark Matter Constraints — 2612.34368
