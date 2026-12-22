@@ -66,6 +66,7 @@ Self-contained, shared schema:
 | [`wiki/cti/`](wiki/cti/index.md) | charge transfer inefficiency, Euclid VIS calibration |
 | [`wiki/methods/`](wiki/methods/index.md) | Bayesian inference, samplers, deep learning, simulations |
 | [`wiki/galaxies/`](wiki/galaxies/index.md) | galaxy formation and evolution |
+| [`wiki/reduction/`](wiki/reduction/index.md) | reducing HST and Keck images: drizzling, noise, PSFs |
 
 [`bibliography/`](bibliography/README.md) holds the canonical BibTeX
 metadata every wiki cites against; [`reading-queue.md`](reading-queue.md)
