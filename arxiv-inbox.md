@@ -27,11 +27,13 @@ Format:
   a nightly run; prefer the Dashboard buttons.
 
 ---
-last digest: 2026-12-22
-2026-12-16 — A new era in strong gravitational lensing -- The first cluster lens model from Roman imaging and spectroscopy — 2612.25143
-2026-12-16 — What a point lens cannot mimic: dark-matter environments of black holes in wave-optics lensing — 2612.24846
+last digest: 2026-12-23
 2026-12-18 — A first look at galaxy-scale strong lenses with Roman — 2612.29317
 2026-12-18 — Dual AGN Candidate in the Host of the Wide-Separation Lensed Quasar SDSS J1326+4806 — 2612.28514
 2026-12-21 — A practical approach to power-law elliptical multipole perturbations in strong gravitational lensing — 2612.31250
 2026-12-22 — Discovery of a compact 12,000 solar mass perturber in a quasar lens — 2612.31505
 2026-12-22 — Galaxy-scale strong-lens candidates in Roman commissioning imaging — 2612.33956
+2026-12-23 — An ultramassive black hole 7.1 Gyr ago in the first Einstein spiral gravitational lens — 2612.37694
+2026-12-23 — Extreme Cusp Lensing Anomalies as Probes of Dense Dark Matter Subhalos — 2612.36317
+2026-12-23 — Breaking the Mass-Sheet Degeneracy with Gaia Quasar Variability — 2612.35703
+2026-12-23 — The First ALMA Survey of the 380 GHz H2O Line in High-redshift Strongly Lensed HyLIRGs:1 Evidence for Maser Emission — 2612.36243
