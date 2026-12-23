@@ -47,17 +47,7 @@ Format:
   race a nightly run; prefer the Dashboard buttons.
 
 ---
-last digest: 2026-12-22
-2026-12-16 — [SMBHs] Little Red Dots and Other Overmassive Black Holes from Primordial Black Hole Seeds: A Two-Stage Model for Structure Formation — 2612.23169
-2026-12-16 — [Stats] CMB cosmology with simulation-based inference — 2612.25086
-2026-12-16 — [Stats] A necessary and sufficient criterion for live-point independence in MCMC-based nested sampling — 2612.23250
-2026-12-16 — [Dark Matter] Evolution of galactic halos with collisionless and self-interacting dark matter — 2612.23149
-2026-12-16 — [Stats] pop-cosmos: Bayesian spectral energy distribution modeling for all KiDS weak-lensing sources — 2612.23151
-2026-12-16 — [Galaxy Formation / Evolution] Searching for Population III stars: first constraints from a JWST/NIRSpec IFU survey around massive galaxies at reionization — 2612.24664
-2026-12-16 — [SMBHs] Expedited growth of intermediate-mass black holes fed by repeated tidal disruption of stars — 2612.23485
-2026-12-16 — [SMBHs] Little Red Dots in the Mid-Infrared: Diversity and Clues to Their Physical Origins — 2612.23124
-2026-12-16 — [SMBHs] The exceptional properties of the changing-look AGN SDSS J160339.42+142047.7: runaway supermassive black hole, binary, or warped-disk instability? — 2612.24506
-2026-12-16 — [SMBHs] Learning AGN Properties from Redshift to Black Hole Mass with Low-Resolution Gaia XP Spectra — 2612.25090
+last digest: 2026-12-23
 2026-12-17 — [SMBHs] From seeds to supermassive black holes: observational diagnostics of black hole seeding at high redshift — 2612.27207
 2026-12-17 — [SMBHs] Multi-band Extended Emission in CEERS Little Red Dots — 2612.25810
 2026-12-17 — [SMBHs] Undermassive Host Galaxies in Three $z\sim7.5$ Quasars from Information-Preserving Resampled JWST Imaging — 2612.25384
@@ -98,3 +88,13 @@ last digest: 2026-12-22
 2026-12-22 — [Dark Matter] Persistence of Warm Dark Matter Signatures in $z=6$ Quasar Proximity Zones in a Photoheated Intergalactic Medium — 2612.31493
 2026-12-22 — [Dark Matter] Dark Matter Constraints from Cosmological Matter Power Reconstruction — 2612.32967
 2026-12-22 — [Dark Matter] Carpe Diem! 28 Hours of Roman Observations of the Large Magellanic Cloud: Eight Microlensing Candidates and Dark Matter Constraints — 2612.34368
+2026-12-23 — [Galaxy Formation / Evolution] An Even Brighter Cosmic Dawn Revealed by Roman and Euclid: An $M_{\rm UV}=-22.5$ Galaxy Candidate at $z\approx 10$ — 2612.37734
+2026-12-23 — [Dark Matter] Black hole seeds from self-interacting dark matter I: Gravothermal evolution, the role of baryons and velocity-dependent cross sections — 2612.37528
+2026-12-23 — [Stats] Distributed sequential simulation-based inference for massive black hole binaries — 2612.37416
+2026-12-23 — [Galaxy Formation / Evolution] Fast Radio Bursts as a Calibration Standard for Feedback in Cosmological Simulations — 2612.35840
+2026-12-23 — [SMBHs] Constraining the Quasar Luminosity Function at \(z\sim5-6\) with ML-assisted Selection in DESI DR1 — 2612.36003
+2026-12-23 — [Stats] Theory-Improved Simulation-Based Inference: Calculate What You Can, Learn the Rest — 2612.37245
+2026-12-23 — [SMBHs] Fast intermediate-mass black hole growth via repeated mergers of Population III and II stellar black holes — 2612.35667
+2026-12-23 — [SMBHs] Pop-III Stars and their Remnant Black Holes: The First Joint Constraints from JWST and LIGO-Virgo-KAGRA Stochastic Gravitational Wave Background — 2612.36375
+2026-12-23 — [SMBHs] How isotropic is the nanohertz sky? Anisotropies and their detectability with pulsar timing arrays — 2612.36940
+2026-12-23 — [Dark Matter] How fast does an orbiting companion erode a dark matter spike? Depletion timescales and dynamical friction from $N$-body simulations — 2612.37658
