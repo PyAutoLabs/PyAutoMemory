@@ -311,3 +311,10 @@ Two lessons accepted by the human: one each in
 The lessons and their independent review are in
 [the batch](https://github.com/PyAutoLabs/PyAutoBrain/tree/main/docs/research/consolidation_batch_2026_12).
 Each lesson links its records.
+
+## 2026-12-24 — Consolidation is now software only
+
+Batch 1 ran under an earlier scope that also covered scientific records. The human
+has since limited Consolidation to software work. The two lessons above, in
+[[external-convergence-shear]] and [[cluster-lensing]], stay as written.
+Consolidation no longer adds to this wiki or maintains it.
