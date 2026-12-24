@@ -47,17 +47,7 @@ Format:
   race a nightly run; prefer the Dashboard buttons.
 
 ---
-last digest: 2026-12-23
-2026-12-17 — [SMBHs] From seeds to supermassive black holes: observational diagnostics of black hole seeding at high redshift — 2612.27207
-2026-12-17 — [SMBHs] Multi-band Extended Emission in CEERS Little Red Dots — 2612.25810
-2026-12-17 — [SMBHs] Undermassive Host Galaxies in Three $z\sim7.5$ Quasars from Information-Preserving Resampled JWST Imaging — 2612.25384
-2026-12-17 — [Stats] Bayesian Agentic Equation Discovery for Marginalizing over Uncertain Subgrid Physics — 2612.25370
-2026-12-17 — [SMBHs] The MandelZoom project III: intermediate-mass black hole growth regulated by stellar feedback and AGN jets from accretion disc to circumgalactic scales — 2612.26735
-2026-12-17 — [Dark Matter] A dark matter halo in NGC 6397? The role of tides and stellar distances — 2612.27219
-2026-12-17 — [Stats] Uncovering the intergalactic medium temperature in quasar proximity zones during reionisation with machine learning — 2612.27122
-2026-12-17 — [Dark Matter] Ultracompact minihalo abundances and their implications for primordial black hole formation — 2612.25296
-2026-12-17 — [SMBHs] From Quenching to Fueling: How Supernova Feedback Shapes Black Hole Accretion in Galactic Nuclei — 2612.25353
-2026-12-17 — [SMBHs] BAQARO II: Reproducing Quasar Proximity Zones at $z\approx6$ with Stochastic Lightcurves — 2612.25312
+last digest: 2026-12-24
 2026-12-18 — [SMBHs] Beyond Little Red Dots: a RUBIES Census of Broad-line AGN at $3<z<9$ — 2612.29432
 2026-12-18 — [SMBHs] Quasars probing Little Red Dots: no strong MgII absorption 56 kpc from a broad-line AGN at z=4.7 — 2612.29135
 2026-12-18 — [Stats] Normalizing Flow Reionization Likelihood for Cosmological and Astrophysical Constraints — 2612.29400
@@ -98,3 +88,13 @@ last digest: 2026-12-23
 2026-12-23 — [SMBHs] Pop-III Stars and their Remnant Black Holes: The First Joint Constraints from JWST and LIGO-Virgo-KAGRA Stochastic Gravitational Wave Background — 2612.36375
 2026-12-23 — [SMBHs] How isotropic is the nanohertz sky? Anisotropies and their detectability with pulsar timing arrays — 2612.36940
 2026-12-23 — [Dark Matter] How fast does an orbiting companion erode a dark matter spike? Depletion timescales and dynamical friction from $N$-body simulations — 2612.37658
+2026-12-24 — [SMBHs] A two billion solar mass black hole in a changing look little red dot — 2612.38301
+2026-12-24 — [SMBHs] Measuring the 3D acceleration of a high-velocity star at 0.07 pc from the Galactic Center black hole: constraints on the extended mass distribution and dynamical origins — 2612.38363
+2026-12-24 — [SMBHs] Infall-outflow interactions govern evolution of little red dots — 2612.39098
+2026-12-24 — [Dark Matter] Dwarf Galaxy Reticulum II's MeerKAT L-Band Observation II: Constraining Axion-Like Particle Dark Matter — 2612.39170
+2026-12-24 — [Stats] GFMPFE: inferring supermassive black hole binary parameters from simulated space-based detector data with gaps — 2612.38481
+2026-12-24 — [SMBHs] Evolution in the UV-optical spectra of the Little Red Dots — 2612.38766
+2026-12-24 — [Stats] Ultra-high-z JWST galaxy candidates: Redshift prior and likelihood choices in photometric selection — 2612.39326
+2026-12-24 — [Stats] PTABlox: joint Bayesian inference of pulsar timing and noise parameters using a delayed acceptance architecture — 2612.39174
+2026-12-24 — [SMBHs] Gaussian-process constraints on the metric of Sgr A* from its shadow to its stars — 2612.39122
+2026-12-24 — [Galaxy Formation / Evolution] The Formation and Quenching of Bulge-Prominent Disk Galaxies in IllustrisTNG — 2612.38389
