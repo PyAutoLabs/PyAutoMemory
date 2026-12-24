@@ -52,6 +52,22 @@ magnification at every position behind it.
 - PyAutoLens supports cluster-scale modelling but is more commonly used
   at galaxy scale.
 
+## Lesson: Lenstool's local image search misses unobserved images
+
+Lenstool's way of finding images, a local search near each observed image,
+cannot find images the model predicts but nobody observed. In one trial with a
+JAX port those images carried about 75% of the image-plane chi-squared away
+from a good model. A fit using it needs another check for extra images.
+
+The 75% comes from one trial, and its record does not name the model or data
+set.
+
+**Revisit if:** The local search is combined with a count of images over the
+whole field.
+
+**Records:**
+- [cluster-shared-family-tracing](https://github.com/PyAutoLabs/PyAutoMind/blob/main/complete/2026/12/cluster-shared-family-tracing.md)
+
 ## See also
 
 - [[hubble-frontier-fields]]

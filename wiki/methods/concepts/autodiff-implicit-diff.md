@@ -95,6 +95,71 @@ throughout; per-parameter step `1e-5 * max(|x|, 0.1)`).
   hard-errors: `pure_callback` has no JVP rule — a `custom_jvp` zero-rule
   wrapper is the unblocking step.
 
+## Lesson: check gradients away from exact symmetry
+
+A likelihood gradient can be wrong or NaN at a perfect circle, or at exactly
+zero ellipticity or shear, and right a short way off. Check it at a second
+point too. One case was wrong at the circle and correct 1% away; another was
+wrong only for ellipticity components below 5e-5.
+
+The two mass-profile faults behind this are fixed (PyAutoGalaxy#634 and #862),
+so they show the pattern and not current behaviour. The 1% result comes from
+laptop trials that were not committed.
+
+**Revisit if:** The Gaussian light profile's gradient at the exact circle is
+fixed.
+
+**Records:**
+- [lens-gradient-continuity](https://github.com/PyAutoLabs/PyAutoMind/blob/main/complete/2026/12/lens-gradient-continuity.md)
+- [mge-clamp-ell-comps-gradient](https://github.com/PyAutoLabs/PyAutoMind/blob/main/complete/2026/12/mge-clamp-ell-comps-gradient.md)
+- [jax-grad-nan-zero-components](https://github.com/PyAutoLabs/PyAutoMind/blob/main/complete/2026/09/jax-grad-nan-zero-components.md)
+
+## Lesson: a clip can leave finite but wrong function values
+
+A clip that avoids a NaN at a singular point can leave finite but wrong values
+around it, in the function and in its derivatives. A clip at 1e-6 scale radii
+in the NFW profile left the convergence 5.6% and the shear 16% wrong at 1e-6
+scale radii, for axis ratio 0.5 in one direction; the error changes with axis
+ratio and direction. At 1e-12 scale radii both were more than 50% wrong in
+that case. Compare such code with a high-precision reference close to the
+point. Neither automatic differentiation nor finite differences of a function
+that is itself clipped are a valid reference.
+
+These faults are fixed, the multi-Gaussian one in JAX only: NumPy keeps its
+0.9999 clamp by design. The size of the error does not carry over to other
+profiles.
+
+**Revisit if:** Never for the pattern. The remaining clip noted in the NFWSph
+deflections may be removed.
+
+**Records:**
+- [nfw-centre-clip](https://github.com/PyAutoLabs/PyAutoMind/blob/main/complete/2026/12/nfw-centre-clip.md)
+- [nfw-shear-foci](https://github.com/PyAutoLabs/PyAutoMind/blob/main/complete/2026/12/nfw-shear-foci.md)
+- [chameleon-precision](https://github.com/PyAutoLabs/PyAutoMind/blob/main/complete/2026/12/chameleon-precision.md)
+- [mge-clamp-ell-comps-gradient](https://github.com/PyAutoLabs/PyAutoMind/blob/main/complete/2026/12/mge-clamp-ell-comps-gradient.md)
+
+## Lesson: ties can make NumPy and JAX evidences differ
+
+If NumPy and JAX give different evidences for a pixelized source, first check
+that JAX is running in 64-bit. Then look for ties: traced coordinates equal to
+within rounding (about 4e-16, not only exactly equal), or points lying on mesh
+triangle edges. Seen with unlensed grids (15.5 in log likelihood) and lenses
+symmetric about a grid axis (up to 0.008), both on the Bilinear adaptive
+rectangular meshes and both now fixed, and with triangle-mesh vertices on a
+square lattice (5% of the evidence in a 69-pixel test, not fixed). For the
+lattice case, move the vertices off the lattice in parity tests. Keep
+symmetric lenses in tests of the rectangular meshes, since they now agree and
+would catch a regression.
+
+**Revisit if:** The triangle assignment of points on an edge is made the same
+in both backends.
+
+**Records:**
+- [rank-cdf-rounding-ties](https://github.com/PyAutoLabs/PyAutoMind/blob/main/complete/2026/12/rank-cdf-rounding-ties.md)
+- [joint-inversion-p6](https://github.com/PyAutoLabs/PyAutoMind/blob/main/complete/2026/12/joint-inversion-p6.md)
+- [mixed-precision-inversion-gap](https://github.com/PyAutoLabs/PyAutoMind/blob/main/complete/2026/09/mixed-precision-inversion-gap.md)
+- [rectangular-parity-absolute-bound](https://github.com/PyAutoLabs/PyAutoMind/blob/main/complete/2026/11/rectangular-parity-absolute-bound.md)
+
 ## Where things live
 
 - Status table + per-likelihood write-ups:

@@ -159,3 +159,12 @@ Lensing catch-up filed `Lovick2025` (arXiv:2509.13307, GPU-accelerated nested
 sampling with neural emulators for cosmological model comparison) as a cite-tier
 stub in `sources/samplers.md`, verified against arXiv. No benchmark verdict was
 added. See the lensing log for the rest of the batch.
+
+## 2026-12-24 — Lessons from finished work (Consolidation batch 1)
+
+Five lessons accepted by the human: two in [[sampler-benchmarks]] and three in
+[[autodiff-implicit-diff]], with links from [[gradient-optimizer-benchmarks]].
+
+The lessons and their independent review are in
+[the batch](https://github.com/PyAutoLabs/PyAutoBrain/tree/main/docs/research/consolidation_batch_2026_12).
+Each lesson links its records.

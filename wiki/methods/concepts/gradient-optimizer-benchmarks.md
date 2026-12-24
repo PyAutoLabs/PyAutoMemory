@@ -93,7 +93,8 @@ the *wide parallel start-batch that buys robustness is nearly free*.
   basin the cold start fell in — usually the wrong one. **Both** wins.
 - A "population" is not enough — it must *stay diverse*. CMA-ES's single adapting
   covariance collapses onto one (wrong) mode; the many-live-point population is
-  exactly why nested sampling (Nautilus) is robust for lensing.
+  exactly why nested sampling (Nautilus) is robust for lensing. It is not proof
+  against a wrong mode: see the Nautilus lesson in [[sampler-benchmarks]].
 - **Recommendation:** multi-start Adam for a robust fast *point* estimate (scales
   to ~100 % basin-hit on GPU, GIGA-Lens); SVGD when a *posterior* is also wanted.
 
@@ -101,7 +102,8 @@ the *wide parallel start-batch that buys robustness is nearly free*.
 
 - **Prior median is a NaN-gradient degenerate point** on this MGE model
   (ell_comps/shear median = 0 → singular arctan2/sqrt). Cold-start must perturb
-  (unit-space, stays in-bounds). NOT NNLS poisoning.
+  (unit-space, stays in-bounds). NOT NNLS poisoning. See the symmetry lesson in
+  [[autodiff-implicit-diff]].
 - **einstein_radius `UniformPrior(0,8)` median = 4.0 ≠ truth 1.6** → single-start
   gradient descends *away* from truth to the r_E~5 wall.
 - **numpyro SVI compile HANGS (>25 min)** if handed the pre-jitted likelihood
