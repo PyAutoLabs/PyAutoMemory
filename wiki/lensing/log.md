@@ -302,3 +302,12 @@ Filed by hand from a Claude Code session because the queue-intake workflow faile
 - `Paic2026` (2609.34305), `Meena2026` (2609.08649; J. Astrophys. Astron.) → `sources/lens-modeling-methods.md`; `Oguri2026` (2611.08630) → `sources/cluster-lensing.md`.
 
 **queue:** at the human's request, filed papers stay on the reading list. The 12 promoted queue lines were left open, not marked DONE. Open lines were appended for the 13 newly filed papers that were not already queued and for 3 queue-tier papers (2611.12448, 2611.08633, 2611.15056). 9 off-topic queue lines were skipped and left untouched.
+
+## 2026-12-24 — Lessons from finished work (Consolidation batch 1)
+
+Two lessons accepted by the human: one each in
+[[external-convergence-shear]] and [[cluster-lensing]].
+
+The lessons and their independent review are in
+[the batch](https://github.com/PyAutoLabs/PyAutoBrain/tree/main/docs/research/consolidation_batch_2026_12).
+Each lesson links its records.

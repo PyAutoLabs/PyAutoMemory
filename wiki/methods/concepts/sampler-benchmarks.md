@@ -92,6 +92,50 @@ The reusable lesson is to distinguish point estimation, posterior inference and
 evidence estimation before comparing searches. Exploratory calibration alone
 does not establish a speed ranking.
 
+## Lesson: the default inner steps of `af.NSS` are too few
+
+The default 5 inner steps of af.NSS are too few for a reliable log Z, as seen
+at 10, 15 and 40 free parameters. blackjax advises at least twice the number
+of parameters. On the standard HST problem (15 parameters) one 5-step run put
+log Z 8.4 above Nautilus; 30 steps gave 1.0 +/- 0.4 above over five seeds, and
+one 45-step run 0.5 below. On a 10-parameter three-Gaussian fit, one of three
+5-step runs ended in a wrong mode and another was about 27 low, while 50 steps
+was right on all three. With 40 parameters, 5-step log Z scattered by 58.
+Every 5-step run with 250 live points or fewer ended in a wrong mode, while
+three 5-step runs with 500 found the right one. 40 steps with 250 live points
+and 20 steps with 500 also found it, and agree to 2.3 in log Z, one run each.
+The error can be high or low, and a good best fit does not show that log Z is
+right.
+
+**Revisit if:** The default num_mcmc_steps of af.NSS or its slice kernel
+changes.
+
+**Records:**
+- [multi-galaxy-hard-n40](https://github.com/PyAutoLabs/PyAutoMind/blob/main/complete/2026/12/multi-galaxy-hard-n40.md)
+- [phase2_nss_mainline_gate_a_reuse](https://github.com/PyAutoLabs/PyAutoCortex/blob/main/archive/tasks/inference_programme/phase2_nss_mainline_gate_a_reuse.md)
+- [search-ext-a3b-nss-preflight](https://github.com/PyAutoLabs/PyAutoMind/blob/main/complete/2026/10/search-ext-a3b-nss-preflight.md)
+- [source-label-switching](https://github.com/PyAutoLabs/PyAutoMind/blob/main/complete/2026/12/source-label-switching.md)
+
+## Lesson: a finished Nautilus run can be in the wrong mode
+
+On one simulated three-lens system, single Nautilus runs with 150 live points
+finished in a wrong mode, with 40 free parameters (multi-Gaussian sources,
+mostly library-default priors) and with 35 (Delaunay source). Max log L was
+about 505,000 and 1,193 below its value at the truth. The cause was not
+separated from the wide priors or, for the Delaunay source, from the known
+demagnified-source solutions. With 500 live points and 40 parameters it had
+not finished after 16 h on an A100 or 4 days on a CPU, so whether more live
+points fix it is unknown. A finished run at this size is not evidence of the
+right mode: check it with a second sampler or start.
+
+**Revisit if:** A Nautilus run with more live points, or with a staged
+starting model, finishes on this system.
+
+**Records:**
+- [multi-galaxy-hard-n40](https://github.com/PyAutoLabs/PyAutoMind/blob/main/complete/2026/12/multi-galaxy-hard-n40.md)
+- [multi-galaxy-hard-pixelized](https://github.com/PyAutoLabs/PyAutoMind/blob/main/complete/2026/12/multi-galaxy-hard-pixelized.md)
+- [source-label-switching](https://github.com/PyAutoLabs/PyAutoMind/blob/main/complete/2026/12/source-label-switching.md)
+
 ## Benchmark hygiene
 
 - Same seed, same data, same priors across samplers (the minimal tier
