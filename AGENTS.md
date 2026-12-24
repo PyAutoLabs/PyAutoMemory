@@ -61,6 +61,10 @@ human confirms once, and the chosen papers are filed in one PR.
   here, not duplicate counts, per-search statuses, timing tables or pending work.
   Route by information type, not permanence. Before removing an existing summary,
   verify a merged, reachable destination preserves its evidence and provenance.
+- **Consolidation is a software process** (PyAutoBrain
+  `docs/concepts/consolidation.md`). It may read every wiki, but only suggests
+  changes to `wiki/methods/`, and a human accepts each one. It does not maintain
+  the scientific wikis.
 - **Workflow state, health, execution** — Mind / Heart / Build respectively.
 
 ## Scope: personal research material, out of scope for user-facing repos
