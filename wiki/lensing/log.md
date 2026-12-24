@@ -315,6 +315,12 @@ Each lesson links its records.
 ## 2026-12-24 — Consolidation is now software only
 
 Batch 1 ran under an earlier scope that also covered scientific records. The human
-has since limited Consolidation to software work. The two lessons above, in
-[[external-convergence-shear]] and [[cluster-lensing]], stay as written.
+has since limited Consolidation to software work.
+
+- **Removed**, at the human's request: the SLACS shear lesson in
+  [[external-convergence-shear]], because it is a scientific result. Its evidence
+  is in the Cortex's `galaxy_sightlines` ledger, and its wording is in the batch.
+- **Kept:** the Lenstool lesson in [[cluster-lensing]]. It is about software, since
+  it guides point-source development.
+
 Consolidation no longer adds to this wiki or maintains it.
