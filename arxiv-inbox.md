@@ -27,7 +27,7 @@ Format:
   a nightly run; prefer the Dashboard buttons.
 
 ---
-last digest: 2026-12-23
+last digest: 2026-12-24
 2026-12-18 — A first look at galaxy-scale strong lenses with Roman — 2612.29317
 2026-12-18 — Dual AGN Candidate in the Host of the Wide-Separation Lensed Quasar SDSS J1326+4806 — 2612.28514
 2026-12-21 — A practical approach to power-law elliptical multipole perturbations in strong gravitational lensing — 2612.31250
@@ -37,3 +37,7 @@ last digest: 2026-12-23
 2026-12-23 — Extreme Cusp Lensing Anomalies as Probes of Dense Dark Matter Subhalos — 2612.36317
 2026-12-23 — Breaking the Mass-Sheet Degeneracy with Gaia Quasar Variability — 2612.35703
 2026-12-23 — The First ALMA Survey of the 380 GHz H2O Line in High-redshift Strongly Lensed HyLIRGs:1 Evidence for Maser Emission — 2612.36243
+2026-12-24 — Strongly Lensed Images in Galaxy Clusters from Euclid DR1: A Gold Sample for High-Precision Lens Modelling — 2612.39596
+2026-12-24 — Quantum Machine Learning for Strong Gravitational Lens Finding: A Study of Image Encodings — 2612.39224
+2026-12-24 — IceCube candidate neutrino emitter PKS 1413+135 is gravitationally lensed on pc-scales — 2612.39185
+2026-12-24 — Testing general relativity inside massive galaxies with resolved stellar kinematics and the first Euclid strong lenses — 2612.38368
