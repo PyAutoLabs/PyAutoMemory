@@ -27,9 +27,7 @@ Format:
   a nightly run; prefer the Dashboard buttons.
 
 ---
-last digest: 2026-12-24
-2026-12-18 — A first look at galaxy-scale strong lenses with Roman — 2612.29317
-2026-12-18 — Dual AGN Candidate in the Host of the Wide-Separation Lensed Quasar SDSS J1326+4806 — 2612.28514
+last digest: 2026-12-25
 2026-12-21 — A practical approach to power-law elliptical multipole perturbations in strong gravitational lensing — 2612.31250
 2026-12-22 — Discovery of a compact 12,000 solar mass perturber in a quasar lens — 2612.31505
 2026-12-22 — Galaxy-scale strong-lens candidates in Roman commissioning imaging — 2612.33956
