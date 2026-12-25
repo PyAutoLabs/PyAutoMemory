@@ -47,17 +47,7 @@ Format:
   race a nightly run; prefer the Dashboard buttons.
 
 ---
-last digest: 2026-12-24
-2026-12-18 — [SMBHs] Beyond Little Red Dots: a RUBIES Census of Broad-line AGN at $3<z<9$ — 2612.29432
-2026-12-18 — [SMBHs] Quasars probing Little Red Dots: no strong MgII absorption 56 kpc from a broad-line AGN at z=4.7 — 2612.29135
-2026-12-18 — [Stats] Normalizing Flow Reionization Likelihood for Cosmological and Astrophysical Constraints — 2612.29400
-2026-12-18 — [Stats] Batched nested sampling with adaptive differential-evolution moves — 2612.27379
-2026-12-18 — [Stats] Simulation-based inference of the galaxy-halo connection with kNN statistics in deep photometric surveys — 2612.29401
-2026-12-18 — [Dark Matter] Simulation Based Inference Constraints on the Milky Way - LMC System using Gaia DR4 — 2612.27403
-2026-12-18 — [SMBHs] Seeding the First Galaxies through Primordial Black Hole Clustering — 2612.29289
-2026-12-18 — [Dark Matter] Following the Tracks: A Priority Sample of Via Machinae Stellar Stream Candidates — 2612.27468
-2026-12-18 — [SMBHs] The Role of the Bulge Potential in SMBH Growth during Galaxy Mergers — 2612.29174
-2026-12-18 — [SMBHs] Stirring the Heart of the Fountain: JWST's View of Black Hole-Driven Jets, Shocks, and Star Formation in Abell 2597 — 2612.29438
+last digest: 2026-12-25
 2026-12-21 — [SMBHs] ASPIRE z>6.5 Quasar Host Galaxy Sample: Diverse Host Galaxies, the Black Hole-Host Relation, and Multiwavelength Multiscale Analysis — 2612.31041
 2026-12-21 — [SMBHs] OpenOrbit: Four million binaries and 45 black hole candidates from Gaia DR4 astrometry — 2612.30798
 2026-12-21 — [Stats] Robust neural inference for gravitational waves through test-time adaptation — 2612.31042
@@ -98,3 +88,13 @@ last digest: 2026-12-24
 2026-12-24 — [Stats] PTABlox: joint Bayesian inference of pulsar timing and noise parameters using a delayed acceptance architecture — 2612.39174
 2026-12-24 — [SMBHs] Gaussian-process constraints on the metric of Sgr A* from its shadow to its stars — 2612.39122
 2026-12-24 — [Galaxy Formation / Evolution] The Formation and Quenching of Bulge-Prominent Disk Galaxies in IllustrisTNG — 2612.38389
+2026-12-25 — [SMBHs] Little Red Dots Reside in Low-Mass Dark-Matter Halos — 2612.39803
+2026-12-25 — [SMBHs] Twelve long-period black hole binaries from Gaia DR4 and archival astrometry — 2612.41239
+2026-12-25 — [SMBHs] The Ultraviolet Luminosity Function and Cosmic Evolution of Little Red Dots at \(z\sim3.0-8.5\) — 2612.40038
+2026-12-25 — [Dark Matter] The Core-Cusp Problem and the Cascading Dark Matter Tower — 2612.39898
+2026-12-25 — [SMBHs] Near-IR spectroscopy for DESI quasars from Roman first-look grism data — 2612.40201
+2026-12-25 — [Stats] Identifying Subpopulations and Outliers in the GWTC-5.0 Binary Black Hole Merger Population With UMAP — 2612.39814
+2026-12-25 — [Stats] Analytic Matter Power Spectrum Inference — 2612.40901
+2026-12-25 — [Galaxy Formation / Evolution] Synthetic emission lines tracing multiphase interstellar medium and outflows in the FIRE cosmological simulations — 2612.39822
+2026-12-25 — [Galaxy Formation / Evolution] Spatially resolved metallicities in galaxies during the epoch of reionization from JWST NIRSpec/MSA prism spectroscopy — 2612.41030
+2026-12-25 — [Dark Matter] Galaxy-Cluster Cool Cores as Calorimeters of Evaporating Primordial Black Holes — 2612.41266
