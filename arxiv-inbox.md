@@ -27,8 +27,7 @@ Format:
   a nightly run; prefer the Dashboard buttons.
 
 ---
-last digest: 2026-12-25
-2026-12-21 — A practical approach to power-law elliptical multipole perturbations in strong gravitational lensing — 2612.31250
+last digest: 2026-12-28
 2026-12-22 — Discovery of a compact 12,000 solar mass perturber in a quasar lens — 2612.31505
 2026-12-22 — Galaxy-scale strong-lens candidates in Roman commissioning imaging — 2612.33956
 2026-12-23 — An ultramassive black hole 7.1 Gyr ago in the first Einstein spiral gravitational lens — 2612.37694
