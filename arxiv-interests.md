@@ -47,17 +47,7 @@ Format:
   race a nightly run; prefer the Dashboard buttons.
 
 ---
-last digest: 2026-12-25
-2026-12-21 — [SMBHs] ASPIRE z>6.5 Quasar Host Galaxy Sample: Diverse Host Galaxies, the Black Hole-Host Relation, and Multiwavelength Multiscale Analysis — 2612.31041
-2026-12-21 — [SMBHs] OpenOrbit: Four million binaries and 45 black hole candidates from Gaia DR4 astrometry — 2612.30798
-2026-12-21 — [Stats] Robust neural inference for gravitational waves through test-time adaptation — 2612.31042
-2026-12-21 — [Stats] Probabilistic Reconstruction of Cosmic Fields from Galaxy Point-Cloud Data — 2612.30936
-2026-12-21 — [SMBHs] The transition from supernova- to AGN-feedback dominated phase in CROCODILE simulation — 2612.30099
-2026-12-21 — [SMBHs] Photospheric inverse-Compton cooling sets a parsec-scale radio escape threshold in little red dots — 2612.29858
-2026-12-21 — [Dark Matter] Searching for Ultralight Dark Matter with Pulsar Timing Correlations as a Smoking Gun — 2612.31329
-2026-12-21 — [SMBHs] Tidal disruption events as probes of supermassive black-hole binarity: the case of AT2018fyk — 2612.31160
-2026-12-21 — [Galaxy Formation / Evolution] A unified galaxy model for UV and H$α$ emission at z > 4 from JWST to Roman and SPHEREx — 2612.29528
-2026-12-21 — [SMBHs] The Protocluster Environments of Little Red Dots — 2612.29499
+last digest: 2026-12-28
 2026-12-22 — [SMBHs] A Truncated Disk is Revealed by Light Echoes from an Active Supermassive Black Hole — 2612.33410
 2026-12-22 — [SMBHs] From Light Seeds to Quasars via Little Red Dots — 2612.35148
 2026-12-22 — [Dark Matter] Self-Interacting Dark Matter in the First Billion Years — 2612.33782
