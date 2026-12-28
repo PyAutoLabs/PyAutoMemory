@@ -21,7 +21,7 @@ should use this wiki.
   via JAX.
 - [[nested-sampling]] — MultiNest, PolyChord, dynesty, UltraNest.
 - [[gpu-nested-sampling]] — JAX-accelerated nested sampling (NSS);
-  vmap batching, chunked vmap.
+  vmap batching, chunked vmap; lessons on timing JAX and on hidden compiles.
 - [[initialization-chaining]] — which samplers provide vs require
   starting points; PyAutoFit chained searches.
 - [[sampler-benchmarks]] — benchmark methodology, historical minimal + A100
@@ -50,12 +50,13 @@ should use this wiki.
 
 ## Linear algebra & numerics
 
-- [[linear-inversion]] — least-squares with regularisation.
+- [[linear-inversion]] — least-squares with regularisation; lessons on jitters and
+  fixed thresholds.
 - [[gaussian-linear-models]] — closed-form Bayesian linear inference.
 - [[nufft]] — non-uniform fast Fourier transform.
 - [[jax-finufft]] — GPU-accelerated NUFFT.
 - [[autodiff-implicit-diff]] — automatic / implicit differentiation
-  through solvers.
+  through solvers; lessons on clips, ties and hypergeometric series.
 
 ## Software ecosystem
 
