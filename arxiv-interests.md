@@ -47,17 +47,7 @@ Format:
   race a nightly run; prefer the Dashboard buttons.
 
 ---
-last digest: 2026-12-28
-2026-12-22 — [SMBHs] A Truncated Disk is Revealed by Light Echoes from an Active Supermassive Black Hole — 2612.33410
-2026-12-22 — [SMBHs] From Light Seeds to Quasars via Little Red Dots — 2612.35148
-2026-12-22 — [Dark Matter] Self-Interacting Dark Matter in the First Billion Years — 2612.33782
-2026-12-22 — [Dark Matter] Evidence for a Hierarchy of Gravitational Deficits in Milky Way Dwarf Spheroidals — 2612.35316
-2026-12-22 — [SMBHs] First observational appearance of the continuum spectrum of the accretion disc in a sub-Eddington super massive black hole — 2612.32493
-2026-12-22 — [Stats] Schwarzschild Orbit-library Modeling with an Order of Magnitude Fewer Models: Adaptive Gaussian-process Sampling — 2612.33590
-2026-12-22 — [Stats] Accelerated cosmological model comparison with DISCO — 2612.34949
-2026-12-22 — [Dark Matter] Persistence of Warm Dark Matter Signatures in $z=6$ Quasar Proximity Zones in a Photoheated Intergalactic Medium — 2612.31493
-2026-12-22 — [Dark Matter] Dark Matter Constraints from Cosmological Matter Power Reconstruction — 2612.32967
-2026-12-22 — [Dark Matter] Carpe Diem! 28 Hours of Roman Observations of the Large Magellanic Cloud: Eight Microlensing Candidates and Dark Matter Constraints — 2612.34368
+last digest: 2026-12-29
 2026-12-23 — [Galaxy Formation / Evolution] An Even Brighter Cosmic Dawn Revealed by Roman and Euclid: An $M_{\rm UV}=-22.5$ Galaxy Candidate at $z\approx 10$ — 2612.37734
 2026-12-23 — [Dark Matter] Black hole seeds from self-interacting dark matter I: Gravothermal evolution, the role of baryons and velocity-dependent cross sections — 2612.37528
 2026-12-23 — [Stats] Distributed sequential simulation-based inference for massive black hole binaries — 2612.37416
@@ -88,3 +78,13 @@ last digest: 2026-12-28
 2026-12-25 — [Galaxy Formation / Evolution] Synthetic emission lines tracing multiphase interstellar medium and outflows in the FIRE cosmological simulations — 2612.39822
 2026-12-25 — [Galaxy Formation / Evolution] Spatially resolved metallicities in galaxies during the epoch of reionization from JWST NIRSpec/MSA prism spectroscopy — 2612.41030
 2026-12-25 — [Dark Matter] Galaxy-Cluster Cool Cores as Calorimeters of Evaporating Primordial Black Holes — 2612.41266
+2026-12-29 — [SMBHs] A Blind X-Ray-Radio Search for Naked Wandering Black Holes in the Galaxy: Two Candidates and the AGN Background — 2612.43881
+2026-12-29 — [Galaxy Formation / Evolution] A standard candle two billion years after the Big Bang — 2612.45302
+2026-12-29 — [SMBHs] Search for a Gravitational-Wave Background with Gaia DR4 Quasar Epoch Astrometry — 2612.45278
+2026-12-29 — [SMBHs] Magnetic Flux Tubes in Black Hole Accretion Flows and Their Role in Powering Sgr A* Flares — 2612.44336
+2026-12-29 — [SMBHs] Past AGN Activity of Sgr A$^\star$ and Its Dynamical Impact on the Central Molecular Zone — 2612.44023
+2026-12-29 — [Stats] Astreon: Sensor-Agnostic Self-Supervised Learning for Multi-Band Astronomical Imaging — 2612.45362
+2026-12-29 — [SMBHs] How Does Radiative Cooling Modify Jet Efficiency in Magnetically Arrested Disks? — 2612.42849
+2026-12-29 — [Galaxy Formation / Evolution] Predicting the Distribution of Metals in the Intergalactic Medium using a Semi-Analytical Model of Galaxy Formation — 2612.42607
+2026-12-29 — [Dark Matter] Memory burden and diffuse gamma-ray limits on primordial black hole abundance: the effects of Kerr spin, two-peak and continuous mass functions — 2612.42528
+2026-12-29 — [Galaxy Formation / Evolution] Euclid and Hubble Recover the Missing Size Gradient of Globular Clusters in Fornax — 2612.45308
