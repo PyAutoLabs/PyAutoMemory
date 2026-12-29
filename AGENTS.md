@@ -65,6 +65,10 @@ human confirms once, and the chosen papers are filed in one PR.
   `docs/concepts/consolidation.md`). It may read every wiki, but only suggests
   changes to `wiki/methods/`, and a human accepts each one. It does not maintain
   the scientific wikis.
+- **Reflection reviews these wikis and changes nothing here** (PyAutoBrain
+  `docs/concepts/reflection.md`). It reads one bounded topic and proposes corrections. Its
+  findings and the human's rulings live in PyAutoMind's `batches/reflection/`. An accepted
+  proposal is made as an ordinary edit under the rules above.
 - **Workflow state, health, execution** — Mind / Heart / Build respectively.
 
 ## Scope: personal research material, out of scope for user-facing repos

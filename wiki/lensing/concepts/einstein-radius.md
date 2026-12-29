@@ -56,8 +56,11 @@ independently of the slope.
 - The Einstein radius is **not** the half-light radius and need not be
   near it. For SLACS-type lenses θ_E is often close to the effective
   radius R_eff; for cluster lenses it is far inside R_eff.
-- The recovered θ_E is subject to the [[mass-sheet-degeneracy]] — a
-  uniform sheet rescales it.
+- The [[mass-sheet-degeneracy]] leaves θ_E, and the total projected mass
+  inside it at fixed distances, unchanged. What stays uncertain is the lens
+  galaxy's share of that mass, if the sheet is along the line of sight, or
+  how the lens's own mass is spread in radius, if the transformation is
+  internal.
 
 ## See also
 
