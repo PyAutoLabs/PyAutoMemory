@@ -138,6 +138,40 @@ deflections may be removed.
 - [chameleon-precision](https://github.com/PyAutoLabs/PyAutoMind/blob/main/complete/2026/12/chameleon-precision.md)
 - [mge-clamp-ell-comps-gradient](https://github.com/PyAutoLabs/PyAutoMind/blob/main/complete/2026/12/mge-clamp-ell-comps-gradient.md)
 
+## Lesson: check hypergeometric series at the edges of the priors
+
+Compare a mass profile's hypergeometric series, or JAX's own `hyp2f1`, with a
+high-precision reference out to the edges of its priors. A sum of 20 terms was accurate
+for round lenses and badly wrong for flat ones, and JAX's `hyp2f1` was wrong for
+arguments below -1.
+
+- **JAX's `hyp2f1`:** Pfaff's transformation, which brings such arguments inside the unit
+  circle, fixed it by itself.
+- **`PowerLawBroken`:** it needed the transformation and 200 terms instead of 20, because
+  the transformed series still converges slowly for flat lenses. More terms alone cannot
+  help where the original series diverges, below an axis ratio of 1/3. There the 20-term
+  sum gave deflections with the wrong sign, by about 0.25, with no warning.
+- **Check the transformed form too.** It is not better everywhere: in SciPy it was less
+  accurate than the direct call at high concentrations, so NumPy keeps the direct call.
+- **`PowerLaw`:** choosing the number of terms from the axis ratio works in NumPy, tested
+  for axis ratios of 0.05 to 0.99. JAX still uses a fixed 20 terms. The one
+  variable-length version tried was 125 times slower than 20 terms at the flattest shape
+  allowed, and one small test likelihood moved by at most 0.005575.
+
+That likelihood used one 7x7 image, so it does not show that the 20-term error is harmless
+for real data. The error is above 1e-4 over 0.057 of the default prior. The
+`PowerLawBroken` and `gNFWVirialMassConcSph` faults are fixed. `PowerLawBroken` is now
+accurate to about 6e-14 down to an axis ratio of 0.1, and less accurate for flatter lenses.
+
+**Revisit if:** The JAX `PowerLaw` changes its number of terms, or JAX fixes `hyp2f1` for
+arguments below -1.
+
+**Records:**
+- [power-law-broken-high-ellipticity](https://github.com/PyAutoLabs/PyAutoMind/blob/main/complete/2026/12/power-law-broken-high-ellipticity.md)
+- [gnfwvirialmassconcsph-gives-kappa-s-1e-171-under](https://github.com/PyAutoLabs/PyAutoMind/blob/main/complete/2026/11/gnfwvirialmassconcsph-gives-kappa-s-1e-171-under.md)
+- [numpy-deflections-p3](https://github.com/PyAutoLabs/PyAutoMind/blob/main/complete/2026/09/numpy-deflections-p3.md)
+- [power-law-omega-convergence](https://github.com/PyAutoLabs/PyAutoMind/blob/main/complete/2026/08/power-law-omega-convergence.md)
+
 ## Lesson: ties can make NumPy and JAX evidences differ
 
 If NumPy and JAX give different evidences for a pixelized source, first check

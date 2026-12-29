@@ -174,3 +174,14 @@ Each lesson links its records.
 Batch 1 ran under an earlier scope that also covered scientific records. The human
 has since limited Consolidation to software work. The five lessons above stay as
 written. This is the only wiki Consolidation may suggest changing.
+
+## 2026-12-28 — Lessons from finished work (Consolidation batch 2)
+
+Five software lessons accepted by the human: two on a new page, [[linear-inversion]],
+two in [[gpu-nested-sampling]] and one in [[autodiff-implicit-diff]]. They use the
+independent reviewer's wording and corrections. A sixth, on library CI, went to
+PyAutoBrain's `ship_library` skill instead.
+
+The lessons and their review are in
+[the batch](https://github.com/PyAutoLabs/PyAutoBrain/tree/main/docs/research/consolidation_batch_2026_12_28).
+Each lesson links its records.
