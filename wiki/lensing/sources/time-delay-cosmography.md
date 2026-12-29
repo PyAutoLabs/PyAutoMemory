@@ -46,14 +46,16 @@ status: stub
 **Concepts:** [[tdcosmo]], [[mass-sheet-degeneracy]]
 
 **Supports:**
-- Addresses TDCOSMO: IV. Hierarchical time-delay cosmography - Joint inference of the Hubble constant and galaxy density profiles as the verified public title/reference scope for this source.
-- Provides citable context for [[tdcosmo]], [[mass-sheet-degeneracy]] when the claim is limited to that verified scope.
+- Allows an internal mass-sheet transformation limited only by stellar kinematics. Seven time-delay lenses give H0 = 74.5 (+5.6/−6.1) km/s/Mpc, a 9% error, against ~2% when the mass profile is fixed to a power law.
+- Adding 33 SLACS lenses, nine with resolved kinematics, gives 67.4 (+4.1/−3.2), assuming both samples share a parent population. The analyses are "in mutual statistical agreement".
+- Traces the lower value to lower stellar anisotropy and a lower λ_int from the SLACS data.
 
 **Use when:**
-- Citing the paper for its verified title/reference scope: TDCOSMO: IV. Hierarchical time-delay cosmography - Joint inference of the Hubble constant and galaxy density profiles.
+- Citing the effect of relaxing the power-law assumption on the H0 error, or the hierarchical method with λ_int.
 
 **Do not use for:**
-- More specific quantitative results, modelling assumptions, or interpretation beyond the verified title/reference metadata without checking the paper text.
+- The TDCOSMO+SLACS value (67.4) as a current result: the collaboration says it should be discarded (`TDCOSMO2025`).
+- Evidence that relaxing the mass model moves H0 towards Planck: the time-delay lenses alone show no such shift.
 
 
 ## Wong 2019 — H0liCOW six lenses
@@ -201,6 +203,43 @@ refer to for how H0 analysis is performed currently.
 
 **Do not use for:**
 - Primary measurements; cite the underlying TDCOSMO and dark-matter papers for numbers.
+
+## TDCOSMO 2025 — H0 from eight time-delay lenses
+
+**Canonical BibTeX key:** `TDCOSMO2025`
+**Reference:** TDCOSMO 2025: Cosmological constraints from strong lensing time delays; arXiv:2506.03023; doi:10.1051/0004-6361/202555801; A&A 704, A63
+**Concepts:** [[tdcosmo]], [[mass-sheet-degeneracy]], [[hubble-tension]]
+
+**Supports:**
+- Eight lensed quasars with new JWST, Keck and VLT stellar velocity dispersions give H0 = 71.6 (+3.9/−3.3) km/s/Mpc in flat ΛCDM with Pantheon+, in a blind analysis that allows for the mass-sheet degeneracy.
+- Adding 11 SLACS lenses with resolved Keck kinematics and 4 SL2S lenses gives 74.3 (+3.1/−3.7).
+- States that the TDCOSMO+SLACS measurement of `Birrer2020` "should be discarded", because the SDSS velocity dispersions behind it carry ~3.3% systematic error and ~2.3% covariance.
+
+**Use when:**
+- Citing why the 2020 value of 67.4 is no longer used, or the 2025 H0.
+
+**Do not use for:**
+- The collaboration's latest H0; see `TDCOSMO2026`.
+- Confirmation by an independent group: it shares authors with `Birrer2020`.
+
+## TDCOSMO 2026 — a 3% measurement of H0
+
+**Canonical BibTeX key:** `TDCOSMO2026`
+**Reference:** TDCOSMO 2026: A 3% measurement of the Hubble constant from strong lensing and stellar kinematics; arXiv:2610.14781 (submitted to PRD)
+**Concepts:** [[tdcosmo]], [[mass-sheet-degeneracy]], [[hubble-tension]]
+
+**Supports:**
+- Eleven lensed quasars, nine with resolved kinematics, give H0 = 71.1 (+2.4/−2.3) km/s/Mpc in flat ΛCDM with a DES-Dovekie prior on Ωm: 3.3%, allowing for the mass-sheet degeneracy.
+- Adding SLACS and SL2S gives 71.3 (+2.2/−2.1).
+- The baseline lies 1.6σ above Planck and within 1σ of the local distance ladder.
+- Describes the 2020 move from 74.5 to 67.4 as a "non-statistically significant shift".
+
+**Use when:**
+- Citing the current TDCOSMO H0, or its distance from Planck.
+
+**Do not use for:**
+- A peer-reviewed result without checking its status: the version read (v2) was submitted, not accepted.
+- Its dark-energy results without reading those sections; they were not checked for this entry.
 
 ## See also
 

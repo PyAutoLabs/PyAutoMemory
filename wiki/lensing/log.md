@@ -324,3 +324,26 @@ has since limited Consolidation to software work.
   it guides point-source development.
 
 Consolidation no longer adds to this wiki or maintains it.
+
+## 2026-12-29 — Mass-sheet degeneracy corrected (Reflection)
+
+A Reflection review of [[mass-sheet-degeneracy]] made eight findings. The human
+accepted all eight. The findings are in PyAutoMind's `batches/reflection/`, and the
+[review](https://github.com/PyAutoLabs/PyAutoBrain/tree/main/docs/research/reflection_mass_sheet_degeneracy_2026_12_29)
+is in PyAutoBrain.
+
+- **Wrong scaling:** the source size and time delays scale by λ, not (1 − λ), in
+  [[mass-sheet-degeneracy]].
+- **Wrong history:** the 2020 H0 near Planck came from adding SLACS lenses, not from
+  relaxing the power law, and its authors have withdrawn it. Corrected there and in
+  [[time-delay-cosmography]], [[tdcosmo]] and [[hubble-tension]].
+- **Einstein radius:** a mass sheet does not rescale it ([[einstein-radius]]).
+- **Limits, not closes:** what each kind of data can say about the degeneracy is now
+  stated in [[mass-sheet-degeneracy]] and [[kinematics-and-lensing]], with two routes
+  added. Multipoles are no longer offered as enough freedom for H0
+  ([[time-delay-cosmography]]).
+- **Beyond the findings:** [[hubble-tension]] and [[source-reconstruction]] repeated
+  related errors and were corrected too.
+- **Filed:** `TDCOSMO2025`, `TDCOSMO2026` (`sources/time-delay-cosmography.md`) and
+  `Knabel2024` (`sources/kinematics.md`). `Birrer2020` was upgraded from a title-only
+  entry. The parts of each paper that bear on these claims were read, not every section.

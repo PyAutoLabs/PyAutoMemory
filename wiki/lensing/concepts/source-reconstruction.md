@@ -81,8 +81,9 @@ detection.
 - **Source degeneracy with shear**: a more elliptical source can mimic
   external shear and vice-versa. Compare fits with and without external
   shear ([[external-convergence-shear]]).
-- **Mass-sheet absorbing source size**: scaling the source by (1-κ_∞)
-  exactly compensates a sheet — see [[mass-sheet-degeneracy]].
+- **Mass-sheet absorbing source size**: scaling both the source and the
+  lens's own convergence by (1 − κ_s) exactly compensates a sheet of
+  convergence κ_s — see [[mass-sheet-degeneracy]].
 - **Discreteness artefacts**: pixelisation introduces a finite resolution
   scale; check that posterior subhalo masses are above the resolution
   threshold (Minor 2024/2025 on supersampling).

@@ -88,6 +88,24 @@ status: stub
 - Evidence until the paper identity and canonical key are verified.
 
 
+## Knabel 2024 — resolved kinematics of 14 SLACS lenses
+
+**Canonical BibTeX key:** `Knabel2024`
+**Reference:** Spatially Resolved Kinematics of SLACS Lens Galaxies. I: Data and Kinematic Classification; arXiv:2409.10631 (submitted to ApJ)
+**Concepts:** [[kinematics-and-lensing]], [[slacs]], [[tdcosmo]]
+
+**Supports:**
+- Keck/KCWI integral-field kinematics of 14 SLACS lens galaxies, with 1–1.4% systematic error and under 1% covariance between galaxies. 11 of the 14 are slow rotators.
+- SDSS dispersions of the same galaxies (S/N ~9/Å) carry ~3% systematic error and ~2% covariance from the choice of stellar templates, on top of the random errors.
+- Concludes that TDCOSMO IV underestimated its overall uncertainty: it enlarged the individual SDSS errors but left out their covariance.
+
+**Use when:**
+- Citing the limits of SDSS velocity dispersions for H0, or why the 2020 TDCOSMO+SLACS result was revisited.
+
+**Do not use for:**
+- A bias in the SDSS dispersions: the mean differences are a few percent and not significant.
+- An H0 value; the paper delivers kinematic data only.
+
 ## Knabel 2026 — TDCOSMO XXIX: JWST resolved kinematics of three time-delay lenses
 
 **Canonical BibTeX key:** `Knabel2026`
@@ -98,7 +116,7 @@ status: stub
 - JWST-NIRSpec IFU stellar kinematic maps of the deflectors in HE0435-1223, PG1115+080 and WFI2033-4723, with 6–11% per-bin total uncertainties and ~1.2% bin-to-bin correlated errors; aperture dispersions agree with the earlier TDCOSMO values (within 0.9σ) while average uncertainty drops from 3.7% to 2.4%. PG1115 is a fast rotator, the other two slow rotators.
 
 **Use when:**
-- Citing the resolved JWST kinematics feeding the TDCOSMO 2026 H0 analysis, used to break the MSD.
+- Citing the resolved JWST kinematics feeding the TDCOSMO 2026 H0 analysis, used to limit the MSD.
 
 **Do not use for:**
 - An H0 value; this paper delivers kinematic data only.
