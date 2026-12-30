@@ -47,17 +47,7 @@ Format:
   race a nightly run; prefer the Dashboard buttons.
 
 ---
-last digest: 2026-12-29
-2026-12-23 — [Galaxy Formation / Evolution] An Even Brighter Cosmic Dawn Revealed by Roman and Euclid: An $M_{\rm UV}=-22.5$ Galaxy Candidate at $z\approx 10$ — 2612.37734
-2026-12-23 — [Dark Matter] Black hole seeds from self-interacting dark matter I: Gravothermal evolution, the role of baryons and velocity-dependent cross sections — 2612.37528
-2026-12-23 — [Stats] Distributed sequential simulation-based inference for massive black hole binaries — 2612.37416
-2026-12-23 — [Galaxy Formation / Evolution] Fast Radio Bursts as a Calibration Standard for Feedback in Cosmological Simulations — 2612.35840
-2026-12-23 — [SMBHs] Constraining the Quasar Luminosity Function at \(z\sim5-6\) with ML-assisted Selection in DESI DR1 — 2612.36003
-2026-12-23 — [Stats] Theory-Improved Simulation-Based Inference: Calculate What You Can, Learn the Rest — 2612.37245
-2026-12-23 — [SMBHs] Fast intermediate-mass black hole growth via repeated mergers of Population III and II stellar black holes — 2612.35667
-2026-12-23 — [SMBHs] Pop-III Stars and their Remnant Black Holes: The First Joint Constraints from JWST and LIGO-Virgo-KAGRA Stochastic Gravitational Wave Background — 2612.36375
-2026-12-23 — [SMBHs] How isotropic is the nanohertz sky? Anisotropies and their detectability with pulsar timing arrays — 2612.36940
-2026-12-23 — [Dark Matter] How fast does an orbiting companion erode a dark matter spike? Depletion timescales and dynamical friction from $N$-body simulations — 2612.37658
+last digest: 2026-12-30
 2026-12-24 — [SMBHs] A two billion solar mass black hole in a changing look little red dot — 2612.38301
 2026-12-24 — [SMBHs] Measuring the 3D acceleration of a high-velocity star at 0.07 pc from the Galactic Center black hole: constraints on the extended mass distribution and dynamical origins — 2612.38363
 2026-12-24 — [SMBHs] Infall-outflow interactions govern evolution of little red dots — 2612.39098
@@ -88,3 +78,13 @@ last digest: 2026-12-29
 2026-12-29 — [Galaxy Formation / Evolution] Predicting the Distribution of Metals in the Intergalactic Medium using a Semi-Analytical Model of Galaxy Formation — 2612.42607
 2026-12-29 — [Dark Matter] Memory burden and diffuse gamma-ray limits on primordial black hole abundance: the effects of Kerr spin, two-peak and continuous mass functions — 2612.42528
 2026-12-29 — [Galaxy Formation / Evolution] Euclid and Hubble Recover the Missing Size Gradient of Globular Clusters in Fornax — 2612.45308
+2026-12-30 — [SMBHs] BEES: Ionization and gas dynamics around z~6 quasars with the JWST NIRSpec Integral Field Unit — 2612.47004
+2026-12-30 — [SMBHs] Line reverberation mapping of active galactic nuclei with Gaia DR4 — 2612.47072
+2026-12-30 — [Dark Matter] Can Self-Interacting Dark Matter Spikes Solve the Final Parsec Problem? — 2612.45733
+2026-12-30 — [Galaxy Formation / Evolution] Stellar mass assembly in the first 700 Myr: rest-frame optical constraints at $z_\mathrm{spec} \sim 7.5-14.5$ from full-depth JWST/MIRI imaging — 2612.47134
+2026-12-30 — [Stats] Differentiable, GPU-accelerated surrogates of time-domain gravitational-waveform models with romjax — 2612.46378
+2026-12-30 — [Dark Matter] Broadband constraints on axion-like particle dark matter from the Coma cluster radio halo and prospects for the SKA — 2612.46947
+2026-12-30 — [Dark Matter] Superradiant dark photon clouds around slowly spinning primordial black holes — 2612.45448
+2026-12-30 — [SMBHs] Spotlights in the sky: a transdimensional Gaussian-Beam framework for mapping the Gravitational Wave Background with Pulsar Timing Arrays — 2612.46778
+2026-12-30 — [Galaxy Formation / Evolution] Tracing Quiescent Galaxy Stellar Halo Assembly in Field and Cluster Environments Through Extended Rest-frame Color Profiles — 2612.47127
+2026-12-30 — [Stats] Optimal Gaussian Approximations Can Jump in Rényi Variational Inference — 2612.45843
