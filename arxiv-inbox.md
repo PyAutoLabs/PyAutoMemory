@@ -27,11 +27,7 @@ Format:
   a nightly run; prefer the Dashboard buttons.
 
 ---
-last digest: 2026-12-29
-2026-12-23 — An ultramassive black hole 7.1 Gyr ago in the first Einstein spiral gravitational lens — 2612.37694
-2026-12-23 — Extreme Cusp Lensing Anomalies as Probes of Dense Dark Matter Subhalos — 2612.36317
-2026-12-23 — Breaking the Mass-Sheet Degeneracy with Gaia Quasar Variability — 2612.35703
-2026-12-23 — The First ALMA Survey of the 380 GHz H2O Line in High-redshift Strongly Lensed HyLIRGs:1 Evidence for Maser Emission — 2612.36243
+last digest: 2026-12-30
 2026-12-24 — Strongly Lensed Images in Galaxy Clusters from Euclid DR1: A Gold Sample for High-Precision Lens Modelling — 2612.39596
 2026-12-24 — Quantum Machine Learning for Strong Gravitational Lens Finding: A Study of Image Encodings — 2612.39224
 2026-12-24 — IceCube candidate neutrino emitter PKS 1413+135 is gravitationally lensed on pc-scales — 2612.39185
