@@ -37,7 +37,8 @@ Both are mandatory in any high-precision lens model.
 - H0 from time delays scales with (1 − κ_ext). Mis-estimating κ_ext by
   Δκ propagates linearly to ΔH0/H0 = -Δκ.
 - LOS halos contribute to apparent [[dark-matter-substructure|substructure
-  signal]] at the ~10–50% level (Despali 2018, He 2021).
+  signal]] at the ~10–50% level (credited to Despali 2018 and He 2021; the
+  figure is a share of the signal and is not yet checked against them).
 - [[lens-statistics|Population statistics]] inherit a bias if LOS effects
   are not modelled.
 

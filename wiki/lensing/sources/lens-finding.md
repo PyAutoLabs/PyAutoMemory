@@ -7,6 +7,40 @@ status: drafted
 
 # Sources: lens finding
 
+## Collett 2015 — lens forecasts for DES, LSST and Euclid
+
+**Canonical BibTeX key:** `Collett2015`
+**Reference:** ApJ 811, 20; arXiv:1507.02657; doi:10.1088/0004-637X/811/1/20
+**Concepts:** [[lens-finding]], [[lens-statistics]]
+
+**Supports:**
+- Discoverable galaxy-galaxy lenses in ordinary stacked images (Table 2): 170000 in Euclid (15000 deg²), 39000 in LSST (20000 deg²) and 1400 in DES (5000 deg²).
+- An "optimal stack" of only the sharpest exposures raises LSST to 120000 and DES to 2400; with g − i difference imaging these fall to 62000 and 1300. The paper says that this stack cannot be made directly on real data, so a search would have to try each one.
+- The larger numbers assume that the lens galaxy is subtracted down to Poisson noise.
+
+**Use when:**
+- Citing the expected yield of a survey, with its area and search method stated.
+
+**Do not use for:**
+- The number of lenses that a survey contains; these are lenses found under a stated detection rule.
+- The numbers in its conclusions (2300 for DES, 280000 for Euclid) without comment: they differ from its abstract and Table 2, and the paper does not explain why.
+
+## Jacobs 2017 — networks and volunteer-found lenses in CFHTLS
+
+**Canonical BibTeX key:** `Jacobs2017`
+**Reference:** MNRAS 471, 167–181; arXiv:1704.02744; doi:10.1093/mnras/stx1492
+**Concepts:** [[lens-finding]], [[space-warps]], [[deep-learning-lensing]]
+
+**Supports:**
+- Two networks trained on simulated lenses searched 171 deg² of CFHTLS and recovered 22 of 59 candidates that Space Warps volunteers had found and earlier searches had missed. A catalogue-based search with four networks recovered 23 of the 57 that passed its colour cut.
+- The candidates missed included more cluster-scale lenses, redder sources and possible spiral deflectors, which were not simulated in the training set.
+
+**Use when:**
+- Showing how a simulated training set limits what a network finds.
+
+**Do not use for:**
+- A fair comparison of people and networks; every lens in this test had been found by volunteers.
+
 ## Metcalf 2018 — Lens Finding Challenge
 
 **Canonical BibTeX key:** `Metcalf2018`
@@ -175,12 +209,14 @@ status: drafted
 **Supports:**
 - AGEL spectroscopy confirmed CNN-selected strong lenses in DES and DECaLS fields.
 - The confirmed sample extends to higher lens redshift than many earlier surveys.
+- 79 of about 1900 candidates were targeted, with priority for those with a known lens redshift. Of 77 with a measured redshift, 53 have secure redshifts for both lens and source, 15 for one, 5 are inconclusive and 4 are not lenses.
+- The quoted success rate of at least 88% (68/77) counts the 15 systems with one redshift.
 
 **Use when:**
 - Citing spectroscopic confirmation and redshift measurement for automated-search candidates.
 
 **Do not use for:**
-- The completeness of the parent CNN search.
+- The completeness of the parent CNN search, a confirmation rate by grade, or the rate for candidates that were not targeted.
 
 ## d'Exivry 2009 — atlas of lenses
 
@@ -336,7 +372,8 @@ status: drafted
 **Supports:**
 - The DR1 search runs in stages: a catalogue-level cut, a machine-learning and ensemble search, a two-stage citizen-science search, and expert grading of candidates.
 - Neural networks classified over 68 million objects; volunteers made more than 4.5 million classifications of 300 000 objects; researchers inspected over 30 000 objects.
-- Measured completeness is 0.73 +0.08/-0.15 for grade A ('definite') systems and 0.34 +0.05/-0.06 for grade A+B, so the search finds most definite lenses in the DR1 area.
+- Measured completeness is 0.73 +0.08/-0.15 for grade A ('definite') systems and 0.34 +0.05/-0.06 for grade A+B, so the search finds most definite lenses in the DR1 area. Over the full DR1 area the grade A value is 0.81 +0.09/-0.17, from about 7500 expected and 6073 found; neither counts lenses removed by the catalogue selection.
+- Table E.1 gives the counts by route. We work out that about 20% of the grade A candidates found, and 41% of grade A+B, reached the experts only through volunteers. The volunteer stages passed about half of the grade A lenses left to them.
 - Expert grading is subjective; the paper calibrates individual inspector biases and shows that lens modelling (ECLIPSE C) helps decide the nature of a candidate.
 
 **Use when:**

@@ -24,9 +24,9 @@ effect is significant for both [[time-delay-cosmography|H0]] and
 - **Tidal / flexion terms** — produce small distortions in arcs; Fleury
   2022.
 - **Discrete halos** — individual LOS halos can mimic subhaloes in the
-  lens plane. Despali 2018 quantified the contamination: a substantial
-  fraction (often ~30–50%) of detected "perturbers" in deep imaging
-  surveys are LOS halos.
+  lens plane, and may make up a substantial share of detected perturbers.
+  The ~30–50% figure is not yet checked against Despali 2018, including
+  whether it is a forecast and for which redshifts and detection limit.
 - **Multi-plane ray tracing** — properly accounts for non-additive
   effects; standard in cluster lensing
   ([[cluster-lensing|Chirivi 2017]]).

@@ -548,6 +548,25 @@ Per-paper stubs of substructure-detection literature. All marked stub.
 **Supports:**
 - Proposes a lens-model-free, data-driven "geometrical-duality" test (the optical Liouville theorem applied across scales) for sub-resolution substructure, applied to 11 multiply imaged star clusters in SMACS0723 with JWST; one outlier pair is consistent with CDM subhaloes of 10^8–10^9 M_sun.
 
+## Tajalli 2025 — SHARP IX, the perturbers in B1938+666 and J0946+1006
+
+**Canonical BibTeX key:** `Tajalli2025`
+**Reference:** SHARP – IX. The dense, low-mass perturbers in B1938+666 and J0946+1006: implications for cold and self-interacting dark matter; arXiv:2505.07944
+**Concepts:** [[dark-matter-substructure]], [[dark-matter-physics]], [[gravitational-imaging]]
+
+**Supports:**
+- Re-detects both perturbers: about 10–13σ for J0946+1006 and 8–11σ for B1938+666, depending on the source regularisation.
+- If the two perturbers are core-collapsed SIDM haloes of median concentration, an isolated-halo fluid model needs an effective cross-section of roughly 200–400 cm² g⁻¹ or more. Higher concentration, stripping or baryons would lower this.
+- That model does not match the slope of the B1938+666 perturber at the time modelled.
+- Finds the B1938+666 perturber to be a foreground halo at z = 0.13 ± 0.07, not a subhalo; earlier work placed it in or behind the lens. It calls the object atypical but possible in CDM.
+
+**Use when:**
+- Citing what core-collapsed SIDM would need to explain the two gravitationally imaged perturbers.
+
+**Do not use for:**
+- A general limit on the SIDM cross-section; the values assume these two objects are core-collapsed.
+- A settled redshift for the B1938+666 perturber, or a settled significance for the J0946+1006 one; the paper reports that others disagree on both.
+
 ## Tajalli 2026 — the robust radius of low-mass perturbers
 
 **Canonical BibTeX key:** `Tajalli2026`

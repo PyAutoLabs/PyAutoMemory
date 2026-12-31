@@ -347,3 +347,41 @@ is in PyAutoBrain.
 - **Filed:** `TDCOSMO2025`, `TDCOSMO2026` (`sources/time-delay-cosmography.md`) and
   `Knabel2024` (`sources/kinematics.md`). `Birrer2020` was upgraded from a title-only
   entry. The parts of each paper that bear on these claims were read, not every section.
+
+## 2026-12-31 — Dark matter substructure and lens finding corrected (Reflection)
+
+Two Reflection reviews made 16 findings, eight on each topic. The human accepted all 16. The
+findings are in PyAutoMind's `batches/reflection/`.
+
+Dark matter substructure:
+
+- **Wrong formula:** the warm-dark-matter cutoff falls with particle mass, it does not rise
+  ([[dark-matter-physics]]).
+- **Wrong observable:** arcs show a change in surface brightness, not "convergence + flexion"
+  ([[dark-matter-substructure]]).
+- **Out of date:** SIDM haloes can core-collapse after forming a core, and 29 JWST quads mildly
+  prefer such haloes ([[dark-matter-physics]], [[dark-matter-substructure]]).
+- **Added:** report the projected mass inside the robust radius beside M and c.
+- **Marked as not checked:** the three listed detections, the older warm-dark-matter limits, and
+  the line-of-sight fractions ([[gravitational-imaging]], [[line-of-sight-effects]],
+  [[external-convergence-shear]]). Powell 2020, credited with SDSSJ1430, reports no detection.
+
+Lens finding:
+
+- **Wrong density:** the old range fitted DES only. Replaced by the Collett 2015 forecasts and
+  the Euclid DR1 counts ([[lens-finding]]).
+- **Wrong method:** Ringfinder uses two-band difference imaging, not PSF subtraction.
+- **Narrowed:** the finder is one part of the selection function; a calibrated score is not a
+  calibrated selection function; networks rank and people vet; a candidate is not a confirmed
+  lens; and no fair comparison of people and networks on rare types was found.
+- **Removed:** "Holloway 2024 uses this stack on DES sample" ([[lens-statistics]]).
+
+- **Filed:** `Collett2015` and `Jacobs2017` (`sources/lens-finding.md`) and `Tajalli2025`
+  (`sources/dark-matter-substructure.md`). Upgraded: `Powell2020`, `Tran2022`, `Gilman2026SIDM`,
+  `Keeley2025` and `EuclidDR1EclipseB`. The parts of each paper that bear on these claims were
+  read, not every section.
+- **Beyond the findings:** [[interferometric-lensing]] also credited Powell 2020, with making
+  subhaloes detectable down to 10⁶ M_⊙. The paper names that as future work. Corrected at the human's
+  request.
+- **Still to read:** Vegetti 2010, Minor 2021 and Vegetti 2012 for the detections; Despali 2018
+  and He 2021 for the line-of-sight fractions; Maresca 2021 for the pseudo-Jaffe statement.

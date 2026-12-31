@@ -20,7 +20,10 @@ ALMA, VLBI, MERLIN, and (forthcoming) SKA observe strong lenses with
 angular resolution from 10 mas (ALMA long baselines) down to ~1 mas
 (VLBI). At these resolutions:
 
-- Subhaloes down to ~10⁶ M_⊙ are detectable (Powell 2020, VLBI).
+- VLBI is well suited to searching for low-mass dark matter haloes. Reaching the halo mass
+  function near 10⁶ M_⊙ is a goal that Powell 2020 names for future work. Its method is
+  tested on mock data and it reports no detection
+  ([[sources-interferometric-lensing|Powell 2020]]).
 - Dust continuum from DSFGs is resolved to ~100 pc in the source plane.
 - [[multipoles|Angular complexity]] of the lens is *required* to fit the
   data (Stacey 2024).

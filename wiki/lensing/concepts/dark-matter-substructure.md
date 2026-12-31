@@ -32,10 +32,14 @@ PyAutoLens implements (1); (2) is typically done with separate tooling.
 
 In CDM, subhaloes follow a steep mass function dN/dM ∝ M⁻¹·⁹ above
 ~10⁶ M_⊙. Warm or self-interacting DM ([[dark-matter-physics]]) cuts the
-mass function or modifies inner densities. The strong-lensing observable
-in extended-arc systems is local **convergence + flexion** from each
-subhalo, with detection threshold set by data noise, source contrast, and
-mass-model flexibility.
+mass function or modifies inner densities.
+
+The observable in extended-arc systems is the **change in arc surface
+brightness** caused by the subhalo's extra deflection, to first order the
+source brightness gradient times that deflection. Only the part that the
+smooth lens model and the source cannot absorb counts as a detection. The
+detection threshold is set by data noise, source contrast, and mass-model
+flexibility.
 
 ## Sensitivity and biases
 
@@ -43,8 +47,8 @@ mass-model flexibility.
   and image properties.
 - Maresca 2021 warns that "unphysical" pseudo-Jaffe perturbers are
   preferred over NFW by lens data, suggesting a flexibility bias.
-- LOS halos (not in the lens plane) contribute substantially
-  ([[line-of-sight-effects]]; Despali 2018; He 2021).
+- LOS halos (not in the lens plane) may contribute substantially, by a
+  share not yet checked ([[line-of-sight-effects]]; Despali 2018; He 2021).
 - Mass-sheet-style degeneracies between subhalo profile and the smooth
   mass model are partially broken by spatial gradient information
   (Minor 2020 / 2021 on dark concentration).
@@ -54,11 +58,39 @@ mass-model flexibility.
 
 ## State of the art
 
-- ~2–3 individual subhalo detections in galaxy-galaxy lenses
-  (JVAS B1938+666, SDSSJ0946+1006).
-- Population-level constraints from samples (Vegetti 2018; Ritondale
-  2018; Enzi 2020) consistent with CDM, increasingly tight on WDM
-  thermal-relic mass m_WDM > 5–6 keV.
+**Individual detections.** Three are listed, here and on [[gravitational-imaging]]. None
+is yet confirmed from the paper it is credited to:
+
+- SDSSJ0946+1006 ("the Jackpot"; credited to Vegetti 2010 and Minor 2021) — *unverified*.
+- JVAS B1938+666 (credited to Vegetti 2012) — *unverified*.
+- SDSSJ1430 (credited to Powell 2020) — *unverified*, and doubtful: that paper tests a
+  modelling method on mock data and reports no detection.
+
+**Warm dark matter.** The lensing bound we can show comes from flux ratios of 31 JWST
+quasars: thermal relic mass above 5.6 or 6.4 keV depending on the subhalo prior, at Bayes
+factor 10:1 ([[sources-flux-ratios|Keeley 2025]]). Vegetti 2018, Ritondale 2018 and Enzi
+2020 are earlier constraints; we have not yet checked them for a number.
+
+**Self-interacting dark matter.** Flux ratios of 29 JWST quads prefer models with
+core-collapsed SIDM haloes over CDM ([[sources-flux-ratios|Gilman 2026]]):
+
+- The Bayes factors are 8:1 to 24:1, measured against the best-fitting SIDM model. They
+  depend on the assumed subhalo abundance and collapsed-halo profile.
+- This is below 3σ on the calibration the authors use; 54 simulated CDM surveys gave at
+  most 3:1. They ask for independent confirmation.
+- Within CDM the data need 5–10 times the expected globular-cluster surface density. The
+  paper's summary says more subhaloes than predicted are needed as well, while its caveats
+  say globular clusters alone would do.
+
+**Mass-function cutoff.** A turnover in the mass function is limited to half-mode masses
+below 10^7.6–10^7.8 M_⊙ at 10:1 odds, depending on the subhalo prior (Keeley 2025).
+
+**Robust mass.** For smooth, spherical profiles that fit the data well, a perturber's
+projected mass inside its robust radius hardly depends on the profile assumed. Report that
+mass and radius beside M and c: see [[dark-matter-physics]].
+
+**Forecasts.**
+
 - Forecasts for [[euclid-q1|Euclid]] / Roman / SKA show 10⁴-class samples
   → high-precision DM constraints.
 

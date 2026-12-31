@@ -28,7 +28,7 @@ Neural networks are used in three roles:
 
 ## What works and what doesn't
 
-- Lens finders: production-ready.
+- Lens finders: in routine use for ranking, with human vetting ([[lens-finding]]).
 - Point-estimate parameter inference: 10–100× faster than MCMC but with
   uncalibrated uncertainties unless explicitly Bayesian.
 - BNNs with hierarchical priors (Wagner-Carena 2021): calibrated

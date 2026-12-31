@@ -143,12 +143,14 @@ status: stub
 
 **Supports:**
 - Flux-ratio analysis of 29 JWST quadruply imaged quasars inferring the abundance of core-collapsed haloes and subhaloes (~10^6–10^10.7 M_sun); explaining the data without core collapse requires both more globular clusters and more subhaloes than expected, which the authors read as a hint of self-interacting dark matter over CDM.
+- Bayes factors of 8:1 to 24:1 against CDM, relative to the best-fitting SIDM model; below 3σ on the calibration used (10 is 2.4σ, 30 is 2.9σ). 54 simulated CDM surveys gave at most 3:1. The authors ask for independent confirmation.
+- Within CDM the data need 5–10 times the expected globular-cluster surface density; the summary adds more subhaloes, while the caveats say globular clusters alone would do.
 
 **Use when:**
 - The go-to citation for SIDM evidence from strong lensing / flux-ratio anomalies (human note, 2026-10-07). The companion Yukawa-scattering interpretation is arXiv:2610.40766 (not filed).
 
 **Do not use for:**
-- Quantitative cross-section values or the significance of the preference without checking the paper text; the survey numbering is inconsistent across the series (arXiv:2604.05237 is also titled "Survey V"), so cite by arXiv ID.
+- Quantitative cross-section values without checking the paper text; the survey numbering is inconsistent across the series (arXiv:2604.05237 is also titled "Survey V"), so cite by arXiv ID.
 
 ## Keeley 2025 — JWST lensed quasar DM survey III: full-sample WDM constraint
 
@@ -158,6 +160,7 @@ status: stub
 
 **Supports:**
 - MIRI multiband warm-dust flux ratios for the full sample of 31 lensed quasars, forward-modelled with tidal stripping, globular clusters and m=1, 3, 4 multipole macromodels; gives a factor ~2 improvement in sensitivity to a halo-mass-function turnover, with m_hm < 10^7.8 M_sun (thermal relic > 5.6 keV) for a galacticus subhalo prior, or < 10^7.6 M_sun (> 6.4 keV) for an N-body prior, both at Bayes factor 10:1.
+- Its equation 10 relates the two: m_hm = 5×10⁸ (m_WDM / 3 keV)^(−10/3) M_sun. The paper takes this from Stücker and others, which we have not read.
 
 **Use when:**
 - Citing the current flux-ratio warm-dark-matter bound from the JWST MIRI lensed-quasar sample.
