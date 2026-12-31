@@ -555,6 +555,7 @@ Per-paper stubs of substructure-detection literature. All marked stub.
 **Concepts:** [[dark-matter-substructure]], [[dark-matter-physics]], [[gravitational-imaging]]
 
 **Supports:**
+- Re-detects both perturbers: about 10–13σ for J0946+1006 and 8–11σ for B1938+666, depending on the source regularisation.
 - If the two perturbers are core-collapsed SIDM haloes of median concentration, an isolated-halo fluid model needs an effective cross-section of roughly 200–400 cm² g⁻¹ or more. Higher concentration, stripping or baryons would lower this.
 - That model does not match the slope of the B1938+666 perturber at the time modelled.
 - Finds the B1938+666 perturber to be a foreground halo at z = 0.13 ± 0.07, not a subhalo; earlier work placed it in or behind the lens. It calls the object atypical but possible in CDM.

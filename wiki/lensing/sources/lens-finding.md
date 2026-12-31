@@ -32,7 +32,7 @@ status: drafted
 **Concepts:** [[lens-finding]], [[space-warps]], [[deep-learning-lensing]]
 
 **Supports:**
-- Four networks trained on simulated lenses searched 171 deg² of CFHTLS and recovered 22 of 59 candidates that Space Warps volunteers had found and earlier searches had missed.
+- Two networks trained on simulated lenses searched 171 deg² of CFHTLS and recovered 22 of 59 candidates that Space Warps volunteers had found and earlier searches had missed. A catalogue-based search with four networks recovered 23 of the 57 that passed its colour cut.
 - The candidates missed included more cluster-scale lenses, redder sources and possible spiral deflectors, which were not simulated in the training set.
 
 **Use when:**

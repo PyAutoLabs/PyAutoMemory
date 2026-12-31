@@ -23,7 +23,8 @@ status: drafted
 ## TL;DR
 
 How many lenses a survey can find depends on its depth, sharpness and area, and on how the
-search is done: Collett 2015 forecasts 170000 in Euclid and 39000 in LSST. Neural networks
+search is done: Collett 2015 forecasts 170000 in Euclid and 39000 in LSST (15000 and 20000
+deg², stacked images). Neural networks
 (Jacobs 2019, Rojas 2022) are now the standard way to rank a pre-selected catalogue.
 Candidates are ranked by the network and then graded by experts, whose grades are subjective
 ([[sources-lens-finding|EuclidDR1EclipseB]]). A candidate is not a confirmed lens.

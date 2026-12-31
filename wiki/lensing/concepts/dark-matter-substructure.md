@@ -47,8 +47,8 @@ flexibility.
   and image properties.
 - Maresca 2021 warns that "unphysical" pseudo-Jaffe perturbers are
   preferred over NFW by lens data, suggesting a flexibility bias.
-- LOS halos (not in the lens plane) contribute substantially
-  ([[line-of-sight-effects]]; Despali 2018; He 2021).
+- LOS halos (not in the lens plane) may contribute substantially, by a
+  share not yet checked ([[line-of-sight-effects]]; Despali 2018; He 2021).
 - Mass-sheet-style degeneracies between subhalo profile and the smooth
   mass model are partially broken by spatial gradient information
   (Minor 2020 / 2021 on dark concentration).
@@ -85,8 +85,9 @@ core-collapsed SIDM haloes over CDM ([[sources-flux-ratios|Gilman 2026]]):
 **Mass-function cutoff.** A turnover in the mass function is limited to half-mode masses
 below 10^7.6–10^7.8 M_⊙ at 10:1 odds, depending on the subhalo prior (Keeley 2025).
 
-**Robust mass.** The best-constrained property of a perturber is its projected mass inside
-its robust radius, not M and c: see [[dark-matter-physics]].
+**Robust mass.** For smooth, spherical profiles that fit the data well, a perturber's
+projected mass inside its robust radius hardly depends on the profile assumed. Report that
+mass and radius beside M and c: see [[dark-matter-physics]].
 
 **Forecasts.**
 
