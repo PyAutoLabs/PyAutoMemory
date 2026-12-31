@@ -27,10 +27,7 @@ Format:
   a nightly run; prefer the Dashboard buttons.
 
 ---
-last digest: 2026-12-30
-2026-12-24 — Strongly Lensed Images in Galaxy Clusters from Euclid DR1: A Gold Sample for High-Precision Lens Modelling — 2612.39596
-2026-12-24 — Quantum Machine Learning for Strong Gravitational Lens Finding: A Study of Image Encodings — 2612.39224
-2026-12-24 — IceCube candidate neutrino emitter PKS 1413+135 is gravitationally lensed on pc-scales — 2612.39185
-2026-12-24 — Testing general relativity inside massive galaxies with resolved stellar kinematics and the first Euclid strong lenses — 2612.38368
+last digest: 2026-12-31
 2026-12-29 — A Gravitationally Lensed Gamma-Ray Burst Pair Observed with Fermi and Swift — 2612.45298
 2026-12-29 — Revisiting the Dual-quasar Classification of J0841+4825: Correlated Gaia DR4 Variability and Line-dependent Flux Ratios from JWST — 2612.44364
+2026-12-31 — Decomposition of COWLS strong gravitational lenses into lens, source, and field light with a U-Net — 2612.48100
