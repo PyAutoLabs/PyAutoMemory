@@ -42,8 +42,7 @@ treatment; uses HSC photometry + spectroscopy.
 ## Why it matters for PyAutoLens
 
 PyAutoFit supports hierarchical inference: per-lens PyAutoLens fits are
-chained into a top-level hyperparameter inference. Holloway 2024 uses
-this stack on DES sample.
+chained into a top-level hyperparameter inference.
 
 ## See also
 

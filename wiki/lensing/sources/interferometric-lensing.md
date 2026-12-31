@@ -7,20 +7,21 @@ status: stub
 
 # Sources: interferometric lensing
 
-## Powell 2020 — VLBI subhalo
+## Powell 2020 — visibility-space modelling method
 
 **Canonical BibTeX key:** `Powell2020`
 **Reference:** A novel approach to visibility-space modelling of interferometric gravitational lens observations at high angular resolution; doi:10.1093/mnras/staa2740; arXiv:2005.03609; Monthly Notices of the Royal Astronomical Society
-**Concepts:** [[interferometric-lensing]], [[dark-matter-substructure]]
+**Concepts:** [[interferometric-lensing]]
 
-**Supports TODO:**
-- TODO — not migrated: paper identity or canonical bibliography entry is unresolved.
+**Supports:**
+- A lens-modelling method for large interferometric datasets that needs no averaging of the visibilities in time or frequency.
+- Tests on mock data only, the largest matching real global VLBI observations of MG J0751+2716.
 
-**Use when TODO:**
-- TODO — use only after the paper is identified and claim support is verified.
+**Use when:**
+- Citing visibility-space modelling of VLBI-scale datasets.
 
-**Do not use for TODO:**
-- Evidence until the paper identity and canonical key are verified.
+**Do not use for:**
+- A subhalo detection. The paper reports none and does not name SDSSJ1430; pixelated potential corrections are left as future work.
 
 
 ## McKean 2015 — SKA strong lensing

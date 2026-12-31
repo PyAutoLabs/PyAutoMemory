@@ -46,10 +46,17 @@ PyAutoLens supports the parametric scan via SLaM-style chained searches.
 
 ## Notable detections
 
-- SDSSJ0946+1006 ("the Jackpot") — Vegetti 2010, Minor 2021, Nightingale
-  ongoing. Apparently very concentrated → DM concentration puzzle.
-- JVAS B1938+666 — Vegetti 2012.
-- SDSSJ1430 — Powell 2020 (interferometric subhalo detection with VLBI).
+The same list is on [[dark-matter-substructure]]. None is yet confirmed from the
+paper it is credited to:
+
+- SDSSJ0946+1006 ("the Jackpot"; credited to Vegetti 2010 and Minor 2021) — *unverified*.
+- JVAS B1938+666 (credited to Vegetti 2012) — *unverified*.
+- SDSSJ1430 (credited to Powell 2020) — *unverified*, and doubtful: that paper tests a
+  modelling method on mock data and reports no detection.
+
+The SDSSJ0946+1006 perturber appears very concentrated, which is the DM concentration
+puzzle (Minor 2021; [[dark-matter-physics]]). When reporting a perturber, give its projected
+mass inside its robust radius as well as M and c: see [[dark-matter-physics]].
 
 ## See also
 
