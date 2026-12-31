@@ -21,7 +21,7 @@ status: stub
 - Citing visibility-space modelling of VLBI-scale datasets.
 
 **Do not use for:**
-- A subhalo detection. The paper reports none and does not name SDSSJ1430; pixelated potential corrections are left as future work.
+- A subhalo detection. The paper reports none and does not name SDSSJ1430; pixelated potential corrections, and the halo mass function near 10^6 M_sun, are left as future work.
 
 
 ## McKean 2015 — SKA strong lensing

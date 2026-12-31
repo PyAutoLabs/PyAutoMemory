@@ -380,5 +380,8 @@ Lens finding:
   (`sources/dark-matter-substructure.md`). Upgraded: `Powell2020`, `Tran2022`, `Gilman2026SIDM`,
   `Keeley2025` and `EuclidDR1EclipseB`. The parts of each paper that bear on these claims were
   read, not every section.
+- **Beyond the findings:** [[interferometric-lensing]] also credited Powell 2020, with detecting
+  subhaloes down to 10⁶ M_⊙. The paper names that as future work. Corrected at the human's
+  request.
 - **Still to read:** Vegetti 2010, Minor 2021 and Vegetti 2012 for the detections; Despali 2018
   and He 2021 for the line-of-sight fractions; Maresca 2021 for the pseudo-Jaffe statement.
