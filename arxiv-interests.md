@@ -47,17 +47,7 @@ Format:
   race a nightly run; prefer the Dashboard buttons.
 
 ---
-last digest: 2026-12-30
-2026-12-24 — [SMBHs] A two billion solar mass black hole in a changing look little red dot — 2612.38301
-2026-12-24 — [SMBHs] Measuring the 3D acceleration of a high-velocity star at 0.07 pc from the Galactic Center black hole: constraints on the extended mass distribution and dynamical origins — 2612.38363
-2026-12-24 — [SMBHs] Infall-outflow interactions govern evolution of little red dots — 2612.39098
-2026-12-24 — [Dark Matter] Dwarf Galaxy Reticulum II's MeerKAT L-Band Observation II: Constraining Axion-Like Particle Dark Matter — 2612.39170
-2026-12-24 — [Stats] GFMPFE: inferring supermassive black hole binary parameters from simulated space-based detector data with gaps — 2612.38481
-2026-12-24 — [SMBHs] Evolution in the UV-optical spectra of the Little Red Dots — 2612.38766
-2026-12-24 — [Stats] Ultra-high-z JWST galaxy candidates: Redshift prior and likelihood choices in photometric selection — 2612.39326
-2026-12-24 — [Stats] PTABlox: joint Bayesian inference of pulsar timing and noise parameters using a delayed acceptance architecture — 2612.39174
-2026-12-24 — [SMBHs] Gaussian-process constraints on the metric of Sgr A* from its shadow to its stars — 2612.39122
-2026-12-24 — [Galaxy Formation / Evolution] The Formation and Quenching of Bulge-Prominent Disk Galaxies in IllustrisTNG — 2612.38389
+last digest: 2026-12-31
 2026-12-25 — [SMBHs] Little Red Dots Reside in Low-Mass Dark-Matter Halos — 2612.39803
 2026-12-25 — [SMBHs] Twelve long-period black hole binaries from Gaia DR4 and archival astrometry — 2612.41239
 2026-12-25 — [SMBHs] The Ultraviolet Luminosity Function and Cosmic Evolution of Little Red Dots at \(z\sim3.0-8.5\) — 2612.40038
@@ -88,3 +78,13 @@ last digest: 2026-12-30
 2026-12-30 — [SMBHs] Spotlights in the sky: a transdimensional Gaussian-Beam framework for mapping the Gravitational Wave Background with Pulsar Timing Arrays — 2612.46778
 2026-12-30 — [Galaxy Formation / Evolution] Tracing Quiescent Galaxy Stellar Halo Assembly in Field and Cluster Environments Through Extended Rest-frame Color Profiles — 2612.47127
 2026-12-30 — [Stats] Optimal Gaussian Approximations Can Jump in Rényi Variational Inference — 2612.45843
+2026-12-31 — [SMBHs] A candidate milli-parsec-scale supermassive black hole binary revealed by optical periodic variability with a phase flip — 2612.48068
+2026-12-31 — [Galaxy Formation / Evolution] Spatially resolved evidence for localized negative feedback from a low-luminosity AGN — 2612.47303
+2026-12-31 — [Stats] Cosmological large-scale structure: field-level forward model — 2612.49017
+2026-12-31 — [Stats] Heuristics Written by Language Models Rival Foundation Models for Galaxy Morphology — 2612.48790
+2026-12-31 — [SMBHs] The nearest black hole in interstellar gas of measured density — 2612.47442
+2026-12-31 — [Galaxy Formation / Evolution] Constraining the High-mass End of the Stellar Mass Function at $z\sim2$ with a Wide-area Euclid Q1 Sample of Massive Red Galaxies — 2612.48320
+2026-12-31 — [Dark Matter] Constraints and forecasts on the lifetime and fraction of decaying dark matter from Planck, DESI, Pantheon+ and future redshift-space distortions — 2612.47635
+2026-12-31 — [Stats] A Laplace-Transform Formulation of Galaxy Dust Attenuation: Closed-Form Star-Dust Geometry Effects for Fast SED Modeling and Inference — 2612.49034
+2026-12-31 — [Dark Matter] Cuspy images and muted frame dragging of spinning black holes in spiky dark matter halos — 2612.47976
+2026-12-31 — [SMBHs] Impacts of the Eddington Ratio Distribution on High-Energy Neutrino and Gamma-Ray Emission from Coronae of Active Galactic Nuclei — 2612.49088
