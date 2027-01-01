@@ -47,17 +47,7 @@ Format:
   race a nightly run; prefer the Dashboard buttons.
 
 ---
-last digest: 2026-12-31
-2026-12-25 — [SMBHs] Little Red Dots Reside in Low-Mass Dark-Matter Halos — 2612.39803
-2026-12-25 — [SMBHs] Twelve long-period black hole binaries from Gaia DR4 and archival astrometry — 2612.41239
-2026-12-25 — [SMBHs] The Ultraviolet Luminosity Function and Cosmic Evolution of Little Red Dots at \(z\sim3.0-8.5\) — 2612.40038
-2026-12-25 — [Dark Matter] The Core-Cusp Problem and the Cascading Dark Matter Tower — 2612.39898
-2026-12-25 — [SMBHs] Near-IR spectroscopy for DESI quasars from Roman first-look grism data — 2612.40201
-2026-12-25 — [Stats] Identifying Subpopulations and Outliers in the GWTC-5.0 Binary Black Hole Merger Population With UMAP — 2612.39814
-2026-12-25 — [Stats] Analytic Matter Power Spectrum Inference — 2612.40901
-2026-12-25 — [Galaxy Formation / Evolution] Synthetic emission lines tracing multiphase interstellar medium and outflows in the FIRE cosmological simulations — 2612.39822
-2026-12-25 — [Galaxy Formation / Evolution] Spatially resolved metallicities in galaxies during the epoch of reionization from JWST NIRSpec/MSA prism spectroscopy — 2612.41030
-2026-12-25 — [Dark Matter] Galaxy-Cluster Cool Cores as Calorimeters of Evaporating Primordial Black Holes — 2612.41266
+last digest: 2027-01-01
 2026-12-29 — [SMBHs] A Blind X-Ray-Radio Search for Naked Wandering Black Holes in the Galaxy: Two Candidates and the AGN Background — 2612.43881
 2026-12-29 — [Galaxy Formation / Evolution] A standard candle two billion years after the Big Bang — 2612.45302
 2026-12-29 — [SMBHs] Search for a Gravitational-Wave Background with Gaia DR4 Quasar Epoch Astrometry — 2612.45278
@@ -88,3 +78,13 @@ last digest: 2026-12-31
 2026-12-31 — [Stats] A Laplace-Transform Formulation of Galaxy Dust Attenuation: Closed-Form Star-Dust Geometry Effects for Fast SED Modeling and Inference — 2612.49034
 2026-12-31 — [Dark Matter] Cuspy images and muted frame dragging of spinning black holes in spiky dark matter halos — 2612.47976
 2026-12-31 — [SMBHs] Impacts of the Eddington Ratio Distribution on High-Energy Neutrino and Gamma-Ray Emission from Coronae of Active Galactic Nuclei — 2612.49088
+2027-01-01 — [Galaxy Formation / Evolution] A Search for Little Red Dots at Cosmic Noon in the JWST-NEXUS Field with Roman Commissioning Data — 2612.51144
+2027-01-01 — [SMBHs] The Launch Zone of a Quasar Outflow: Spatially Resolved Gas Dynamics Down to 0.1~pc at $z\sim3$ — 2612.50574
+2027-01-01 — [Dark Matter] Self-Similar Particle Dynamics in Dark Matter Microhalos: From Prompt Cusps to NFW-like Profiles — 2612.49812
+2027-01-01 — [SMBHs] Signatures of rotating magnetic flux tubes in the inner jet of M 87 — 2612.50441
+2027-01-01 — [SMBHs] Broad H$α$ persistence reveals contamination at the low-mass end of the DESI black hole census — 2612.49250
+2027-01-01 — [SMBHs] Testing gravitational-wave-driven chirp from SMBH binaries using PTF observations — 2612.49283
+2027-01-01 — [SMBHs] Multi-wavelength view of 3C 279 during the 2017-2018 EHT campaigns, including an unprecedented $γ$-ray flare — 2612.50173
+2027-01-01 — [Galaxy Formation / Evolution] The central region of classical bulges of S0 galaxies — 2612.49876
+2027-01-01 — [Stats] A Non-Parametric Test of the Cosmic Distance Duality Relation at High-Redshift Using Artificial Neural Network — 2612.50629
+2027-01-01 — [Dark Matter] Stretched by the cosmic tides: oriented CMB lensing of cosmic voids from BOSS to DESI quasars — 2612.49201
