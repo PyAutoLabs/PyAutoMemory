@@ -27,7 +27,7 @@ Format:
   a nightly run; prefer the Dashboard buttons.
 
 ---
-last digest: 2026-12-31
+last digest: 2027-01-01
 2026-12-29 — A Gravitationally Lensed Gamma-Ray Burst Pair Observed with Fermi and Swift — 2612.45298
 2026-12-29 — Revisiting the Dual-quasar Classification of J0841+4825: Correlated Gaia DR4 Variability and Line-dependent Flux Ratios from JWST — 2612.44364
 2026-12-31 — Decomposition of COWLS strong gravitational lenses into lens, source, and field light with a U-Net — 2612.48100
