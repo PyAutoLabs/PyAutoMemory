@@ -13,19 +13,20 @@ status: drafted
 
 ## TL;DR
 
-Multiply-imaged supernovae are the cleanest [[time-delay-cosmography|time-delay
-cosmography]] probe: the light curve is well characterised, the source is
-effectively a point, and the time delay can be measured directly.
-SN Refsdal (2014, behind MACS J1149) was the first. iPTF16geu (Goobar
-2016) and several JWST-era detections have followed. Roman is expected
-to find hundreds.
+Multiply-imaged supernovae are a [[time-delay-cosmography|time-delay
+cosmography]] probe. The source is effectively a point. The light curve is
+simpler than a quasar's but lasts only weeks to months. A good delay does not
+limit the [[mass-sheet-degeneracy]]; a standardised Type Ia can limit it
+through its magnification. SN Refsdal (2014, behind MACS J1149) was the first.
+iPTF16geu (Goobar 2016) and several JWST-era detections have followed. Roman
+is expected to find hundreds.
 
 ## What they are
 
 - **SN Refsdal** — Type II behind a cluster member, in a cluster lens
   ([[hubble-frontier-fields|HFF]] field). The predicted-and-observed
-  reappearance was a benchmark for cluster lens models
-  ([[sources-time-delay-cosmography#grillo-2018-h0-from-sn-refsdal|Grillo 2018]]).
+  reappearance was a benchmark for cluster lens models. Its H0 is on
+  [[time-delay-cosmography]].
 - **iPTF16geu** — Type Ia at z = 0.4, lensed by a galaxy at z = 0.2,
   microlensed and ~50× magnified.
 - **SN Requiem / SN H0pe / SN Encore** — JWST-era cluster-lensed
@@ -35,12 +36,22 @@ to find hundreds.
 
 ## Why they matter
 
-- Time delays from SNe are measured more cleanly than from quasars
-  (no microlensing variability of the source itself, no AGN intrinsic
-  variability biases).
-- Cluster-lensed Type Ia SNe can be used as **standard candles behind
-  lenses** — independent check of magnification and the
-  [[mass-sheet-degeneracy]].
+- **Delays.** The source itself has no AGN-like variability to confuse with
+  microlensing. The Treu 2026 review says that one lensed supernova, the Type
+  II SN Refsdal, has a delay measured to better than 2%, and that no lensed
+  Type Ia has reached 2%.
+- **Standard candles behind lenses.** A standardised Type Ia can limit the
+  [[mass-sheet-degeneracy]] through its magnification. This was done for SN
+  H0pe by weighting lens models, which the review says is not a complete
+  treatment. Microlensing, millilensing and dust can bias the brightness, by
+  less than the present statistical errors.
+- **H0 so far.** The review gives SN Encore as 66.9 (+11.2/−8.1) km/s/Mpc, and
+  69.2 (+9.6/−8.0) from a second analysis. It says that the lensed-supernova
+  values so far do not fully account for the mass-sheet degeneracy or the line
+  of sight, so their errors are not directly comparable with TDCOSMO's
+  ([[sources-time-delay-cosmography|Treu 2026]]).
+- **In a cluster lens** the mass model enters H0 too: see the time-delay
+  anchors on [[cluster-lensing]].
 - Sample size in LSST/Roman era → competitive H0.
 
 ## Why it matters for PyAutoLens

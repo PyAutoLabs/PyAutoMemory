@@ -9,25 +9,23 @@ status: stub
 
 ## Sonnenfeld 2021 — stats I
 
-**Canonical BibTeX key:** `Sonnenfeld2021`
-**Reference:** Statistical strong lensing I. Constraints on the inner structure of galaxies from samples of a thousand lenses; doi:10.1051/0004-6361/202142062; A\&A
+**Canonical BibTeX key:** `Sonnenfeld2021I`
+**Reference:** Statistical strong lensing. I. Constraints on the inner structure of galaxies from samples of a thousand lenses; arXiv:2102.08973; doi:10.1051/0004-6361/202140549; A&A 651, A18
 **Concepts:** [[lens-statistics]]
 
 **Supports:**
-- Addresses Statistical strong lensing I. Constraints on the inner structure of galaxies from samples of a thousand lenses as the verified public title/reference scope for this source.
-- Provides citable context for [[lens-statistics]] when the claim is limited to that verified scope.
+- Its title and reference only. The paper has not been read, and which data it uses is not checked.
 
 **Use when:**
-- Citing the paper for its verified title/reference scope: Statistical strong lensing I. Constraints on the inner structure of galaxies from samples of a thousand lenses.
+- Naming part I of the series.
 
 **Do not use for:**
-- More specific quantitative results, modelling assumptions, or interpretation beyond the verified title/reference metadata without checking the paper text.
-
+- Any result, or a statement that it analyses HSC lenses, without checking the paper text.
 
 ## Sonnenfeld 2021 — stats II
 
 **Canonical BibTeX key:** `Sonnenfeld2021`
-**Reference:** Statistical strong lensing: II. Cosmology and galaxy structure with time-delay lenses; arXiv:2109.00009; doi:10.1051/0004-6361/202142062; A\&A
+**Reference:** Statistical strong lensing: II. Cosmology and galaxy structure with time-delay lenses; arXiv:2109.00009; doi:10.1051/0004-6361/202142062; A&A 656, A153
 **Concepts:** [[lens-statistics]]
 
 **Supports:**
@@ -41,22 +39,21 @@ status: stub
 - More specific quantitative results, modelling assumptions, or interpretation beyond the verified title/reference metadata without checking the paper text.
 
 
-## Sonnenfeld 2022 — stats
+## Sonnenfeld 2022 — stats III
 
 **Canonical BibTeX key:** `Sonnenfeld2022`
-**Reference:** Statistical strong lensing: III. Inferences with complete samples of lenses; arXiv:2109.13246; doi:10.1051/0004-6361/202142301; A\&A
-**Concepts:** [[lens-statistics]]
+**Reference:** Statistical strong lensing: III. Inferences with complete samples of lenses; arXiv:2109.13246; doi:10.1051/0004-6361/202142301; A&A 659, A132
+**Concepts:** [[lens-statistics]], [[selection-effects]]
 
 **Supports:**
-- Addresses Statistical strong lensing: III. Inferences with complete samples of lenses as the verified public title/reference scope for this source.
-- Provides citable context for [[lens-statistics]] when the claim is limited to that verified scope.
+- A formalism for inferring the properties of galaxies from a lens sample with a known selection function.
+- A test of it on simulated data: 10^5 galaxies, of which 867 are lenses. The author says that more work is needed to apply it to real samples.
 
 **Use when:**
-- Citing the paper for its verified title/reference scope: Statistical strong lensing: III. Inferences with complete samples of lenses.
+- Citing how to include selection in a population model of lenses.
 
 **Do not use for:**
-- More specific quantitative results, modelling assumptions, or interpretation beyond the verified title/reference metadata without checking the paper text.
-
+- Measurements of real HSC lenses: none is analysed. HSC supplies the magnitude limit and a check on the source density.
 
 ## Li 2023 — lens populations
 
@@ -79,17 +76,19 @@ status: stub
 
 **Canonical BibTeX key:** `Geng2025`
 **Reference:** Investigating the Redshift Evolution of Lensing Galaxy Density Slopes via Model-Independent Distance Ratios; arXiv:2501.02577
-**Concepts:** [[lens-statistics]]
+**Concepts:** [[lens-statistics]], [[kinematics-and-lensing]]
 
 **Supports:**
-- Addresses Investigating the Redshift Evolution of Lensing Galaxy Density Slopes via Model-Independent Distance Ratios as the verified public title/reference scope for this source.
-- Provides citable context for [[lens-statistics]] when the claim is limited to that verified scope.
+- Lensing with velocity dispersions gives dγ/dz = −0.20 ± 0.12 for the total mass slope, from 132 lenses with dispersions known to better than 20%, out of a compilation of 161 (LSD, SL2S, SLACS, S4TM, BELLS, BELLS GALLERY).
+- Its fits to binned data give steeper values: −0.32 ± 0.10 and −0.40 ± 0.07.
+- γ rises with velocity dispersion, by 0.59 ± 0.13 per factor of ten in σ; it notes that earlier studies disagree on this.
+- It reports that lensing-only studies prefer a positive trend.
 
 **Use when:**
-- Citing the paper for its verified title/reference scope: Investigating the Redshift Evolution of Lensing Galaxy Density Slopes via Model-Independent Distance Ratios.
+- Citing the redshift trend of the mass slope from lensing with dynamics.
 
 **Do not use for:**
-- More specific quantitative results, modelling assumptions, or interpretation beyond the verified title/reference metadata without checking the paper text.
+- An established trend: it is under 2σ in the main fit, and no selection function is modelled.
 
 ## Euclid Collaboration: Nersesian 2026 — ECLIPSE D, DR1 lens photo-z and stellar populations
 
@@ -138,6 +137,24 @@ status: stub
 
 **Do not use for:**
 - Calibrated photo-z uncertainties or blind candidate performance; the authors say both are still pending.
+
+## Jiang 2026 — mass slope with a selection model
+
+**Canonical BibTeX key:** `Jiang2026`
+**Reference:** The mass density slope of early-type galaxies: newest results from the redshift distribution of strong gravitational lenses; arXiv:2611.20141
+**Concepts:** [[lens-statistics]], [[selection-effects]]
+
+**Supports:**
+- From the redshift distribution of 200 lenses, γ = 2.00 (+0.07/−0.15) at z < 0.5 and 1.81 (+0.17/−0.21) at 0.6 < z < 1.0 (31 lenses). The authors call the difference suggestive and not a detection.
+- Including the part of selection that depends on lens-galaxy brightness hardly changes these values.
+- In an exploratory run with the velocity dispersion function also free, the high-redshift value is 1.96 (+0.22/−0.31) with selection and 1.67 (+0.22/−0.12) without.
+
+**Use when:**
+- Citing a slope study that models part of the selection.
+
+**Do not use for:**
+- A test independent of `Geng2025`: it includes the same compilation of 161 lenses.
+- A full selection function: only effects that change with lens redshift are modelled.
 
 ## See also
 

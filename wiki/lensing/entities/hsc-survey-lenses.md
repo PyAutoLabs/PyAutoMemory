@@ -22,9 +22,13 @@ provide a homogeneous sample.
 ## Key facts
 
 - HSC depth ~ i = 26 → access fainter sources than DES.
-- Used heavily for [[lens-statistics|population inference]]
-  (Sonnenfeld 2021/2022/2023 series).
-- Selection function carefully characterised (Sonnenfeld 2023).
+- Part III of the Sonnenfeld series and Sonnenfeld 2023 do not analyse HSC
+  lenses. Parts I and II are unchecked ([[lens-statistics]]).
+- Sonnenfeld 2023 does not measure the HSC selection function. It cites
+  Sonnenfeld et al. 2019 (not read), an analysis of HSC strong and weak
+  lensing data that approximates the lens-finding probability as a function of
+  Einstein radius. This check found no measurement of the HSC selection
+  function.
 
 ## See also
 

@@ -32,9 +32,16 @@ independent route.
 
 ## Outlook
 
-- LSST: ~1000 well-monitored quad lenses.
-- Roman + Euclid: ~10⁴ candidates.
-- Forecast precision <1% if MSD systematics are controlled.
+Forecasts as the Treu 2026 review reports them
+([[sources-time-delay-cosmography]]; the forecast papers were not read):
+
+- LSST, ten years: measured delays for about 800 lenses, with an average
+  precision of 7%, or for 236 lensed quasars on other assumptions. About 90%
+  of the quasars with delays will be doubles.
+- Roman + Euclid: ~10⁴ candidates (unsourced).
+- Precision: under 1% is thought within reach for flat ΛCDM, with about 40
+  time-delay lenses of current JWST quality. In w0waCDM the LSST forecasts
+  give about 2.3% to 2.8%.
 
 ## See also
 

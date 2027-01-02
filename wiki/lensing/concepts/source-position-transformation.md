@@ -30,8 +30,10 @@ indistinguishable at imaging precision. The pySPT code
 
 - Treating SPT-invariant differences as physical inflates apparent
   constraints on the lens model.
-- The SPT systematically biases time delays in the same direction as the
-  MSD — relevant for [[time-delay-cosmography]].
+- The SPT can change predicted time delays while leaving the images almost
+  unchanged; the MSD is the special case where they are exactly unchanged. No
+  preferred sign or size for the change in delays is recorded here. Relevant
+  for [[time-delay-cosmography]].
 - Breaking the SPT requires extra information: stellar kinematics, source
   size priors, or LOS data.
 

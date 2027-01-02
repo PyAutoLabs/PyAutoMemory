@@ -209,6 +209,25 @@ status: stub
 - More specific quantitative results, modelling assumptions, or interpretation beyond the verified title/reference metadata without checking the paper text.
 
 
+## Al Zaif 2026 — multipoles and H0
+
+**Canonical BibTeX key:** `AlZaif2026`
+**Reference:** Multipoles in the IllustrisTNG simulation galaxies and implications for Strong Gravitational Lens modelling in Time-delay Cosmography; arXiv:2611.17538
+**Concepts:** [[multipoles]], [[time-delay-cosmography]]
+
+**Supports:**
+- In mock quads fitted without the multipole, amplitudes of about 2% bias H0 for a single lens by about 1–2% (m=1), 4–5% (m=3) and 3–6% (m=4; the text says 3–5%).
+- With faint arcs, shifts from −10.3% to +9.1% over amplitudes of 0.011 to 0.033, several at a reduced χ² near 1: a good fit does not show that H0 is right.
+- Averaged over a population the bias is under 1% for its simulated or SDSS shape distributions. For a skewed distribution it is −1.8% or +1.1% (m=4).
+
+**Use when:**
+- Citing the size of the H0 bias from missing angular structure in mock tests.
+
+**Do not use for:**
+- Real time-delay lenses, or an analysis with kinematics: the test uses lensing and time delays only, with an idealised Gaussian PSF.
+- The sign of the m=4 bias without checking definitions: it is opposite to that of TDCOSMO VII (arXiv:2112.03932, not read).
+- A size for the slope shift: none is reported. Version 1 is a preprint.
+
 ## See also
 
 - [[multipoles]]

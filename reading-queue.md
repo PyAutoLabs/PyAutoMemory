@@ -154,7 +154,11 @@ Self-interacting Dark Matter signatures from stars extremely magnified by galaxy
 Revisiting the Einstein Cross with X-shooter spectra: New estimates of accretion disk parameters and broad emission line profiles from microlensing — 2611.12448
 Short-term optical monitoring of quadruply imaged quasars — 2611.08633
 Prospects for probing supermassive binary black holes in strongly lensed active galactic nuclei via microlensing effects — 2611.15056
-
+Constraints on the Hubble constant from Supernova Refsdal's reappearance — 2305.06367
+Cosmography with Supernova Refsdal through time-delay cluster lensing: independent measurements of the Hubble constant and geometry of the Universe — 2401.10980
+SN H0pe: The First Measurement of $H_0$ from a Multiply-Imaged Type Ia Supernova, Discovered by JWST — 2403.18902
+Cosmology with supernova Encore in the strong lensing cluster MACS J0138-2155: Time delays & Hubble constant measurement — 2509.12301
+New constraints on the faint end of the UV luminosity function at z ~ 7-8 using the gravitational lensing of the Hubble Frontier Fields cluster A2744 — 1409.0512
 
 ## SMBHs
 Overmassive and Undermassive Massive Black Holes: The Role of Environment and Gravitational-Wave Recoils — 2603.02811

@@ -385,3 +385,48 @@ Lens finding:
   request.
 - **Still to read:** Vegetti 2010, Minor 2021 and Vegetti 2012 for the detections; Despali 2018
   and He 2021 for the line-of-sight fractions; Maresca 2021 for the pseudo-Jaffe statement.
+
+## 2027-01-02 — Lens statistics, time-delay and cluster pages corrected (Reflection)
+
+Three Reflection reviews made 23 findings: eight on lens statistics, eight on time-delay
+cosmography and seven on cluster lensing. The human accepted all 23 and asked for one to be
+shortened. The findings are in PyAutoMind's `batches/reflection/`.
+
+Lens statistics:
+
+- **Missing step:** the population model had no selection term, and its per-lens prior was worded
+  wrongly ([[lens-statistics]]).
+- **Added:** what a large sample cannot measure, the Euclid DR1 counts, and the unsettled state of
+  mass-slope evolution.
+- **Unsupported:** the Sonnenfeld series as an analysis of HSC lenses, and a measured HSC selection
+  function ([[lens-statistics]], [[hsc-survey-lenses]]).
+- **Wrong citation:** parts I and II of the series shared one key and DOI. Part I is now
+  `Sonnenfeld2021I`, and `Sonnenfeld2021` is part II. Only the two source entries used the old key.
+
+Time-delay cosmography:
+
+- **Added:** the PSF and the accuracy of kinematics as requirements for H0, and the expansion history
+  which H0 needs ([[time-delay-cosmography]]). The H0 values for other cosmologies are only in the
+  `TDCOSMO2026` entry, as the human asked.
+- **Wrong:** ψ is the deflection potential, and one combination of distances is measurable.
+- **Unsupported:** a good fit does not make H0 safe from multipoles ([[multipoles]]); Grillo 2018 is
+  not a measurement of H0, and supernovae are not "the cleanest" probe ([[lensed-supernovae]]); the
+  forecast numbers ([[hubble-tension]]); the sign of the delays under an SPT
+  ([[source-position-transformation]]).
+
+Cluster lensing ([[cluster-lensing]]):
+
+- **Added:** how far mass maps and magnifications agree between models, what one time delay gives,
+  and free-form and hybrid models. MARS is free-form.
+- **Narrowed:** cosmology from several source redshifts rests on the mass model. The
+  self-interaction tests are now separate, each with its limits.
+- **Marked as not checked:** both uses of Chirivì 2017 (also [[line-of-sight-effects]]), the
+  magnification range credited to Atek 2015, and "Jullo 2008". The statement on JWST has no source.
+
+- **Filed:** `Sonnenfeld2021I`, `Jiang2026`, `AlZaif2026`, `Raney2020`, `Caminha2022`, `Cha2022` and
+  `Jee2026`. Upgraded: `Sonnenfeld2022`, `Geng2025`, `Grillo2018`, `Treu2026Review` and
+  `TDCOSMO2026`. The parts of each paper that bear on these claims were read, not every section.
+  Part I of the Sonnenfeld series was not read.
+- **Still to read:** the DR1 catalogue paper (arXiv:2611.15883), TDCOSMO VII (arXiv:2112.03932),
+  Jullo 2010, Chirivì 2017, a paper on SIDM core sizes, and the five papers added to the reading
+  queue.

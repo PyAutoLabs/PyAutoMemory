@@ -50,8 +50,23 @@ Common terms:
 - Cohen 2024, O'Riordan 2024: angular complexity is the dominant
   systematic for substructure detection in galaxy-galaxy lenses;
   multipoles must be marginalised over.
-- Time-delay cosmography is less affected (image positions are still well
-  fit) but the inferred mass slope shifts.
+- **Time-delay cosmography:** a good fit to the images does not show that H0
+  is safe ([[sources-multipoles|Al Zaif 2026]], arXiv:2611.17538, a preprint;
+  idealised PSF, no kinematics).
+  - In mock quads fitted without the multipole, amplitudes of about 2% bias H0
+    for a single lens by about 1–2% (m=1), 4–5% (m=3) and 3–6% (m=4; the text
+    of the paper says 3–5%). When the lensed arcs are faint, biases of several
+    percent can remain with a reduced χ² near 1.
+  - Averaged over a population the same paper finds a bias under 1%, if real
+    lenses follow its simulated or SDSS shape distributions. If the shapes are
+    skewed one way, it finds −1.8% or +1.1% for m=4. It says the true
+    distribution is not known.
+  - For m=4 alone, the Treu 2026 review reports that TDCOSMO VII
+    (arXiv:2112.03932, not read) found under 1%. The two papers find opposite
+    signs for m=4, which the later one says is likely due to different
+    multipole definitions.
+  - We have no measured size for the slope shift, or for real time-delay
+    lenses.
 
 ## In PyAutoLens
 

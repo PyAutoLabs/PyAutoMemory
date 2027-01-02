@@ -127,17 +127,18 @@ status: stub
 
 **Canonical BibTeX key:** `Grillo2018`
 **Reference:** Measuring the Value of the Hubble Constant “à la Refsdal”; doi:10.3847/1538-4357/aac2c9; arXiv:1802.01584; The Astrophysical Journal
-**Concepts:** [[lensed-supernovae]], [[time-delay-cosmography]]
+**Concepts:** [[lensed-supernovae]], [[time-delay-cosmography]], [[cluster-lensing]]
 
-**Supports TODO:**
-- TODO — not migrated: paper identity or canonical bibliography entry is unresolved.
+**Supports:**
+- Shows how a multiply imaged supernova behind a cluster gives H0. In flat ΛCDM it finds 73.5 (+4.6/−4.7) km/s/Mpc with the template delays for S2–S4, and 72.8 (+4.3/−4.1) with the polynomial delays. With ΩΛ also free, the polynomial case gives 69.8 (+5.3/−4.1). These errors are statistical.
+- Both values assume a placeholder delay of 345 ± 10 days for the last image, SX. In the polynomial case H0 follows it as 72.5 − 0.233 × (delay − 345 days).
+- The cluster model has three cored elliptical dark-matter haloes and 300 candidate member galaxies tied to their light by scaling relations, fitted to 89 images of 28 sources. A uniform mass sheet left free came out close to zero, which the authors call a first test.
 
-**Use when TODO:**
-- TODO — use only after the paper is identified and claim support is verified.
+**Use when:**
+- Citing the method, or how H0 depends on the SX delay.
 
-**Do not use for TODO:**
-- Evidence until the paper identity and canonical key are verified.
-
+**Do not use for:**
+- A measurement of H0. The authors say their best estimate was still to come; the measurements are Kelly et al. 2023 (arXiv:2305.06367) and Grillo et al. 2024 (arXiv:2401.10980), neither read yet.
 
 ## Krizic 2026 — ALPACA I (JWST PSF/source systematics)
 
@@ -197,12 +198,14 @@ refer to for how H0 analysis is performed currently.
 
 **Supports:**
 - A 59-page review of strong lensing as a cosmological probe: time-delay and multiplane lenses for H0 and the dark-energy equation of state, and image distortions for subhalo abundance and structure; covers JWST-era results including a 3%-precision flat-ΛCDM H0 and a tentative hint of dark-matter self-interaction, and the Euclid/Rubin/Roman/SKA outlook.
+- Collects forecasts made by others. Discoveries: 22 398 doubly and 2311 quadruply lensed quasars from Euclid, Rubin and Roman together, in a simulated sample. Measured delays from ten years of LSST: about 800 with an average precision of 7%, or 236 lensed quasars on other assumptions, 40 of them with resolved kinematics. Precision on H0: about 40 lenses of current JWST quality to pass 1% in flat ΛCDM, and about 2.3% to 2.8% in w0waCDM from the LSST forecasts.
+- On lensed supernovae: Refsdal's delay is measured to better than 2% and no lensed Type Ia has reached that; the H0 values so far do not fully account for the mass-sheet degeneracy or the line of sight. It gives SN Encore as 66.9 (+11.2/−8.1) and 69.2 (+9.6/−8.0) km/s/Mpc from two analyses.
 
 **Use when:**
 - A single up-to-date review citation for strong-lensing cosmology (H0, dark energy, dark matter).
 
 **Do not use for:**
-- Primary measurements; cite the underlying TDCOSMO and dark-matter papers for numbers.
+- Primary measurements; cite the underlying TDCOSMO, supernova, forecast and dark-matter papers for numbers. The forecast and supernova papers it reports have not been read here.
 
 ## TDCOSMO 2025 — H0 from eight time-delay lenses
 
@@ -233,13 +236,26 @@ refer to for how H0 analysis is performed currently.
 - Adding SLACS and SL2S gives 71.3 (+2.2/−2.1).
 - The baseline lies 1.6σ above Planck and within 1σ of the local distance ladder.
 - Describes the 2020 move from 74.5 to 67.4 as a "non-statistically significant shift".
+- With no outside data the 11 lenses give 70.6 (+3.9/−3.1), for flat ΛCDM and a uniform prior on Ωm. With DESI-DR2 BAO in place of the supernovae they give 71.7 (+2.5/−2.3).
+- H0 in other cosmologies, only with the SLACS and SL2S lenses added (Table V, km/s/Mpc). The authors call H0 robust to the cosmology.
+
+| Cosmology | Lensing alone | With DES-Dovekie |
+| --- | --- | --- |
+| flat ΛCDM | 72.1 (+4.1/−3.4) | 71.3 (+2.2/−2.1) |
+| curvature free | 72.3 (+3.7/−3.7) | not recorded here |
+| wCDM | 67.9 (+6.1/−6.0) | 71.4 (+2.2/−2.1) |
+| w0waCDM | 69.8 (+5.9/−6.1) | 70.6 (+2.1/−2.1) |
+| wφCDM | 66.5 (+6.3/−5.6) | 71.1 (+2.2/−2.1) |
+
+- The lowest value with outside data other than Planck is 66.1 (+4.0/−3.0), for w0waCDM with DESI BAO alone. Combinations with Planck range more widely, and the authors read those as signs of tension.
 
 **Use when:**
 - Citing the current TDCOSMO H0, or its distance from Planck.
 
 **Do not use for:**
 - A peer-reviewed result without checking its status: the version read (v2) was submitted, not accepted.
-- Its dark-energy results without reading those sections; they were not checked for this entry.
+- Values of the dark-energy parameters themselves; only the H0 values above were checked.
+- H0 in other cosmologies from the 11 time-delay lenses alone: Table V always adds SLACS and SL2S.
 
 ## See also
 
