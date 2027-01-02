@@ -408,11 +408,12 @@ Time-delay cosmography:
 - **Added:** the PSF and the accuracy of kinematics as requirements for H0, and the expansion history
   which H0 needs ([[time-delay-cosmography]]). The H0 values for other cosmologies are only in the
   `TDCOSMO2026` entry, as the human asked.
-- **Wrong:** ψ is the deflection potential, and one combination of distances is measurable.
-- **Unsupported:** a good fit does not make H0 safe from multipoles ([[multipoles]]); Grillo 2018 is
-  not a measurement of H0, and supernovae are not "the cleanest" probe ([[lensed-supernovae]]); the
-  forecast numbers ([[hubble-tension]]); the sign of the delays under an SPT
-  ([[source-position-transformation]]).
+- **Corrected:** ψ was called the deflection (it is the potential), and both distances were said to be
+  measurable (only one combination is).
+- **Unsupported, now removed or replaced:** that a good fit makes H0 safe from multipoles
+  ([[multipoles]]); that Grillo 2018 is a measurement of H0, and that supernovae are "the cleanest"
+  probe ([[lensed-supernovae]]); the old forecast numbers ([[hubble-tension]]); a fixed sign for the
+  change in delays under an SPT ([[source-position-transformation]]).
 
 Cluster lensing ([[cluster-lensing]]):
 

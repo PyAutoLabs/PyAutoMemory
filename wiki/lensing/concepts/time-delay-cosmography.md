@@ -63,7 +63,7 @@ requirements:
 - [[tdcosmo]] — successor; relaxed the power-law assumption in 2020 (Birrer
   2020), which widened the H0 error to 8–9%. Back to 3.3% by 2026 with more
   lenses and resolved kinematics.
-- [[refsdal-supernova|SN Refsdal]] — the first multiply imaged supernova
+- [[lensed-supernovae|SN Refsdal]] — the first multiply imaged supernova
   found. Grillo 2018 (arXiv:1802.01584) shows the method. It finds 73.5
   (+4.6/−4.7) or 72.8 (+4.3/−4.1) km/s/Mpc for flat ΛCDM, depending on how the
   S2–S4 delays are measured. Both values assume a placeholder delay of 345 ±

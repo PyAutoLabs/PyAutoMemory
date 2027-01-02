@@ -38,10 +38,12 @@ Forecasts as the Treu 2026 review reports them
 - LSST, ten years: measured delays for about 800 lenses, with an average
   precision of 7%, or for 236 lensed quasars on other assumptions. About 90%
   of the quasars with delays will be doubles.
-- Roman + Euclid: ~10⁴ candidates (unsourced).
 - Precision: under 1% is thought within reach for flat ΛCDM, with about 40
   time-delay lenses of current JWST quality. In w0waCDM the LSST forecasts
   give about 2.3% to 2.8%.
+
+An older figure, ~10⁴ candidates from Roman + Euclid, is unsourced and not from
+the review.
 
 ## See also
 

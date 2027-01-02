@@ -171,7 +171,7 @@ status: stub
 ## Raney 2020 — how far Frontier Fields models agree
 
 **Canonical BibTeX key:** `Raney2020`
-**Reference:** Systematic vs. Statistical Uncertainties in Masses and Magnifications of the Hubble Frontier Fields; arXiv:2004.05952; doi:10.1093/mnras/staa921; MNRAS
+**Reference:** Systematic vs. Statistical Uncertainties in Masses and Magnifications of the Hubble Frontier Fields; arXiv:2004.05952; doi:10.1093/mnras/staa921; MNRAS 494, 4771
 **Concepts:** [[cluster-lensing]], [[hubble-frontier-fields]]
 
 **Supports:**
@@ -212,7 +212,7 @@ status: stub
 
 **Supports:**
 - A free-form method: the mass is a grid with maximum-entropy regularisation, without assuming that light traces mass.
-- On two simulated clusters it is on a par overall with the best light-traces-mass methods and closer to the true radial mass profile (within about 1%), but worse at galaxy-scale substructure and, in one of the two, at magnification.
+- On two simulated clusters it is on a par overall with the best light-traces-mass methods and closer to the true radial mass profile (within about 1%, but about 10% at 60 arcsec around the second peak of one of them). It is worse at galaxy-scale substructure and, in one of the two, at magnification.
 
 **Use when:**
 - Citing MARS, or a free-form alternative to parametric cluster models.

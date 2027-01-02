@@ -217,7 +217,7 @@ status: stub
 
 **Supports:**
 - In mock quads fitted without the multipole, amplitudes of about 2% bias H0 for a single lens by about 1–2% (m=1), 4–5% (m=3) and 3–6% (m=4; the text says 3–5%).
-- With faint arcs, shifts from −10.3% to +9.1% over amplitudes of 0.011 to 0.033, several at a reduced χ² near 1: a good fit does not show that H0 is right.
+- With faint arcs, shifts from −10.3% (reduced χ² 1.55) to +9.1% (reduced χ² 0.97) over amplitudes of 0.011 to 0.033. Several large shifts have a reduced χ² near 1, so a good fit does not show that H0 is right.
 - Averaged over a population the bias is under 1% for its simulated or SDSS shape distributions. For a skewed distribution it is −1.8% or +1.1% (m=4).
 
 **Use when:**
